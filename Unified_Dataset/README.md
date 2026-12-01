@@ -128,11 +128,15 @@ The 720-minute sensitivity cohort is defined retrospectively using observed surg
 
 ## 11. Data Governance
 
-Patient-level raw data, processed datasets and prediction outputs must not be committed to GitHub.
+Permission has been obtained from the MOVER team to share the raw and processed patient-level datasets within a private research repository.
 
-Only permitted source code, documentation, configuration files and approved aggregate research outputs should be shared through the repository.
+Access must be restricted to authorised researchers and comply with the applicable MOVER Data Usage Agreement and the conditions of the permission granted.
 
-Access to patient-level data must comply with the applicable MOVER data access and usage conditions.
+Public redistribution and unauthorised sharing of patient-level data are prohibited.
+
+The repository must remain private while containing MOVER patient-level datasets.
+
+Patient-level prediction outputs remain subject to the applicable data access and sharing restrictions.
 
 ## Dataset Status
 

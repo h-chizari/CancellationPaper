@@ -97,7 +97,9 @@ print(
     conflicts["LOG_ID"].nunique()
 )
 
-# Local file only. Never commit to GitHub.
+# Restricted patient-level audit file.
+# Sharing requires applicable MOVER permission and an authorised private repository.
+# Never publish this file in a public repository.
 conflicts.to_csv(
     OUTPUT_DIR / "quarantined_duplicate_cases.csv",
     index=False

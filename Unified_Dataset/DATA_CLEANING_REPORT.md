@@ -326,11 +326,15 @@ Future changes to cohort construction or partition assignments require explicit 
 
 ## 14. Data Governance
 
-Raw data, processed patient-level datasets, partition assignments and patient-level prediction outputs must remain within authorised research environments.
+The MOVER team has granted permission for the raw and processed patient-level datasets to be shared within a private research repository.
 
-GitHub is intended for permitted source code, documentation, configuration files and approved aggregate results only.
+Raw data, processed patient-level datasets and partition assignments must remain within authorised research environments.
 
-All data access and sharing must comply with the applicable MOVER data usage conditions.
+Repository access must be restricted to authorised researchers. Public redistribution and unauthorised sharing are prohibited.
+
+Patient-level prediction outputs must remain within authorised research environments and are subject to the applicable data-sharing permissions.
+
+All data access and sharing must comply with the applicable MOVER data usage conditions and the permission granted by the MOVER team.
 
 ## 15. Final Status
 
