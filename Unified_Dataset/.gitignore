@@ -1,0 +1,64 @@
+
+# Patient-level datasets and research outputs
+
+data/
+outputs/
+
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.zip
+
+
+
+
+# Python virtual environments
+
+.venv/
+venv/
+
+
+
+
+# Python cache and temporary files
+
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+
+
+
+# Jupyter Notebook files
+
+.ipynb_checkpoints/
+*.ipynb
+
+
+
+
+
+# Local configuration and credentials
+
+.env
+.env.*
+.vscode/
+.idea/
+
+
+
+
+# macOS system files
+
+.DS_Store
+.AppleDouble
+.LSOverride
