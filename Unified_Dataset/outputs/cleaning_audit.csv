@@ -1,0 +1,9 @@
+step,before,removed,remaining
+Original data,65728,0,65728
+Remove exact duplicates,65728,1366,64362
+Valid identifiers,64362,0,64362
+Quarantine unresolved duplicate IDs,64362,16,64346
+Valid OR timestamps,64346,6491,57855
+Duration > 10 and < 1440 minutes,57855,15,57840
+Valid primary procedure,57840,2,57838
+Adult age eligibility,57838,31,57807

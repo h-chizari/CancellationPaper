@@ -1,0 +1,50 @@
+{
+    "dataset_version": "v1",
+    "source_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+    "split_dataset_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+    "group_column": "MRN",
+    "random_seed": 42,
+    "random_generator": "numpy.default_rng",
+    "numpy_version": "2.5.5",
+    "pandas_version": "3.1.1",
+    "target_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "actual_split_summary": [
+        {
+            "split": "train",
+            "surgical_cases": 40442,
+            "unique_patients": 26654,
+            "case_percentage": 69.96,
+            "patient_percentage": 70.0
+        },
+        {
+            "split": "validation",
+            "surgical_cases": 8715,
+            "unique_patients": 5711,
+            "case_percentage": 15.08,
+            "patient_percentage": 15.0
+        },
+        {
+            "split": "test",
+            "surgical_cases": 8650,
+            "unique_patients": 5712,
+            "case_percentage": 14.96,
+            "patient_percentage": 15.0
+        }
+    ],
+    "validation_checks": {
+        "Train-validation MRN overlap": true,
+        "Train-test MRN overlap": true,
+        "Validation-test MRN overlap": true,
+        "All patients assigned": true,
+        "All cases assigned": true,
+        "One split per patient": true,
+        "Unique surgical cases": true,
+        "Original cohort size preserved": true,
+        "Complete-case count preserved": true,
+        "Duration sensitivity count preserved": true
+    }
+}

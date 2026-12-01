@@ -1,0 +1,76 @@
+{
+    "dataset_version": "v1",
+    "status": "frozen_before_split",
+    "surgical_cases": 57807,
+    "unique_patients": 38077,
+    "unique_procedures": 1707,
+    "complete_cases": 45785,
+    "duration_within_720": 57296,
+    "duration_above_720": 511,
+    "sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+    "validation_checks": {
+        "Expected cohort size": true,
+        "Expected patient count": true,
+        "Unique surgical LOG_ID": true,
+        "No missing LOG_ID": true,
+        "No missing MRN": true,
+        "No missing primary procedure": true,
+        "Valid duration range": true,
+        "Valid adult age": true,
+        "Valid observed height": true,
+        "Valid observed weight": true,
+        "Valid observed BMI": true,
+        "BMI calculation consistency": true,
+        "Height missing flag consistent": true,
+        "Weight missing flag consistent": true,
+        "BMI missing flag consistent": true,
+        "Complete-case flag consistent": true,
+        "Duration sensitivity flag consistent": true,
+        "Expected complete-case count": true,
+        "Expected duration sensitivity count": true,
+        "Expected procedure categories": true,
+        "No premature data split": true
+    },
+    "feature_policy": {
+        "identifiers": [
+            "LOG_ID",
+            "MRN"
+        ],
+        "target": [
+            "OR_DURATION_MIN"
+        ],
+        "procedure_baseline": [
+            "PRIMARY_PROCEDURE_NM"
+        ],
+        "patient_feature_candidates": [
+            "AGE_YEARS",
+            "SEX"
+        ],
+        "pending_booking_time_verification": [
+            "HEIGHT_CM",
+            "WEIGHT_KG",
+            "BMI",
+            "ASA_RATING",
+            "PATIENT_CLASS_GROUP"
+        ],
+        "excluded_from_strict_booking_model": [
+            "PRIMARY_ANES_TYPE_NM"
+        ],
+        "missingness_flags": [
+            "HEIGHT_MISSING",
+            "WEIGHT_MISSING",
+            "BMI_MISSING"
+        ],
+        "sensitivity_flags_not_predictors": [
+            "ANTHROPOMETRIC_COMPLETE_CASE",
+            "DURATION_WITHIN_720"
+        ],
+        "split_policy": {
+            "group_column": "MRN",
+            "train": 0.7,
+            "validation": 0.15,
+            "test": 0.15,
+            "random_seed": 42
+        }
+    }
+}

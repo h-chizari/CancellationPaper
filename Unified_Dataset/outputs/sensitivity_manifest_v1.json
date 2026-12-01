@@ -1,0 +1,98 @@
+{
+    "dataset_version": "v1",
+    "source_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+    "split_policy": "Inherited from frozen MRN-grouped 70/15/15 master split",
+    "complete_case": {
+        "surgical_cases": 45785,
+        "unique_patients": 30826,
+        "sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+        "validation_checks": {
+            "Unique LOG_ID": true,
+            "All cases belong to master": true,
+            "Original MRN and SPLIT preserved": true,
+            "Train-validation overlap": true,
+            "Train-test overlap": true,
+            "Validation-test overlap": true,
+            "One split per patient": true
+        }
+    },
+    "duration_720": {
+        "surgical_cases": 57296,
+        "unique_patients": 37911,
+        "sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+        "validation_checks": {
+            "Unique LOG_ID": true,
+            "All cases belong to master": true,
+            "Original MRN and SPLIT preserved": true,
+            "Train-validation overlap": true,
+            "Train-test overlap": true,
+            "Validation-test overlap": true,
+            "One split per patient": true
+        }
+    },
+    "split_summary": [
+        {
+            "dataset": "master",
+            "split": "train",
+            "surgical_cases": 40442,
+            "unique_patients": 26654,
+            "case_percentage": 69.96
+        },
+        {
+            "dataset": "master",
+            "split": "validation",
+            "surgical_cases": 8715,
+            "unique_patients": 5711,
+            "case_percentage": 15.08
+        },
+        {
+            "dataset": "master",
+            "split": "test",
+            "surgical_cases": 8650,
+            "unique_patients": 5712,
+            "case_percentage": 14.96
+        },
+        {
+            "dataset": "complete_case",
+            "split": "train",
+            "surgical_cases": 31985,
+            "unique_patients": 21547,
+            "case_percentage": 69.86
+        },
+        {
+            "dataset": "complete_case",
+            "split": "validation",
+            "surgical_cases": 6858,
+            "unique_patients": 4602,
+            "case_percentage": 14.98
+        },
+        {
+            "dataset": "complete_case",
+            "split": "test",
+            "surgical_cases": 6942,
+            "unique_patients": 4677,
+            "case_percentage": 15.16
+        },
+        {
+            "dataset": "duration_720",
+            "split": "train",
+            "surgical_cases": 40114,
+            "unique_patients": 26541,
+            "case_percentage": 70.01
+        },
+        {
+            "dataset": "duration_720",
+            "split": "validation",
+            "surgical_cases": 8627,
+            "unique_patients": 5687,
+            "case_percentage": 15.06
+        },
+        {
+            "dataset": "duration_720",
+            "split": "test",
+            "surgical_cases": 8555,
+            "unique_patients": 5683,
+            "case_percentage": 14.93
+        }
+    ]
+}
