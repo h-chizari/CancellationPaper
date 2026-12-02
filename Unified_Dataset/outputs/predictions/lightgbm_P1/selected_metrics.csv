@@ -1,0 +1,2 @@
+model,split,n,p50_mae,p90_pinball,p90_exceedance,p90_coverage,crossing_n,crossing_rate,raw_p90_pinball,raw_p90_exceedance,unseen_n
+P1,validation,8715,77.59962268371349,24.64562161302637,0.10281124497991968,0.8971887550200803,0,0.0,24.64562161302637,0.10281124497991968,69

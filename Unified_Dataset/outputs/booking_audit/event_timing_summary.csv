@@ -1,0 +1,91 @@
+EVENT_DISPLAY_NAME,event_rows,cases,before_or,during_or,after_or,unclassifiable
+Admin Review or Deletion,10,7,0,2,8,0
+Anesthesia Ready,34326,34300,23,34300,3,0
+Anesthesia Start,34647,34588,3087,31558,2,0
+Anesthesia Stop,34612,34547,8,642,33962,0
+Antibiotics Given,116,113,6,109,1,0
+Aortic Cannula,432,426,0,432,0,0
+Aortic Clamp Off,421,405,0,421,0,0
+Aortic Clamp On,447,421,0,447,0,0
+BLOCK REQUESTED,2,2,2,0,0,0
+Block Request removed,1,1,1,0,0,0
+Block administered,175,170,2,172,1,0
+Blood Patch Administered,1,1,0,1,0,0
+CPR,42,28,0,42,0,0
+CV Bypass Ended,456,433,0,456,0,0
+CV Bypass Initiated,473,447,0,473,0,0
+Carotid Clamp Off,12,11,0,12,0,0
+Carotid Clamp On,19,18,0,19,0,0
+Case Canceled,22,18,1,10,11,0
+Case Completion,494,488,2,476,16,0
+Case Delayed,795,693,343,429,23,0
+DHCA Ended,14,14,0,14,0,0
+DHCA Started,20,20,0,20,0,0
+Data Artifact,790,597,0,790,0,0
+Defibrillation,129,91,0,128,1,0
+Department check-in complete,4,4,3,1,0,0
+Done Rooming,4,4,3,1,0,0
+Double Lumen Tube Confirmation,252,247,0,252,0,0
+ECT Emergence,6,6,0,6,0,0
+ECT Mask Ventilation,7,7,0,7,0,0
+ECT Start,7,7,0,7,0,0
+Emergence,32311,31912,0,32057,254,0
+Epidural to C-Section,3,3,0,3,0,0
+Extubation,27404,27379,0,27161,243,0
+Fiberoptic Bronchoscopy,1,1,0,1,0,0
+Follow-up Complete,244,244,0,0,244,0
+Help Call,34,21,0,34,0,0
+IABP Off,1,1,0,1,0,0
+IABP On,3,2,0,3,0,0
+IV Antibiotics,27335,27078,28,27302,5,0
+In OR Recovery,30,30,0,29,1,0
+Induction,30306,30284,42,30261,3,0
+Intubation,27974,27667,27,27940,7,0
+LMA  Placed,1577,1543,1,1575,1,0
+LMA Removed,425,418,0,422,3,0
+MAC Initiation,4142,4034,6,4134,2,0
+Major Blood Loss,20,18,0,20,0,0
+Mark Now,8152,4809,61,6804,1287,0
+Mark for Admin Review,99,92,2,39,58,0
+Mark for Deletion,4,3,0,1,3,0
+Mask Emergence,5,5,0,4,1,0
+Mask Induction,4,4,0,4,0,0
+Narcotic Balance,1093,606,0,1077,16,0
+OB Catheter Removal,2,2,1,1,0,0
+OB Delivery Time,41,41,0,40,1,0
+OB Face Time Start,3,3,3,0,0,0
+OB Face Time Stop,2,2,2,0,0,0
+OB Follow-up,15,8,9,6,0,0
+OB Infusion,4,3,4,0,0,0
+On Scheduled IV Abx or IV Abx Not Requested,4,4,0,4,0,0
+One-Lung Ventilation,360,309,0,360,0,0
+Out Of OR Recovery,6,6,0,6,0,0
+Oxytocin Admin,45,44,0,44,1,0
+PACU Hold,2027,1499,0,2002,25,0
+Patient Moving,8,3,0,8,0,0
+Pringle Off,12,5,0,12,0,0
+Pringle On,12,4,0,12,0,0
+Quick Note,84171,22988,893,80194,3084,0
+Re Warming,201,195,0,201,0,0
+Renal Clamp Off,15,15,0,15,0,0
+Renal Clamp On,9,8,0,9,0,0
+Sign In,34460,34418,97,34362,1,0
+Skin Incision,50,50,0,49,1,0
+Start Bedside Data Collection,23,19,7,15,1,0
+Start Cooling,158,156,0,158,0,0
+Start Data Collection,35465,34577,1528,33921,16,0
+Start Rooming,4,4,3,1,0,0
+Start Visit,4,4,2,0,2,0
+Stop Bedside Data Collection,9,8,3,4,2,0
+Stop Data Collection,35088,34556,8,28359,6721,0
+Surgeon on Cuff,4,4,0,4,0,0
+TEE Echo Placed,495,488,0,495,0,0
+Tourniquet Deflated,1685,1466,1,1683,1,0
+Tourniquet Inflated,1780,1526,1,1778,1,0
+"Transported to PACU/ICU with O2, vital signs stable",33825,33734,9,1016,32800,0
+Two Anti-Emetics Administered,46332,29236,2,44656,1674,0
+Two-Lung Ventilation,322,275,0,322,0,0
+Uterine Incision,43,43,0,42,1,0
+Venous Cannula,429,423,0,429,0,0
+Visit Complete,4,4,0,0,4,0
+Visit Signed,35797,35764,5,45,35747,0

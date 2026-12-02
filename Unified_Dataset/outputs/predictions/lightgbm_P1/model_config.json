@@ -1,0 +1,30 @@
+{
+  "model": "P1",
+  "audit_status": "retrospective_procedure_only",
+  "features": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "data_file": "master_cohort_v1_with_split.csv",
+  "registry_file": null,
+  "train_n": 40442,
+  "validation_n": 8715,
+  "quantiles": [
+    0.5,
+    0.9
+  ],
+  "target": "OR_DURATION_MIN",
+  "target_transform": "log1p",
+  "parameters": {
+    "objective": "quantile",
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "n_jobs": 4,
+  "test_evaluated": false,
+  "encoded_feature_count": 1596,
+  "crossing_rule": "P90=max(P50,P90_RAW)",
+  "lightgbm_version": "4.6.0"
+}

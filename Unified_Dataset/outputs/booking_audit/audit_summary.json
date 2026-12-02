@@ -1,0 +1,30 @@
+{
+  "master_cases": 57807,
+  "raw_matches": 57807,
+  "field_value_matches": {
+    "PRIMARY_PROCEDURE_NM": 57807,
+    "PRIMARY_ANES_TYPE_NM": 57807,
+    "PATIENT_CLASS_GROUP": 57807,
+    "ASA_RATING": 57807,
+    "SEX": 57807,
+    "AGE_YEARS": 57807,
+    "HEIGHT_CM": 57807,
+    "WEIGHT_KG": 57807,
+    "BMI": 57807,
+    "HEIGHT_MISSING": 57807,
+    "WEIGHT_MISSING": 57807,
+    "BMI_MISSING": 57807
+  },
+  "event_rows": 640223,
+  "event_types": 90,
+  "event_exact_duplicates": 35859,
+  "master_cases_with_events": 39364,
+  "linked_event_rows": 582817,
+  "before_or": 6226,
+  "during_or": 460352,
+  "after_or": 116239,
+  "unclassifiable": 0,
+  "booking_timestamp_present": false,
+  "sex_inconsistent_patients": 0,
+  "day_of_surgery_anaesthesia_choice": 26
+}
