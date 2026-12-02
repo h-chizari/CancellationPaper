@@ -1,0 +1,6 @@
+variable,rows_changed,unique_before,unique_after
+PRIMARY_PROCEDURE_NM,105,1704,1702
+PRIMARY_ANES_TYPE_NM,4047,10,9
+PATIENT_CLASS_GROUP,0,2,2
+ASA_RATING,0,6,6
+SEX,0,2,2

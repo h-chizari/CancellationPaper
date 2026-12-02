@@ -1,0 +1,7 @@
+comparison,reference_model,comparison_model,n_splits,mean_MAE_change_minutes,sd_MAE_change_minutes,minimum_MAE_change_minutes,maximum_MAE_change_minutes,splits_comparison_model_better
+Model C minus Model B,ridge_procedure_admin,ridge_procedure_admin_patient,10,-0.11135034179049583,0.05447834512353878,-0.17566794986915824,-0.020246453397405162,10
+Model D minus Model C,ridge_procedure_admin_patient,ridge_procedure_admin_patient_history_count,10,-0.007443087656064762,0.01241800756882697,-0.03077130448060217,0.009349817403183636,8
+Model E minus Model D,ridge_procedure_admin_patient_history_count,ridge_procedure_admin_patient_history_flags,10,-0.014927225446369619,0.04133011846306003,-0.1024009563285162,0.05409823911154632,8
+Model F minus Model E,ridge_procedure_admin_patient_history_flags,ridge_procedure_admin_patient_history_visit,10,-0.024101256576931008,0.02932731677381743,-0.06889384442796143,0.013330439332754906,7
+Model F minus mean baseline,baseline_procedure_average,ridge_procedure_admin_patient_history_visit,10,-0.6997005353240425,0.2222363802823065,-1.1530293394369622,-0.34420459436081075,10
+Model F minus median baseline,baseline_procedure_median,ridge_procedure_admin_patient_history_visit,10,1.2331585645760732,0.3683185534740197,0.6908328974849098,1.9676193535718554,0

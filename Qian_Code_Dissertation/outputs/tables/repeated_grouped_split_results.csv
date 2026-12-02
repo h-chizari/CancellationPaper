@@ -1,0 +1,71 @@
+split,model,feature_set,n_train,n_test,MAE_minutes,RMSE_minutes,R2
+1,baseline_procedure_average,Procedure mean only,34906,8728,59.69678925918706,85.67232852182059,0.5401147818492855
+1,baseline_procedure_median,Procedure median only,34906,8728,57.506702566452795,87.44412007086537,0.520896291556258
+1,ridge_procedure_admin,Procedure + administrative variables,34906,8728,59.15518000005448,84.13784900279144,0.5564412829094297
+1,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34906,8728,58.981557170503805,83.97128852102789,0.5581956949409838
+1,ridge_procedure_admin_patient_history_count,Model C + history burden features,34906,8728,58.96910244150976,83.96508743960239,0.5582609449415301
+1,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34906,8728,58.95011767531459,83.9274964456236,0.5586563877037887
+1,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34906,8728,58.96008208221613,83.89040602136383,0.5590463911084013
+2,baseline_procedure_average,Procedure mean only,34918,8716,59.192083955411746,85.61791900870388,0.5360465192349627
+2,baseline_procedure_median,Procedure median only,34918,8716,57.86800137677834,88.10646561364238,0.5086842783380214
+2,ridge_procedure_admin,Procedure + administrative variables,34918,8716,58.66797376990438,84.19393895108776,0.5513509444149571
+2,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34918,8716,58.545389692239596,84.07516402407039,0.5526158970189237
+2,ridge_procedure_admin_patient_history_count,Model C + history burden features,34918,8716,58.53423105969548,84.07577722717794,0.55260937099365
+2,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34918,8716,58.56270176035598,84.06623136934547,0.552710957563157
+2,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34918,8716,58.55883427426325,83.99311738448377,0.5534886506392204
+3,baseline_procedure_average,Procedure mean only,34972,8662,60.35933601696656,88.54505589851351,0.5150763193424971
+3,baseline_procedure_median,Procedure median only,34972,8662,58.62093050103902,91.18357613454502,0.4857456173020238
+3,ridge_procedure_admin,Procedure + administrative variables,34972,8662,59.774392353976815,86.74455459599378,0.534596973887864
+3,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34972,8662,59.68872476460182,86.60799427865972,0.5360611708752171
+3,ridge_procedure_admin_patient_history_count,Model C + history burden features,34972,8662,59.695255691035015,86.61502937691877,0.5359857970523627
+3,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34972,8662,59.67044511534461,86.52173646261699,0.5369848366923967
+3,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34972,8662,59.62331681171708,86.40534754987624,0.5382296934736077
+4,baseline_procedure_average,Procedure mean only,34862,8772,60.26028298672493,87.9403662831352,0.5167139651283361
+4,baseline_procedure_median,Procedure median only,34862,8772,58.39346785225718,90.17342865568612,0.4918582583956137
+4,ridge_procedure_admin,Procedure + administrative variables,34862,8772,60.056022857162745,86.80184942873717,0.5291466523503972
+4,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34862,8772,59.92465465027558,86.66804338782681,0.5305971850930513
+4,ridge_procedure_admin_patient_history_count,Model C + history burden features,34862,8772,59.90199440630838,86.6572469962938,0.5307141264874203
+4,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34862,8772,59.88332401764777,86.57963662062436,0.531554336502033
+4,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34862,8772,59.81443017321981,86.4630384334273,0.5328152135058222
+5,baseline_procedure_average,Procedure mean only,34923,8711,61.415606532422615,88.76103938748373,0.5110110987628429
+5,baseline_procedure_median,Procedure median only,34923,8711,59.45804155665251,90.74453956779261,0.48891251516124834
+5,ridge_procedure_admin,Procedure + administrative variables,34923,8711,60.40039690938702,86.88668316572918,0.5314448874946509
+5,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34923,8711,60.34980255713304,86.71152620926897,0.5333321263744355
+5,ridge_procedure_admin_patient_history_count,Model C + history burden features,34923,8711,60.34317424892895,86.70173807685819,0.5334374768238623
+5,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34923,8711,60.300909342115574,86.611342253315,0.5344098521953908
+5,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34923,8711,60.26257719298565,86.5429893213791,0.5351444417551987
+6,baseline_procedure_average,Procedure mean only,34955,8679,60.45107871722087,88.10510601668386,0.5283397172471545
+6,baseline_procedure_median,Procedure median only,34955,8679,58.7273303375965,90.40970758944292,0.5033421776206135
+6,ridge_procedure_admin,Procedure + administrative variables,34955,8679,60.073988334645115,86.78385732905338,0.5423799440453051
+6,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34955,8679,59.90179008643817,86.6249619509746,0.5440541527540899
+6,ridge_procedure_admin_patient_history_count,Model C + history burden features,34955,8679,59.90170354444593,86.61868927820575,0.5441201821176078
+6,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34955,8679,59.89389096727637,86.46621491086815,0.5457237346160957
+6,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34955,8679,59.86177183220294,86.45173231058111,0.5458758992643837
+7,baseline_procedure_average,Procedure mean only,35026,8608,59.75462896928375,86.52954681621601,0.5308904756416133
+7,baseline_procedure_median,Procedure median only,35026,8608,57.554077602230485,88.28646900798428,0.5116471938834435
+7,ridge_procedure_admin,Procedure + administrative variables,35026,8608,59.1320640210747,84.80559368870293,0.549396677325686
+7,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,35026,8608,59.11181756767729,84.73937062996036,0.5501001375136129
+7,ridge_procedure_admin_patient_history_count,Model C + history burden features,35026,8608,59.11032840488312,84.74025304929494,0.5500907675501265
+7,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,35026,8608,59.007927448554604,84.5939670921174,0.55164277128446
+7,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,35026,8608,59.01918145245325,84.55654870262174,0.5520393266313155
+8,baseline_procedure_average,Procedure mean only,35055,8579,59.46040553378352,86.06539080121944,0.523085658496139
+8,baseline_procedure_median,Procedure median only,35055,8579,57.40348525469169,88.01997698283733,0.5011777768671142
+8,ridge_procedure_admin,Procedure + administrative variables,35055,8579,58.817206420730805,84.43602882478521,0.5409723027247566
+8,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,35055,8579,58.70441065668145,84.26838674333007,0.5427932307766581
+8,ridge_procedure_admin_patient_history_count,Model C + history burden features,35055,8579,58.67363935220085,84.26304119352072,0.5428512345936165
+8,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,35055,8579,58.65953443436782,84.19925507800826,0.5435430849411667
+8,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,35055,8579,58.612972521445876,84.10183233698739,0.5445987607233628
+9,baseline_procedure_average,Procedure mean only,34902,8732,59.39639792869309,85.78720045436164,0.535707701569696
+9,baseline_procedure_median,Procedure median only,34902,8732,57.084573980760425,87.44392205363827,0.5176017254718925
+9,ridge_procedure_admin,Procedure + administrative variables,34902,8732,59.27437467179582,84.5211628482889,0.5493105252942416
+9,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34902,8732,59.09870672192666,84.34961952038003,0.5511380987236023
+9,ridge_procedure_admin_patient_history_count,Model C + history burden features,34902,8732,59.09364402450609,84.34759737931427,0.5511596198924884
+9,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34902,8732,59.09085191896102,84.2725621091298,0.5519578377422151
+9,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34902,8732,59.05219333433228,84.23040609602717,0.552405977603186
+10,baseline_procedure_average,Procedure mean only,34889,8745,59.78792317407814,85.43391873144326,0.5341964643984912
+10,baseline_procedure_median,Procedure median only,34889,8745,57.82933104631218,87.40260789135105,0.5124817157825579
+10,ridge_procedure_admin,Procedure + administrative variables,34889,8745,59.00414749649859,83.77246268291745,0.5521375088034914
+10,ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34889,8745,58.93538954984809,83.57390841935775,0.5542580057056488
+10,ridge_procedure_admin_patient_history_count,Model C + history burden features,34889,8745,58.94473936725127,83.56785180685158,0.5543226093305097
+10,ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34889,8745,58.99883760636282,83.57143950097411,0.5542843413017585
+10,ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34889,8745,59.012168045695574,83.56322846718636,0.554371921617835

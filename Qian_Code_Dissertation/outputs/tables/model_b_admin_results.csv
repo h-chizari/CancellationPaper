@@ -1,0 +1,2 @@
+model,n_train,n_test,MAE_minutes,RMSE_minutes,R2
+random_forest_procedure_admin,34252,8563,81.68078378349198,110.56431001564138,0.2506534618121382

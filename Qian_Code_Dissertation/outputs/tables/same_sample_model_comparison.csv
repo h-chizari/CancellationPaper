@@ -1,0 +1,8 @@
+model,feature_set,n_train,n_test,MAE_minutes,RMSE_minutes,R2
+baseline_procedure_average,Procedure mean only,34906,8728,59.69678925918706,85.67232852182059,0.5401147818492855
+baseline_procedure_median,Procedure median only,34906,8728,57.506702566452795,87.44412007086537,0.520896291556258
+ridge_procedure_admin,Procedure + administrative variables,34906,8728,59.15518000005448,84.13784900279144,0.5564412829094297
+ridge_procedure_admin_patient,Procedure + administrative + basic patient-level variables,34906,8728,58.981557170503805,83.97128852102789,0.5581956949409838
+ridge_procedure_admin_patient_history_count,Model C + history burden features,34906,8728,58.96910244150976,83.96508743960239,0.5582609449415301
+ridge_procedure_admin_patient_history_flags,Model D + disease-specific history flags,34906,8728,58.95011767531459,83.9274964456236,0.5586563877037887
+ridge_procedure_admin_patient_history_visit,Model E + visit-level diagnosis features,34906,8728,58.96008208221613,83.89040602136383,0.5590463911084013

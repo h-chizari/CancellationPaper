@@ -1,0 +1,9 @@
+disease_flag,patient_level_prevalence
+has_cancer_history,0.2776540289801823
+has_hypertension_history,0.2174432222655981
+has_kidney_history,0.1776930672606609
+has_cardiac_history,0.1466002250442051
+has_diabetes_history,0.14467127471467608
+has_respiratory_history,0.1149103267733713
+has_liver_history,0.07451718832525776
+has_obesity_history,0.06321905068087354

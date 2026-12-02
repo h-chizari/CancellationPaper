@@ -1,0 +1,10 @@
+stage,n_encounters,removed_from_previous_stage
+Source rows,65728,
+One row per LOG_ID,64354,1374.0
+Non-missing OR duration,57862,6492.0
+OR duration >10 and <=720 minutes,57336,526.0
+Age 18-100 years,57305,31.0
+Height 48-84 inches,43810,13495.0
+Weight 30-250 kg,43648,162.0
+BMI 12-70 kg/m²,43635,13.0
+Non-missing primary procedure,43634,1.0

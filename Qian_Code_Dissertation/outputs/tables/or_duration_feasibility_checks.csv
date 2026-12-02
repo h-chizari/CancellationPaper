@@ -1,0 +1,2 @@
+source_rows,unique_encounters,duration_available,duration_missing,duration_less_equal_0,duration_over_12_hours,duration_over_24_hours
+65728,64354,57862,6492,1,519,8

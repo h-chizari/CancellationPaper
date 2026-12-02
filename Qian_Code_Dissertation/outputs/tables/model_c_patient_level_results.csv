@@ -1,0 +1,2 @@
+model,n_train,n_test,MAE_minutes,RMSE_minutes,R2
+ridge_procedure_admin_patient_level,35622,8906,60.6872408839962,87.37296259874606,0.5337687152445598
