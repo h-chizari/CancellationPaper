@@ -1,0 +1,11 @@
+table_name,file_name,status,n_rows_sample_loaded,n_columns,possible_keys,missing_rate_mean,columns_preview
+epic_patient_information,epic_patient_information.csv,loaded sample,10000,23,"LOG_ID, MRN",0.038,"LOG_ID, MRN, DISCH_DISP_C, DISCH_DISP, HOSP_ADMSN_TIME, HOSP_DISCH_TIME, LOS, ICU_ADMIN_FLAG, SURGERY_DATE, BIRTH_DATE, HEIGHT, WEIGHT, SEX, PRIMARY_ANES_TYPE_NM, ASA_RATING_C, ASA_RATING, PATIENT_CLASS_GROUP, PATIENT_CLASS_NM, PRIMARY_PROCEDURE_NM, IN_OR_DTTM"
+epic_patient_history,epic_patient_history.csv,loaded sample,10000,3,mrn,0.0,"mrn, diagnosis_code, dx_name"
+epic_patient_coding,epic_patient_coding.csv,loaded sample,10000,6,MRN,0.053,"MRN, SOURCE_KEY, SOURCE_NAME, NAME, REF_BILL_CODE_SET_NAME, REF_BILL_CODE"
+epic_patient_visit,epic_patient_visit.csv,loaded sample,10000,4,"LOG_ID, mrn",0.068,"LOG_ID, mrn, diagnosis_code, dx_name"
+epic_patient_procedure_events,epic_patient_procedure_events.csv,loaded sample,10000,5,"LOG_ID, MRN",0.2,"LOG_ID, MRN, EVENT_DISPLAY_NAME, EVENT_TIME, NOTE_TEXT"
+epic_patient_post_op_complications,epic_patient_post_op_complications.csv,loaded sample,10000,6,"LOG_ID, MRN",0.16,"LOG_ID, MRN, Element_Name, CONTEXT_NAME, Element_abbr, SMRTDTA_ELEM_VALUE"
+epic_id_crosswalk,EPIC_MRN_PAT_ID.csv,loaded sample,10000,3,"LOG_ID, PAT_ID, MRN",0.0,"LOG_ID, PAT_ID, MRN"
+sis_patient_information,sis_patient_information.csv,loaded sample,10000,10,PID,0.0,"PID, Age, Ht, Wt, Gender, OR_start, OR_end, Surgery_start, Surgery_end, Procedure"
+sis_patient_labs,sis_patient_labs.csv,loaded sample,10000,12,PID,0.0,"PID, Obs_time, Na, K, Ca, Gluc, Ph, PCO2, PO2, BE, HCO3, HgB"
+sis_patient_procedure_events,sis_patient_procedure_events.csv,loaded sample,10000,3,PID,0.0,"PID, Event_time, Event_name"

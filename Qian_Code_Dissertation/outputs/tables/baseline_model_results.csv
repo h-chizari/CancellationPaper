@@ -1,0 +1,2 @@
+model,n_train,n_test,MAE_minutes,RMSE_minutes,R2
+procedure_average_baseline,34907,8727,59.61700736180041,86.05892963902993,0.5262518513704628

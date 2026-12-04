@@ -1,0 +1,9 @@
+visit_disease_flag,visit_level_prevalence
+visit_cancer_history,0.16840749749606523
+visit_kidney_history,0.10140935756188296
+visit_cardiac_history,0.06358205751895836
+visit_hypertension_history,0.03391043067677779
+visit_respiratory_history,0.031835741880097294
+visit_diabetes_history,0.027078265846329948
+visit_liver_history,0.01743811704106453
+visit_obesity_history,0.010963657175561596

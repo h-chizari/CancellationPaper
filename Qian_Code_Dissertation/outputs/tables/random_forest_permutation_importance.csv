@@ -1,0 +1,30 @@
+feature,importance_mean,importance_std,n_repeats,feature_group
+PRIMARY_PROCEDURE_NM,8.45800539200835,0.2966673995890583,10,Procedure
+PRIMARY_ANES_TYPE_NM,6.279272567716656,0.257841828234006,10,Administrative
+PATIENT_CLASS_GROUP,5.809007747954141,0.22462013090491628,10,Administrative
+visit_cancer_history,2.8599576955409134,0.17631349096110388,10,Visit disease flags
+visit_unique_dx_count,1.8707019332869337,0.10879053927158777,10,Visit diagnosis burden
+visit_dx_count,1.7679255518789787,0.07031236959333866,10,Visit diagnosis burden
+age_years,1.756996153976705,0.07637700644223762,10,Basic patient-level
+ASA_RATING,1.025954987614044,0.06167784519023665,10,Administrative
+history_record_count,1.0211476416480962,0.07026714619310445,10,History burden
+has_cancer_history,0.7893542898613859,0.06838682829727369,10,History disease flags
+visit_cardiac_history,0.502984700243546,0.025738641890068983,10,Visit disease flags
+has_cardiac_history,0.4991330900348814,0.04049045891917797,10,History disease flags
+history_unique_dx_count,0.3394914270811384,0.026138300081266344,10,History burden
+has_kidney_history,0.32400562773181035,0.04060305784947458,10,History disease flags
+weight_kg,0.31843443508017516,0.040954734656035635,10,Basic patient-level
+SEX,0.2804942714314663,0.03505173522674899,10,Administrative
+height_inches,0.22105824375667282,0.03750965704619598,10,Basic patient-level
+visit_kidney_history,0.2161270375112636,0.02378806610993992,10,Visit disease flags
+bmi,0.1564927904533775,0.027727662499819537,10,Basic patient-level
+has_diabetes_history,0.11446743031841038,0.01894997338773762,10,History disease flags
+has_liver_history,0.09220646447502645,0.009042318085526893,10,History disease flags
+has_respiratory_history,0.07238777666635912,0.016186852477036294,10,History disease flags
+visit_diabetes_history,0.04088986073882097,0.013058994496525722,10,Visit disease flags
+has_hypertension_history,0.03627257765919865,0.009995742263887554,10,History disease flags
+visit_liver_history,0.023042098324449967,0.004165242421430422,10,Visit disease flags
+visit_obesity_history,0.021722507839416493,0.0011344773839035444,10,Visit disease flags
+visit_respiratory_history,0.021165693882707615,0.0033327601336446675,10,Visit disease flags
+has_obesity_history,0.0068790918817640545,0.0028519203386471567,10,History disease flags
+visit_hypertension_history,-0.0050506594349556625,0.0014022252266685862,10,Visit disease flags

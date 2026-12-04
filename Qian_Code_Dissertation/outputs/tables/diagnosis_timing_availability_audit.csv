@@ -1,0 +1,3 @@
+source_table,available_columns,timestamp_columns,timestamp_available,preoperative_availability_verifiable
+Patient history,"mrn, diagnosis_code, dx_name",,False,False
+Visit diagnosis,"LOG_ID, mrn, diagnosis_code, dx_name",,False,False

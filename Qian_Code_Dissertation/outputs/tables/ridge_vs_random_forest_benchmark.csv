@@ -1,0 +1,3 @@
+model,analysis_role,categorical_preprocessing,numeric_preprocessing,tuning_scope,MAE,RMSE,R2
+Model F Ridge,Main linear Model F specification,One-hot encoding,Median imputation and standardisation,Fixed Ridge alpha of 1.0,58.96008208221613,83.89040602136383,0.5590463911084013
+Random Forest benchmark,Secondary exploratory benchmark,Ordinal encoding,Median imputation without standardisation,Limited manual settings; no extensive tuning,79.90719709472667,106.23575380560432,0.29285297878123373

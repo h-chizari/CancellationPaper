@@ -1,0 +1,41 @@
+
+# 1. Raw MOVER data — keep locally, do not upload
+
+/data/original_data/
+
+
+
+# 2. Python temporary files
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+
+
+# 3. Virtual environments
+
+.venv/
+venv/
+env/
+
+
+
+# 4. Operating system files
+
+.DS_Store
+Thumbs.db
+
+
+
+# 5. Credentials and sensitive local settings
+
+.env
+.env.*
+!.env.example
+
+
+
+# 6. Local archives
+
+/outputs.zip
