@@ -1,0 +1,34 @@
+{
+  "status": "exploratory_not_frozen",
+  "split": "validation",
+  "model": "P1",
+  "source_summary_sha256": "3b708923802f308849743710d32d2930521affee1b88e202ec43a0f376328b7c",
+  "source_manifest_sha256": "f1094149f58300e852cd4c08174818d9994c3979285d8b636dd35d964d0709e5",
+  "metrics": [
+    "total_actual_overtime",
+    "total_start_delay",
+    "mean_actual_start"
+  ],
+  "method": "weighted Euclidean distance to min-max ideal; all grid points define scaling",
+  "scaling": {
+    "minimum": [
+      410.2024401623526,
+      64.1152416360218,
+      199.64098161465415
+    ],
+    "maximum": [
+      964.7569955330882,
+      326.92658276598024,
+      307.3999610105203
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "tie_rule": "nondominated then smallest lambda within 1e-12",
+  "n_cases": 8,
+  "n_rooms": 3,
+  "capacity": 480.0
+}

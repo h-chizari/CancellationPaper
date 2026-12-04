@@ -1,0 +1,16 @@
+{
+  "source_summary_sha256": "3b708923802f308849743710d32d2930521affee1b88e202ec43a0f376328b7c",
+  "source_manifest_sha256": "f1094149f58300e852cd4c08174818d9994c3979285d8b636dd35d964d0709e5",
+  "seed": 42,
+  "bootstrap": 10000,
+  "ci": "pointwise paired percentile bootstrap; exploratory",
+  "difference": "fixed minus case_specific",
+  "pareto_metrics": [
+    "total_actual_overtime",
+    "total_start_delay",
+    "mean_actual_start"
+  ],
+  "selection": "none",
+  "numpy_version": "2.2.6",
+  "pandas_version": "2.3.3"
+}

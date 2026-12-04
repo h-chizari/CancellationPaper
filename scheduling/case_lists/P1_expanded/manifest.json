@@ -1,0 +1,18 @@
+{
+  "n_lists": 50,
+  "n_cases": 8,
+  "rooms": 3,
+  "capacity": 480.0,
+  "turnover": 20.0,
+  "seed": 42,
+  "max_attempts": 100000,
+  "model": "P1",
+  "split": "validation",
+  "pool_n": 8715,
+  "ordinary": "[0.8,1.0]",
+  "overloaded": "(1.0,1.2]",
+  "sampling": "rejection sampling, no patient reuse, alternating scenarios",
+  "numpy_version": "2.2.6",
+  "prediction_sha256": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+  "case_lists_sha256": "c6457ab16bc8b450c94d6ecf9b614e140a11d636153951e58fd7c35b60419770"
+}

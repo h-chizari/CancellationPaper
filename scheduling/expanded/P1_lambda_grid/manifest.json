@@ -1,0 +1,42 @@
+{
+  "split": "validation",
+  "model": "P1",
+  "case_list_manifest_sha256": "b3df2fa0e0121f5d76e91f6f2d64c472878b13c7b27d82649f7befc2bd3fef5b",
+  "case_lists_sha256": "c6457ab16bc8b450c94d6ecf9b614e140a11d636153951e58fd7c35b60419770",
+  "prediction_sha256": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+  "cohort_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+  "lambdas": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "time_limit": 60.0,
+  "n_runs": 2200,
+  "rooms": 3,
+  "capacity": 480.0,
+  "turnover": 20.0,
+  "n_cases": 8,
+  "numpy_version": "2.2.6",
+  "scipy_version": "1.15.3",
+  "pandas_version": "2.3.3",
+  "module_sha256": {
+    "17_scheduling_optimizer": "b8b3dfc69ca88b6a23229a512042b600bed1d28796e8a34f78f0b86bbe7a0ce1",
+    "18_realised_replay": "d49083776d225515a50ea3143306e5d1afeaa73fa9392accc8d7eb9b95a09d6c",
+    "19_buffer_policies": "933bd93c3450cd152574c6bb6d9219fcbd51249058c342ded1060c0e1739b107",
+    "20_generate_case_lists": "01ed85d28c4527ba8d7ea180efa99b8113ccde9a58dfe712d6a4d8948b7d258c"
+  },
+  "runner_sha256": "5bec67e5925acdb22f34f530cc50d42e67c09e6a4fad30af782260f0e1128d72",
+  "outputs": {
+    "case_results_PRIVATE.csv": "7fabe23245a7ddeb24a50555b6d18b51901379114095a3bc0fab1e2568fa1000",
+    "experiment_summary.csv": "3b708923802f308849743710d32d2930521affee1b88e202ec43a0f376328b7c",
+    "room_results.csv": "3c9cc978299d03dc5ab1d0c33b4151606e4d402915f9657a042b778fd52f31dd"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "exploratory_validation_only",
+  "model": "P1",
+  "candidate": 0.4,
+  "weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "bootstrap": 10000,
+  "seed": 42,
+  "reference_patients": 800,
+  "independent_patients": 800,
+  "patient_overlap": 0,
+  "reference_manifest_sha256": "9589cfab0fcdbd74fc008f8f64b7df0516736978a393a9fa3e812edc9c455133",
+  "independent_manifest_sha256": "31ac9fa5e9e6530d28ffecbe702eb720a28c147c2a140766990c6e15305c4c17",
+  "reference_lists_sha256": "c6457ab16bc8b450c94d6ecf9b614e140a11d636153951e58fd7c35b60419770",
+  "independent_lists_sha256": "569b529fb3367a7de0edd72f83ee9767d3cff5ee0ce55c9729d3b98ab085fbf8",
+  "scaling": "separate cohort min-max; regret within cohort only",
+  "selection": "reference candidate unchanged; independent optimum diagnostic only",
+  "outputs": {
+    "candidate_paired_statistics.csv": "d381904faafb7bd6d3e166e43dc11f97ed3db62fbfda902b7b8933aa211a0486",
+    "lambda_rankings.csv": "3020072e6f45a9983ccc3075c193f3cc94e0239ce186cf532194e360c8d3392a",
+    "scenario_tradeoffs.csv": "5798790e24ad583a3ad4038b4bce44235b394984c922aac316fd622743d10e29",
+    "solver_diagnostics.csv": "16c6d35094c63d644e3bbd7b9245abd20a0fc11bf050013f4f23f2a74bd7810b",
+    "stability_summary.csv": "d27bf287f485835e2d904aa01e79d8ae10aa3440c28acdee374f9cab1840721e"
+  }
+}

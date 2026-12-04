@@ -1,0 +1,31 @@
+{
+  "n_lists": 50,
+  "n_cases": 8,
+  "rooms": 3,
+  "capacity": 480.0,
+  "turnover": 20.0,
+  "seed": 43,
+  "max_attempts": 100000,
+  "model": "P1",
+  "split": "validation",
+  "pool_n": 8715,
+  "ordinary": "[0.8,1.0]",
+  "overloaded": "(1.0,1.2]",
+  "sampling": "rejection sampling, no patient reuse, alternating scenarios",
+  "numpy_version": "2.2.6",
+  "prediction_sha256": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+  "case_lists_sha256": "569b529fb3367a7de0edd72f83ee9767d3cff5ee0ce55c9729d3b98ab085fbf8",
+  "exclusion_sources": [
+    {
+      "case_lists_sha256": "c6457ab16bc8b450c94d6ecf9b614e140a11d636153951e58fd7c35b60419770",
+      "manifest_sha256": "b3df2fa0e0121f5d76e91f6f2d64c472878b13c7b27d82649f7befc2bd3fef5b",
+      "n_patients": 800
+    }
+  ],
+  "excluded_patients": 800,
+  "eligible_cases": 6854,
+  "eligible_patients": 4911,
+  "selected_patients": 800,
+  "historical_patient_overlap": 0,
+  "cohort_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411"
+}

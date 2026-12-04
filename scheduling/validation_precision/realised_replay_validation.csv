@@ -1,0 +1,16 @@
+test,status,actual_starts,actual_finishes,total_delay,overtime
+on_time,PASS,0;140;260,400,0,0
+delay_propagation,PASS,0;180;280,440,60,0
+no_early_start,PASS,0;140,240,0,0
+delay_recovery,PASS,0;180;260,400,40,0
+overtime,PASS,0;470,550,50,70
+exact_capacity,PASS,0,480,0,0
+empty_rooms,PASS,0,0;0;150,0,0
+parallel_rooms,PASS,0;0,100;200,0,0
+missing_id,PASS,,,,
+extra_id,PASS,,,,
+nan_duration,PASS,,,,
+zero_duration,PASS,,,,
+turnover_mismatch,PASS,,,,
+capacity_mismatch,PASS,,,,
+overlap,PASS,,,,

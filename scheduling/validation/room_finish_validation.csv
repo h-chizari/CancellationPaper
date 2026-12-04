@@ -1,0 +1,13 @@
+test,status,room_finishes,overtime,unused_capacity,objective,mip_gap
+single_case,PASS,120,0.0,360.0,150.0,0.0
+empty_rooms,PASS,0;0;120,0.0,1320.0,402.0,0.0
+three_cases_one_room,PASS,400,0.0,80.0,220.0,0.0
+exact_capacity,PASS,480,0.0,0.0,240.0,0.0
+overtime,PASS,520,40.0,0.0,300.0,0.0
+balanced_two_rooms,PASS,220;220,0.0,520.0,240.0,0.0
+uncapped_duration,PASS,400,0.0,80.0,220.0,0.0
+mixed_load,PASS,300;300;350,0.0,490.0,302.5,0.0
+overloaded,PASS,520;520;520,120.0,0.0,380.0,0.0
+reject_duplicate_id,PASS,,,,,
+reject_zero_duration,PASS,,,,,
+reject_nan,PASS,,,,,
