@@ -17,6 +17,8 @@ ROOT = R.ROOT
 REPLICATES, SEED, BATCH_SIZE = 10_000, 42, 128
 PERCENTILES = (2.5, 97.5)
 TOL = 1e-10
+SMOKE_TYPE = "phase26_system_acceptance_smoke"
+SMOKE_LABEL = "SMOKE TEST — NOT FOR MANUSCRIPT RESULTS"
 METRICS = {
     "p50_mae": ("primary", "minutes", 1.),
     "p90_pinball": ("primary", "minutes", 1.),
@@ -75,11 +77,16 @@ def sha_file(path):
     return R.sha(path.read_bytes())
 
 
-def read_manifest(directory, pin=None):
+def read_manifest(directory, pin=None, *, smoke=False):
     path = directory / "manifest.json"
     digest = sha_file(path)
     require(pin is None or digest == pin.lower(), "Input manifest checksum mismatch")
     manifest = R.read_json(path)
+    if smoke:
+        require(manifest.get("run_type") == SMOKE_TYPE and manifest.get("run_label") == SMOKE_LABEL,
+                "Explicit Smoke provenance is required")
+    else:
+        require(manifest.get("run_type", "formal") == "formal", "Formal evaluation rejects Smoke artifacts")
     require(manifest["status"] == "complete" and manifest["units"] == 10
             and manifest["test_access"] == "structural_keys_only", "Incomplete or non-validation source run")
     stats = manifest["statistics"]
@@ -124,11 +131,15 @@ def verify_provenance(manifest, current, root):
                         "Invalid archived CRLF provenance")
 
 
-def csv_table(path, *, private=False):
+def csv_table(path, *, private=False, smoke=False):
     dtype = {R.PROC: str}
     if private:
         dtype.update({R.ID: str, "CROSSING": str, "UNSEEN": str, "FALLBACK": str})
-    return pd.read_csv(path, dtype=dtype, keep_default_na=False, float_precision="round_trip")
+    frame = pd.read_csv(path, dtype=dtype, keep_default_na=False, float_precision="round_trip")
+    if smoke:
+        require("run_label" in frame and frame.run_label.eq(SMOKE_LABEL).all(), "Missing Smoke table label")
+        frame = frame.drop(columns="run_label")
+    return frame
 
 
 def close(actual, expected, error):
@@ -209,7 +220,9 @@ def validate_units(frames, archive, summaries, private, historical=None):
             predictions = data.drop(columns=["CROSSING", "P90_RAW"])
         else:
             source = "case_level_raw"
-            data["P90_RAW"] = pd.to_numeric(data.P90_RAW, errors="coerce")
+            # This column is read as text when archived rows are blank. Use the
+            # same round-trip float conversion as the official quantile columns.
+            data["P90_RAW"] = data.P90_RAW.map(float)
             predictions = data
         if model == "P0":
             data["FALLBACK"] = boolean_column(data.FALLBACK)
@@ -235,14 +248,14 @@ def validate_units(frames, archive, summaries, private, historical=None):
     return evaluated, max(errors)
 
 
-def check_companions(directory, frames, units):
-    counts = csv_table(directory / "private/training_procedure_counts_PRIVATE.csv").set_index(
+def check_companions(directory, frames, units, *, smoke=False):
+    counts = csv_table(directory / "private/training_procedure_counts_PRIVATE.csv", smoke=smoke).set_index(
         ["train_panel", R.PROC])["training_cases"]
     expected = {(panel, proc): n for panel, parts in frames.items()
                 for proc, n in parts["train"][R.PROC].value_counts().items()}
     require(counts.index.is_unique and counts.to_dict() == expected, "Training procedure dictionary differs")
-    inventory = csv_table(directory / "cohort_inventory.csv").set_index(["panel", "split"])
-    support = csv_table(directory / "procedure_support.csv").set_index("unit_id")
+    inventory = csv_table(directory / "cohort_inventory.csv", smoke=smoke).set_index(["panel", "split"])
+    support = csv_table(directory / "procedure_support.csv", smoke=smoke).set_index("unit_id")
     require(inventory.index.is_unique and len(inventory) == 6
             and support.index.is_unique and set(support.index) == set(units),
             "Unexpected cohort inventory or support units")
@@ -261,22 +274,29 @@ def check_companions(directory, frames, units):
     return max(errors)
 
 
-def load_input(directory, root, pin=None):
+def load_input(directory, root, pin=None, *, smoke_setup=None):
     base = root / "outputs/predictions/robustness"
     require(directory.parent == base and directory.resolve() == directory and directory.is_dir(),
             "Input must be a completed Phase 26.1 run directly under robustness")
-    manifest, digest = read_manifest(directory, pin)
+    smoke = smoke_setup is not None
+    manifest, digest = read_manifest(directory, pin, smoke=smoke)
     for name in OUTPUTS:
         if name.startswith("private/"):
             require(R.git(root, "check-ignore", "--quiet", "--", (directory / name).relative_to(root),
                           ok=(0, 1)).returncode == 0, "Private input is not Git-ignored")
     frames, archive, historical, provenance = R.preflight(root)
     verify_provenance(manifest, provenance, root)
-    units, error = validate_units(frames, archive, csv_table(directory / "evaluation_metrics.csv"),
-                                  csv_table(directory / "private/predictions_PRIVATE.csv", private=True),
+    if smoke:
+        frames, expected = smoke_setup(frames)
+        require(manifest["sampling"] == expected, "Smoke panel provenance mismatch")
+        # The saved Master prediction panel is reduced. Historical full-panel reproduction
+        # is checked separately by the system driver, before sampling.
+        historical = None
+    units, error = validate_units(frames, archive, csv_table(directory / "evaluation_metrics.csv", smoke=smoke),
+                                  csv_table(directory / "private/predictions_PRIVATE.csv", private=True, smoke=smoke),
                                   historical)
-    error = max(error, check_companions(directory, frames, units))
-    read_manifest(directory, digest)
+    error = max(error, check_companions(directory, frames, units, smoke=smoke))
+    read_manifest(directory, digest, smoke=smoke)
     return units, {name: frame["validation"] for name, frame in frames.items()}, error, dict(
         run=directory.relative_to(root).as_posix(), manifest_sha256=digest,
         externally_pinned_manifest=pin is not None, phase_26_1=manifest,
@@ -475,13 +495,21 @@ def write_json(path, value):
 
 def write_output(path, table, diagnostics, integrity, source):
     path.mkdir(parents=True, exist_ok=False)
-    pd.DataFrame(diagnostics).to_csv(path / "bootstrap_diagnostics.csv", mode="x", index=False)
-    write_json(path / "statistics_integrity.json", integrity)
+    smoke = source.get("phase_26_1", {}).get("run_type") == SMOKE_TYPE
+    label = dict(run_type=SMOKE_TYPE, run_label=SMOKE_LABEL) if smoke else {}
+    diagnostics = pd.DataFrame(diagnostics)
+    if smoke:
+        diagnostics.insert(0, "run_label", SMOKE_LABEL)
+    diagnostics.to_csv(path / "bootstrap_diagnostics.csv", mode="x", index=False)
+    write_json(path / "statistics_integrity.json", {**label, **integrity})
     if table is not None:
+        if smoke:
+            table = table.assign(run_label=SMOKE_LABEL)
         table.to_csv(path / "paired_contrasts.csv", mode="x", index=False)
     files = sorted(path.iterdir())
     write_json(path / "manifest.json", dict(
-        status=integrity["status"], source=source, git_commit=R.git(ROOT, "rev-parse", "HEAD").stdout.strip(),
+        **label, status=integrity["status"], source=source,
+        git_commit=R.git(ROOT, "rev-parse", "HEAD").stdout.strip(),
         code={name: sha_file(ROOT / "scripts" / name) for name in (
             *CODE, Path(__file__).name, "26_validate_prediction_robustness_statistics.py")},
         python_version=sys.version.split()[0],

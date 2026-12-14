@@ -1,0 +1,175 @@
+{
+  "phase": "26.5",
+  "status": "complete_pending_final_deliverable_review",
+  "formal_sources_only": true,
+  "sources": {
+    "outputs/predictions/phase26_execution/summary.md": {
+      "sha256": "cd5cec87eeb751d225ac67e026df3d7fc250de98390f4aca6f1133c2eee1c678",
+      "bytes": 9891
+    },
+    "outputs/predictions/phase26_execution/manifest.json": {
+      "sha256": "581fc0913b8cf697548dc135d3c6bb973bbb1475d251dfb4497679aacebae05b",
+      "bytes": 4925
+    },
+    "outputs/predictions/phase26_execution/experiment_integrity.json": {
+      "sha256": "6518bd15f9070e553f7196936b9b546939e8cd906a4ce74d6ebe0876ddcd1bbe",
+      "bytes": 6002
+    },
+    "outputs/predictions/phase26_execution/statistics_integrity.json": {
+      "sha256": "978bc120e11ad4e9dd3321a9231b882170499a5702f0d0b19a3f620d6dca0bb1",
+      "bytes": 607
+    },
+    "outputs/predictions/phase26_execution/post_run_integrity_addendum.json": {
+      "sha256": "592f0a0cd0c475c3cb3eca310abdd7a026c0d96edd35ee5a9e9246ae7651cf6c",
+      "bytes": 783
+    },
+    "outputs/predictions/phase26_execution/preflight.json": {
+      "sha256": "e3ce3a1c702fa8313a90952f6f975d83bda1dbbdc54f4186b8c062de826b972d",
+      "bytes": 52442
+    },
+    "outputs/predictions/robustness/phase26_run/cohort_inventory.csv": {
+      "sha256": "d91e843d0ae451c9efb86031217dfd47dce2f4d0bf52c4c072f11594c55b2a5c",
+      "bytes": 686
+    },
+    "outputs/predictions/robustness/phase26_run/evaluation_metrics.csv": {
+      "sha256": "37994bf346501a56528b41ae8c3167f201c5048a7538f674f52460014add505c",
+      "bytes": 3876
+    },
+    "outputs/predictions/robustness/phase26_run/procedure_support.csv": {
+      "sha256": "8d8e386eee42519981fdc628b23e8a9c1bfdb51ad0a9b715448313d06cf76e47",
+      "bytes": 1100
+    },
+    "outputs/predictions/robustness/phase26_run/manifest.json": {
+      "sha256": "51c003f0a66bb97fb87521a1898333ea6cb46ec0c690744b59a3df06424c6d4a",
+      "bytes": 10378
+    },
+    "outputs/predictions/robustness_statistics/phase26_run/paired_contrasts.csv": {
+      "sha256": "0bc7371a1e127b454b786ca7054dccd06b4c51ade7f197ba4ad5f75b45222dac",
+      "bytes": 30969
+    },
+    "outputs/predictions/robustness_statistics/phase26_run/bootstrap_diagnostics.csv": {
+      "sha256": "c377a8f9915cc64ee3e73749f9aadf5e8e0a79d4a2b740cbf74b487c84ef87ca",
+      "bytes": 829
+    },
+    "outputs/predictions/robustness_statistics/phase26_run/manifest.json": {
+      "sha256": "2bc995b0eae3ca1a82d48809412047932f76b3ed3af108aa3dc35ea44c624b5f",
+      "bytes": 15704
+    }
+  },
+  "deliverables": {
+    "reports/Phase_26_calibration_and_procedure_support.png": {
+      "sha256": "706077289bfde1a989b8abfa2640ace4c203ecf5eda82c2dca2c8a5b3ccaebfe",
+      "bytes": 284576,
+      "pixels": [
+        3452,
+        2178
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/Phase_26_evaluation_subset_effects.png": {
+      "sha256": "6aaf42ff914a45da490b5f202cc31690d18a27093c69044d650dcbd74bd210ef",
+      "bytes": 227246,
+      "pixels": [
+        4034,
+        1439
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/Phase_26_prediction_performance.png": {
+      "sha256": "d6699f025b37fa295d3759c381cc3e8fe7631ee20983d687525afbb74fefe6dd",
+      "bytes": 190438,
+      "pixels": [
+        3357,
+        1324
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/Phase_26_prediction_robustness_interval_inventory.md": {
+      "sha256": "75877151c5c03a0d9db612fdfea6605f61690f755c337b7a31d3619221e82a03",
+      "bytes": 13767
+    },
+    "reports/Phase_26_prediction_robustness_manuscript_conclusions.md": {
+      "sha256": "fe0334b50bb157507ac0da4832f9f6e1750a8de53fb7cc3dcc68b1d379b13071",
+      "bytes": 19087
+    },
+    "reports/Phase_26_prediction_robustness_results.csv": {
+      "sha256": "8cf83837d9ae338441e2d0bb93e36b7050029d474f907a9ddcaf4c6bf36952a6",
+      "bytes": 43480
+    },
+    "reports/Phase_26_training_cohort_effects.png": {
+      "sha256": "1d473b12e89b6c407c2140fa4ed41ab1a7fb6010b410215c95b313c7037e4173",
+      "bytes": 197977,
+      "pixels": [
+        4034,
+        1263
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/Research_progress.md": {
+      "sha256": "5b5ab6496a44637c5be63a7018fab0ff075c081d73aa5d3f9f7c6d8d2b8002be",
+      "bytes": 3015
+    }
+  },
+  "checks": {
+    "evaluation_units": 10,
+    "prediction_evaluations": 79370,
+    "contrasts": 15,
+    "pointwise_intervals": 75,
+    "archived_endpoints_matched_exactly": 150,
+    "aggregate_csv_rows": 91,
+    "comparisons_reconciled_at_source_precision": true,
+    "max_absolute_arithmetic_residual": 1.5916157281026244e-11,
+    "public_csv_case_patient_identifier_fields": 0,
+    "historical_files_verified_before": 255,
+    "historical_files_unchanged_after": 254,
+    "authorized_progress_edit": 1,
+    "smoke_archive_files_unchanged": 32,
+    "formal_archive_manifests_and_payloads_verified": true,
+    "figures_opened_and_visually_inspected": 4,
+    "figure_source_artist_counts": {
+      "performance": 18,
+      "evaluation_forest": 24,
+      "training_forest": 16,
+      "diagnostics": 30
+    },
+    "privacy": {
+      "private_directory_inheritance_restricted_in_phase26_4": true,
+      "private_files_git_ignored": true
+    },
+    "tracked_progress": {
+      "total": 11,
+      "completed": 3,
+      "pending": 8
+    }
+  },
+  "authorized_edits": {
+    "reports/Research_progress.md": {
+      "before_sha256": "c2fcf75fed24cdb449ac470c99bca98d7ee1847bc797d96392c9d7dfe32a4e74",
+      "after_sha256": "5b5ab6496a44637c5be63a7018fab0ff075c081d73aa5d3f9f7c6d8d2b8002be"
+    }
+  },
+  "git_archive": {
+    "aggregate_csv": "Local aggregate deliverable under existing *.csv rule",
+    "existing_rule": "Unified_Dataset/.gitignore:7",
+    "precise_exception_for_review": "!/reports/Phase_26_prediction_robustness_results.csv",
+    "gitignore_changed": false
+  },
+  "methods": {
+    "intervals": "Copied from formal archive. No bootstrap replay in Phase 26.5",
+    "new_prediction_fits": 0,
+    "scheduling_runs": 0,
+    "held_out_test_evaluated": false
+  }
+}
