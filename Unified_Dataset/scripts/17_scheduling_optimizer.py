@@ -12,10 +12,43 @@ class Case:
     planned_duration: float
 
 
-def optimize_schedule(cases, n_rooms=3, capacity=480., turnover=20., time_limit=60.):
+class ScheduleSolveError(RuntimeError):
+    """The solver did not return a certified optimum."""
+
+    def __init__(self, result):
+        super().__init__(f'MILP did not certify optimality: {result.message}')
+        self.status_code = result.status
+        self.mip_gap = getattr(result, 'mip_gap', None)
+        self.dual_bound = getattr(result, 'mip_dual_bound', None)
+
+
+def build_contiguous_plan(room_cases, *, capacity, turnover, balance_weight):
+    """Time validated, ordered cases in each room, starting at time zero."""
+    schedule, rooms = [], []
+    for room_id, cases in enumerate(room_cases, 1):
+        end = 0.
+        for slot, case in enumerate(cases, 1):
+            start = end + (turnover if slot > 1 else 0.)
+            end = start + case.planned_duration
+            schedule.append(dict(case_id=case.case_id, room_id=room_id, sequence=slot,
+                                 planned_start=float(start), planned_duration=float(case.planned_duration),
+                                 planned_end=float(end)))
+        rooms.append(dict(room_id=room_id, n_cases=len(cases), finish=float(end),
+                          overtime=float(max(end-capacity, 0)), unused_capacity=float(max(capacity-end, 0))))
+    finish = np.array([r['finish'] for r in rooms])
+    ot = np.maximum(finish-capacity, 0)
+    idle = np.maximum(capacity-finish, 0)
+    makespan, load_gap = finish.max(), finish.max() - finish.min()
+    objective = float(ot.sum() + .25 * idle.sum() + .5 * makespan + balance_weight * load_gap)
+    return dict(schedule=schedule, rooms=rooms, objective=objective, makespan=float(makespan),
+                load_gap=float(load_gap), total_overtime=float(ot.sum()), total_unused_capacity=float(idle.sum()))
+
+
+def optimize_schedule(cases, n_rooms=3, capacity=480., turnover=20., time_limit=60., *, balance_weight=0.1):
     """Use exactly min(N,K) rooms; all cases ready at zero, no planned gaps.
     Room sequence is input order, not an optimized decision. Return planned
     schedule and solver metadata. Reject nonoptimal solves for this pilot.
+    balance_weight is the finite, nonnegative penalty per minute of load gap.
     """
     cases = list(cases)
     n, k = len(cases), n_rooms
@@ -23,6 +56,12 @@ def optimize_schedule(cases, n_rooms=3, capacity=480., turnover=20., time_limit=
         raise ValueError('Require at least one case and one room')
     if not np.isfinite([capacity, turnover, time_limit]).all() or capacity <= 0 or turnover < 0 or time_limit <= 0:
         raise ValueError('Invalid scheduling parameters')
+    try:
+        balance_weight = float(balance_weight)
+    except (TypeError, ValueError, OverflowError) as exc:
+        raise ValueError('balance_weight must be finite and nonnegative') from exc
+    if not np.isfinite(balance_weight) or balance_weight < 0:
+        raise ValueError('balance_weight must be finite and nonnegative')
     ids = [c.case_id for c in cases]
     if any(not isinstance(i, str) or not i.strip() for i in ids) or len(set(ids)) != n:
         raise ValueError('Case IDs must be nonempty unique strings')
@@ -34,7 +73,7 @@ def optimize_schedule(cases, n_rooms=3, capacity=480., turnover=20., time_limit=
     used, C, OT, IDLE = [np.arange(n*k+j*k,n*k+(j+1)*k) for j in range(4)]
     mx, mn = n*k+4*k, n*k+4*k+1
     size = mn+1
-    obj = np.zeros(size); obj[OT]=1; obj[IDLE]=.25; obj[mx]=.6; obj[mn]=-.1
+    obj = np.zeros(size); obj[OT]=1; obj[IDLE]=.25; obj[mx]=.5+balance_weight; obj[mn]=-balance_weight
     upper = np.full(size, np.inf); upper[x.ravel()]=1; upper[used]=1
     integ = np.zeros(size); integ[x.ravel()]=1; integ[used]=1
     rows=[]; lows=[]; highs=[]
@@ -57,23 +96,23 @@ def optimize_schedule(cases, n_rooms=3, capacity=480., turnover=20., time_limit=
              constraints=LinearConstraint(np.asarray(rows),lows,highs),
              options={'time_limit':time_limit,'mip_rel_gap':0.0,'mip_feasibility_tolerance': 1e-9})
     if res.status != 0 or res.x is None:
-        raise RuntimeError(f'MILP did not certify optimality: {res.message}')
+        raise ScheduleSolveError(res)
     raw=res.x[x]; assignment=np.rint(raw).astype(int)
     if not np.allclose(raw,assignment,atol=1e-6,rtol=0) or not (assignment.sum(axis=1)==1).all():
         raise RuntimeError('Invalid assignment')
-    schedule=[]; rooms=[]
-    for r in range(k):
-        indices=np.flatnonzero(assignment[:,r]); end=0.
-        for slot,i in enumerate(indices,1):
-            start=end+(turnover if slot>1 else 0.)
-            end=start+d[i]
-            schedule.append(dict(case_id=ids[i],room_id=r+1,sequence=slot,planned_start=float(start),planned_duration=float(d[i]),planned_end=float(end)))
-        rooms.append(dict(room_id=r+1,n_cases=len(indices),finish=float(end),overtime=float(max(end-capacity,0)),unused_capacity=float(max(capacity-end,0))))
+    room_cases = [[Case(ids[i], d[i]) for i in np.flatnonzero(assignment[:,r])] for r in range(k)]
+    plan = build_contiguous_plan(room_cases, capacity=capacity, turnover=turnover, balance_weight=balance_weight)
+    rooms = plan['rooms']
     finish=np.array([r['finish'] for r in rooms]); ot=np.maximum(finish-capacity,0); idle=np.maximum(capacity-finish,0)
-    actual_obj=float(ot.sum()+.25*idle.sum()+.5*finish.max()+.1*(finish.max()-finish.min()))
-    for calculated, solver in [(finish,res.x[C]),(ot,res.x[OT]),(idle,res.x[IDLE]),([finish.max(),finish.min()],[res.x[mx],res.x[mn]]),([actual_obj],[res.fun])]:
+    min_finish = finish.min()
+    # Cmin can be slack when its weight is zero or below solver precision.
+    # Check its upper bound and use the objective check to test its weighted contribution.
+    if not np.isfinite(res.x[mn]) or res.x[mn] > min_finish + 1e-5 + 1e-8 * abs(res.x[mn]):
+        raise RuntimeError('Reconstructed schedule disagrees with MILP')
+    for calculated, solver in [(finish,res.x[C]),(ot,res.x[OT]),(idle,res.x[IDLE]),(plan['makespan'],res.x[mx]),(plan['objective'],res.fun)]:
         if not np.allclose(calculated,solver,atol=1e-5,rtol=1e-8):
             raise RuntimeError('Reconstructed schedule disagrees with MILP')
     if sum(r['n_cases']>0 for r in rooms)!=min(n,k): raise RuntimeError('Room count mismatch')
     if not np.isclose(finish.sum(),d.sum()+turnover*(n-min(n,k)),atol=1e-5): raise RuntimeError('Workload mismatch')
-    return dict(schedule=schedule,rooms=rooms,objective=actual_obj,makespan=float(finish.max()),load_gap=float(finish.max()-finish.min()),total_overtime=float(ot.sum()),total_unused_capacity=float(idle.sum()),solver='scipy.optimize.milp (HiGHS)',status='optimal',mip_gap=float(res.mip_gap),dual_bound=float(res.mip_dual_bound))
+    return dict(**plan, solver='scipy.optimize.milp (HiGHS)', status='optimal',
+                mip_gap=float(res.mip_gap), dual_bound=float(res.mip_dual_bound))

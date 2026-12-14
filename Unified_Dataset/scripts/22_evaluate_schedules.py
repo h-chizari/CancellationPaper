@@ -45,12 +45,26 @@ def load(folder):
 def pareto(a):
     return [not np.any(np.all(a<=x,axis=1)&np.any(a<x,axis=1)) for x in a]
 
+def policy_differences(wide):
+    """Return Fixed Buffer minus Case-specific Buffer for each paired metric."""
+    return pd.DataFrame({m: wide[m]['fixed'] - wide[m]['case_specific'] for m in METRICS})
+
+
+def bootstrap_means(values, draws):
+    """Compute mean replicates using caller-supplied paired row indices."""
+    return values[draws].mean(axis=1)
+
+
+def percentile_ci95(replicates):
+    return np.quantile(replicates, [.025, .975])
+
+
 def evaluate(df,wide,seed=42,n_boot=10000):
     require(n_boot>=1000,'Use at least 1000 bootstrap draws')
     means=df.groupby(['scenario','risk_lambda','policy'])[METRICS].agg(['mean','std','count'])
     means.columns=['_'.join(x) for x in means.columns]
     means=means.reset_index()
-    diffs=pd.DataFrame({m:wide[m]['fixed']-wide[m]['case_specific'] for m in METRICS}).reset_index()
+    diffs=policy_differences(wide).reset_index()
     rows=[]; rng=np.random.default_rng(seed)
     for scenario,g in diffs.groupby('scenario'):
         ids=sorted(g.list_id.unique()); n=len(ids)
@@ -59,7 +73,7 @@ def evaluate(df,wide,seed=42,n_boot=10000):
         for lam,h in g.groupby('risk_lambda'):
             h=h.set_index('list_id').loc[ids]
             for m in METRICS:
-                x=h[m].to_numpy(); lo,hi=np.quantile(x[draws].mean(axis=1),[.025,.975])
+                x=h[m].to_numpy(); lo,hi=percentile_ci95(bootstrap_means(x,draws))
                 rows.append(dict(scenario=scenario,risk_lambda=lam,metric=m,n_pairs=n,mean_difference=x.mean(),median_difference=np.median(x),ci95_low=lo,ci95_high=hi,specific_wins=int((x>1e-8).sum()),ties=int((abs(x)<=1e-8).sum()),fixed_wins=int((x< -1e-8).sum())))
     paired=pd.DataFrame(rows)
     # Equal weighting of policies within each scenario; equal weighting of scenarios overall.

@@ -6,12 +6,13 @@ opt=importlib.import_module('17_scheduling_optimizer')
 def close(a,b):
     if not math.isclose(a,b,abs_tol=1e-6,rel_tol=1e-9): raise AssertionError((a,b))
 
-def brute(d,k,t=20,cap=480):
+def brute(d,k,t=20,cap=480,balance_weight=0.1):
     best=math.inf
     for a in itertools.product(range(k),repeat=len(d)):
         if len(set(a))!=min(len(d),k): continue
         f=[sum(d[i] for i,r in enumerate(a) if r==j)+t*max(a.count(j)-1,0) for j in range(k)]
-        v=sum(max(z-cap,0)+.25*max(cap-z,0) for z in f)+.5*max(f)+.1*(max(f)-min(f))
+        v = (sum(max(z-cap,0)+.25*max(cap-z,0) for z in f)
+             + .5 * max(f) + balance_weight * (max(f) - min(f)))
         best=min(best,v)
     return best
 
@@ -39,6 +40,26 @@ def run(output):
         try: opt.optimize_schedule(cases)
         except ValueError: results.append(dict(test=name,status='PASS'))
         else: raise AssertionError(name)
+    durations = [100, 180, 240, 90, 300]
+    cases = [opt.Case(str(i), duration) for i, duration in enumerate(durations)]
+    for weight in (0., .1, .25, .5, .37, 1e-12):
+        plan = opt.optimize_schedule(cases, balance_weight=weight)
+        finishes = [room['finish'] for room in plan['rooms']]
+        close(plan['objective'], brute(durations, 3, balance_weight=weight))
+        close(plan['load_gap'], max(finishes) - min(finishes))
+        results.append(dict(test=f'balance_weight_{weight:g}', status='PASS'))
+    default = opt.optimize_schedule(cases, 3, 480., 20., 60.)
+    assert default == opt.optimize_schedule(cases, balance_weight=.1)
+    results.append(dict(test='balance_weight_default_legacy_call', status='PASS'))
+    for name, weight in [('negative', -.1), ('nan', math.nan), ('positive_infinity', math.inf),
+                         ('negative_infinity', -math.inf), ('nonnumeric', 'invalid'), ('none', None)]:
+        try:
+            opt.optimize_schedule(cases, balance_weight=weight)
+        except ValueError as exc:
+            assert 'balance_weight' in str(exc)
+        else:
+            raise AssertionError(f'Accepted invalid balance_weight: {name}')
+        results.append(dict(test=f'reject_balance_weight_{name}', status='PASS'))
     with (output/'room_finish_validation.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=['test','status','room_finishes','overtime','unused_capacity','objective','mip_gap']);w.writeheader();w.writerows(results)
     for r in results: print(r)

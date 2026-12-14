@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "phase": "25.5",
+  "purpose": "Archive and remediation provenance",
+  "workspace_relative_to_repository": "Unified_Dataset",
+  "governing_project_note": "README.md#11-data-governance",
+  "original_audit": {
+    "Phase_25_final_deliverable_audit.md": "49af1ebec05894524fb4979fc8c11a66cddfc4a737460086c5252403136b8fd4",
+    "Phase_25_final_deliverable_audit.log": "57a9da0ea14ab98bdba2698e39dbfa30e12823f5473fdd27af67c48aa6fcfe2b"
+  },
+  "csv_archive": [
+    {
+      "relative_path": "reports/Scheduling_sensitivity_integrated_results.csv",
+      "bytes": 643188,
+      "sha256": "f53b863f45751dd5e6d46a64c26b7c94843e1d8ba7da995fc131700e565677d1",
+      "rows": 2080,
+      "fields": [
+        "phase",
+        "source",
+        "configuration",
+        "cohort",
+        "scenario",
+        "effect",
+        "metric",
+        "n_lists",
+        "mean_difference",
+        "ci95_low",
+        "ci95_high",
+        "ci_excludes_zero",
+        "baseline_self_contrast",
+        "difference_direction",
+        "reference_mean_difference",
+        "independent_mean_difference",
+        "direction_agrees_ignoring_zero",
+        "unit",
+        "ci_method"
+      ],
+      "source_paths": [
+        "outputs/scheduling/sensitivity/statistics/cohort_comparison.csv",
+        "outputs/scheduling/sensitivity/statistics/workload_interaction.csv",
+        "outputs/scheduling/extended_sensitivity_statistics/cohort_comparison.csv",
+        "outputs/scheduling/extended_sensitivity_statistics/workload_interaction.csv",
+        "outputs/scheduling/extended_sensitivity_statistics/standardised_overtime_statistics.csv",
+        "outputs/scheduling/sensitivity/statistics/paired_list_differences.csv",
+        "outputs/scheduling/extended_sensitivity_statistics/paired_list_differences.csv"
+      ],
+      "source_sha256": {
+        "outputs/scheduling/sensitivity/statistics/cohort_comparison.csv": "719abc5caa9ae78918c9ea74f0b5ef7f24f70f4dec853a1d52b5b97561b8a3b1",
+        "outputs/scheduling/sensitivity/statistics/workload_interaction.csv": "0cf2eda1952db8413d293ccee1e5a21fa47318bf50cb1bd4d6cc2f96e1cb6bce",
+        "outputs/scheduling/extended_sensitivity_statistics/cohort_comparison.csv": "f8159407e1f8a5606bcefcc352667fc468b5c9e8b011bdb990ef1a67ca7dd165",
+        "outputs/scheduling/extended_sensitivity_statistics/workload_interaction.csv": "c1dfbda813fcc39ce6f530cf36fc8f70f0b41bc287179f191a8eab295b71f477",
+        "outputs/scheduling/extended_sensitivity_statistics/standardised_overtime_statistics.csv": "14bc71b2e13c0f7fef681770bf7fed2298f67987b6c734b28644b04ec5f8a188",
+        "outputs/scheduling/sensitivity/statistics/paired_list_differences.csv": "af63acdef55fa505ae31cbfda06b6066be463720028414e8fb85b7742ca95352",
+        "outputs/scheduling/extended_sensitivity_statistics/paired_list_differences.csv": "7d59d95ca3366d430349cb9408970a77effab0cb96ac1c2e600b69906865c407"
+      },
+      "contents_and_rationale": "Aggregate effects and intervals by cohort, scenario, metric and configuration. No patient, case or list keys.",
+      "direct_patient_identifier": false,
+      "direct_case_identifier": false,
+      "linkable_list_level": false,
+      "n_lists_per_aggregate_min": 50,
+      "n_lists_per_aggregate_max": 200,
+      "git_ignored": false,
+      "ignore_rule": "Unified_Dataset/.gitignore:*.csv",
+      "archive_mode": "eligible_for_authorised_private_git",
+      "scope": "Authorised private research workspace/repository only; external redistribution is outside this decision.",
+      "exact_ignore_exception": "!/reports/Scheduling_sensitivity_integrated_results.csv"
+    },
+    {
+      "relative_path": "reports/Phase_25_capacity_migration_descriptive.csv",
+      "bytes": 2254,
+      "sha256": "2d837ff9edaec796bba472192f7c463a87283c2ad10938066b6e9f4e6de33ef7",
+      "rows": 8,
+      "fields": [
+        "configuration",
+        "original_scenario",
+        "adjusted_scenario",
+        "n_lists",
+        "policy_difference_total_actual_overtime",
+        "policy_difference_total_start_delay",
+        "policy_difference_mean_actual_start",
+        "policy_difference_actual_makespan",
+        "policy_difference_total_actual_overtime_480",
+        "sensitivity_effect_total_actual_overtime",
+        "sensitivity_effect_total_start_delay",
+        "sensitivity_effect_mean_actual_start",
+        "sensitivity_effect_actual_makespan",
+        "sensitivity_effect_total_actual_overtime_480"
+      ],
+      "source_paths": [
+        "outputs/scheduling/extended_sensitivity/scenario_migrations.csv",
+        "outputs/scheduling/extended_sensitivity_statistics/paired_list_differences.csv"
+      ],
+      "source_sha256": {
+        "outputs/scheduling/extended_sensitivity/scenario_migrations.csv": "e844a77af0db8a46a6595f1a9148504d4b4bd2652228bd07acef4484f8efebac",
+        "outputs/scheduling/extended_sensitivity_statistics/paired_list_differences.csv": "7d59d95ca3366d430349cb9408970a77effab0cb96ac1c2e600b69906865c407"
+      },
+      "contents_and_rationale": "Aggregate effects and counts by capacity and original/adjusted scenario. No patient, case or list keys.",
+      "direct_patient_identifier": false,
+      "direct_case_identifier": false,
+      "linkable_list_level": false,
+      "n_lists_per_aggregate_min": 15,
+      "n_lists_per_aggregate_max": 85,
+      "git_ignored": false,
+      "ignore_rule": "Unified_Dataset/.gitignore:*.csv",
+      "archive_mode": "eligible_for_authorised_private_git",
+      "scope": "Authorised private research workspace/repository only; external redistribution is outside this decision.",
+      "exact_ignore_exception": "!/reports/Phase_25_capacity_migration_descriptive.csv"
+    },
+    {
+      "relative_path": "reports/Phase_25_start_delay_decomposition.csv",
+      "bytes": 137718,
+      "sha256": "2eefe6ad3a2510601b7e5aaca65e2037bb62fe704c5b0276d93ad8aa7e9edec2",
+      "rows": 540,
+      "fields": [
+        "configuration",
+        "metric",
+        "effect",
+        "cohort",
+        "scenario",
+        "n_lists",
+        "difference_direction",
+        "mean_difference",
+        "ci95_low",
+        "ci95_high",
+        "ci_method",
+        "unit"
+      ],
+      "source_paths": [
+        "outputs/scheduling/extended_sensitivity/case_results_PRIVATE.csv"
+      ],
+      "source_sha256": {
+        "outputs/scheduling/extended_sensitivity/case_results_PRIVATE.csv": "f4191b15f2cd1c3e8575eba5c700af253e11f0595d28bec1c490b700aa76ea18"
+      },
+      "contents_and_rationale": "Aggregate start-time components and bootstrap intervals by cohort, scenario, effect and configuration. No patient, case or list keys.",
+      "direct_patient_identifier": false,
+      "direct_case_identifier": false,
+      "linkable_list_level": false,
+      "n_lists_per_aggregate_min": 50,
+      "n_lists_per_aggregate_max": 200,
+      "git_ignored": false,
+      "ignore_rule": "Unified_Dataset/.gitignore:*.csv",
+      "archive_mode": "eligible_for_authorised_private_git",
+      "scope": "Authorised private research workspace/repository only; external redistribution is outside this decision.",
+      "exact_ignore_exception": "!/reports/Phase_25_start_delay_decomposition.csv"
+    },
+    {
+      "relative_path": "reports/Phase_25_start_delay_list_level.csv",
+      "bytes": 308173,
+      "sha256": "b3cbaffa058eaee7cec68b6ad093431025c027a919824450254222c82d6bb785",
+      "rows": 600,
+      "fields": [
+        "cohort",
+        "scenario",
+        "list_id",
+        "configuration",
+        "fixed_mean_planned_start",
+        "absolute_change_fixed_mean_planned_start",
+        "case_specific_mean_planned_start",
+        "absolute_change_case_specific_mean_planned_start",
+        "policy_difference_mean_planned_start",
+        "sensitivity_effect_mean_planned_start",
+        "fixed_mean_actual_start",
+        "absolute_change_fixed_mean_actual_start",
+        "case_specific_mean_actual_start",
+        "absolute_change_case_specific_mean_actual_start",
+        "policy_difference_mean_actual_start",
+        "sensitivity_effect_mean_actual_start",
+        "fixed_total_planned_start",
+        "absolute_change_fixed_total_planned_start",
+        "case_specific_total_planned_start",
+        "absolute_change_case_specific_total_planned_start",
+        "policy_difference_total_planned_start",
+        "sensitivity_effect_total_planned_start",
+        "fixed_total_actual_start",
+        "absolute_change_fixed_total_actual_start",
+        "case_specific_total_actual_start",
+        "absolute_change_case_specific_total_actual_start",
+        "policy_difference_total_actual_start",
+        "sensitivity_effect_total_actual_start",
+        "fixed_total_start_delay",
+        "absolute_change_fixed_total_start_delay",
+        "case_specific_total_start_delay",
+        "absolute_change_case_specific_total_start_delay",
+        "policy_difference_total_start_delay",
+        "sensitivity_effect_total_start_delay"
+      ],
+      "source_paths": [
+        "outputs/scheduling/extended_sensitivity/case_results_PRIVATE.csv"
+      ],
+      "source_sha256": {
+        "outputs/scheduling/extended_sensitivity/case_results_PRIVATE.csv": "f4191b15f2cd1c3e8575eba5c700af253e11f0595d28bec1c490b700aa76ea18"
+      },
+      "contents_and_rationale": "One row per list and ordering rule. The cohort/scenario/list_id key can join to frozen case lists and link to validation cases; treat as controlled derived research data.",
+      "direct_patient_identifier": false,
+      "direct_case_identifier": false,
+      "linkable_list_level": true,
+      "n_lists_per_aggregate_min": null,
+      "n_lists_per_aggregate_max": null,
+      "git_ignored": true,
+      "ignore_rule": "Unified_Dataset/.gitignore:*.csv",
+      "archive_mode": "controlled_local_archive",
+      "scope": "Authorised private research workspace/repository only; external redistribution is outside this decision.",
+      "backup": {
+        "root_environment_variable": "LOCALAPPDATA",
+        "relative_path": "CancellationPaper/Phase25ControlledArchive/b3cbaffa058eaee7cec68b6ad093431025c027a919824450254222c82d6bb785/Phase_25_start_delay_list_level.csv",
+        "bytes": 308173,
+        "sha256": "b3cbaffa058eaee7cec68b6ad093431025c027a919824450254222c82d6bb785",
+        "restore_hash_verified": true,
+        "access_roles": [
+          "current research Windows account",
+          "SYSTEM",
+          "local Administrators"
+        ],
+        "working_copy_acl_restricted": true,
+        "storage_scope": "Same machine; separate approved encrypted backup is an operator recovery option."
+      },
+      "recovery_instructions": "Phase_25_final_remediation_report.md#???????"
+    }
+  ],
+  "changed_file_content": {
+    ".gitignore": {
+      "before": {
+        "sha256": "dcb23d508fd81975fe3723fddc86f71b6805bdee2c18df2586df9974f82f68ad",
+        "bytes": 543
+      },
+      "after": {
+        "sha256": "d7ebd90b04fd1758a1c8472a6a15e58903353a28736f1458f3b39bd1dbb1b511",
+        "bytes": 783
+      }
+    },
+    "reports/Phase_25_capacity_sensitivity.png": {
+      "before": {
+        "sha256": "932ef1aa1b76f830327a644fe8f67f5d22e303f6ed0fdd0ca6f82e624a0f5c3d",
+        "bytes": 165338
+      },
+      "after": {
+        "sha256": "1da8dfebd0930971bd6a7daa58df1830ed3e44cebca9aa123a79c57519ddb9e1",
+        "bytes": 166046
+      }
+    },
+    "reports/Phase_25_extended_sensitivity_manuscript_conclusions.md": {
+      "before": {
+        "sha256": "86b0d8ad7846050473d2fa82ec75b916107c2236d09867296b6ffbc85f060ead",
+        "bytes": 22813
+      },
+      "after": {
+        "sha256": "1341972949647f9fb0ec334bb07b98813c41cbc01cdaee84763609acaf6b429b",
+        "bytes": 22795
+      }
+    },
+    "reports/Phase_25_overtime_threshold_comparison.png": {
+      "before": {
+        "sha256": "7b144c76ac631b173c37a0eb6fe57d95f71984224d7e9c3f5426c559af4b191d",
+        "bytes": 143232
+      },
+      "after": {
+        "sha256": "34c5f4478fbf7e9cfc7d0edcdc3290e337ebb5163d962957ba581df6026c8523",
+        "bytes": 166096
+      }
+    },
+    "reports/Research_progress.md": {
+      "before": {
+        "sha256": "caaed049cc582ece19dc57a80bdfc5e081100d240944f0e27c1f8b270b3e7427",
+        "bytes": 2038
+      },
+      "after": {
+        "sha256": "c2fcf75fed24cdb449ac470c99bca98d7ee1847bc797d96392c9d7dfe32a4e74",
+        "bytes": 2340
+      }
+    }
+  },
+  "historical_hash_snapshot": {
+    "relative_path": "outputs/scheduling/phase25_execution/history_before.json",
+    "sha256": "c692c388c09ec9736a590553b7edbb2b779c290bbe84b2be6f4895ba4faf4d13",
+    "checked": 188,
+    "changed": [],
+    "approved_report_overlap": []
+  },
+  "chart_checks": {
+    "verified_points": 48,
+    "verified_interval_endpoints": 96,
+    "source_sha256": {
+      "cohort_comparison.csv": "f8159407e1f8a5606bcefcc352667fc468b5c9e8b011bdb990ef1a67ca7dd165",
+      "standardised_overtime_statistics.csv": "14bc71b2e13c0f7fef681770bf7fed2298f67987b6c734b28644b04ec5f8a188"
+    }
+  },
+  "independent_reaudit": {
+    "configurations": 12,
+    "runs": 4800,
+    "policy_pairs": 2400,
+    "non_baseline_comparisons": 44,
+    "intervals_excluding_zero": 12,
+    "archived_estimates_and_intervals": 1560,
+    "maximum_error_minutes": 1.0800249583553523e-12,
+    "maximum_archived_estimate_error_minutes": 1.2079226507921703e-13
+  },
+  "git_actions": {
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  },
+  "phase_26_started": false
+}

@@ -1,0 +1,559 @@
+Phase 25.5 independent audit
+Working directory: E:\Github-assessment\CancellationPaper\Unified_Dataset
+Python 3.10.0, pandas 2.3.3, NumPy 2.2.6
+Independent read-only scripts (session scratch paths):
+phase25_final_independent_audit.py SHA-256: 255770d541a42b538ad2e63fbcca50484ea5761341fe3023d8fc30269bd33fbc
+phase25_final_raster_audit.py SHA-256: 0fc8325392c7920cb10a663606e46c8b63f60b2b9b7cbac3a23fca868e0c3ebb
+phase25_final_markdown_audit.py SHA-256: 882874ffe368ebe58d36aa2b01cb2682e758618e99bb172522bceb5ff21c637e
+
+=== phase25_final_audit_numerics.log ===
+FILE INVENTORY: name | bytes | SHA-256 | readability
+Phase_25_extended_sensitivity_manuscript_conclusions.md | 22813 | 86b0d8ad7846050473d2fa82ec75b916107c2236d09867296b6ffbc85f060ead | 154 lines, 15 links resolve
+Scheduling_sensitivity_integrated_conclusions.md | 9595 | c812c5c0da17d0f7fbf4707c4906f3ac24a0a9a1baad31ac93cacbd61e089ceb | 73 lines, 6 links resolve
+Research_progress.md | 2038 | caaed049cc582ece19dc57a80bdfc5e081100d240944f0e27c1f8b270b3e7427 | 19 lines, 5 links resolve
+Scheduling_sensitivity_integrated_results.csv | 643188 | f53b863f45751dd5e6d46a64c26b7c94843e1d8ba7da995fc131700e565677d1 | 2080 rows, 19 columns
+Scheduling_sensitivity_interval_inventory.md | 87430 | 1c0779575bd4ee6057814b7c61fcea35b1dd4cd953275600141e47672e9f44d9 | 659 lines, 1 links resolve
+Phase_25_capacity_migration_descriptive.csv | 2254 | 2d837ff9edaec796bba472192f7c463a87283c2ad10938066b6e9f4e6de33ef7 | 8 rows, 14 columns
+Phase_25_start_delay_decomposition.csv | 137718 | 2eefe6ad3a2510601b7e5aaca65e2037bb62fe704c5b0276d93ad8aa7e9edec2 | 540 rows, 12 columns
+Phase_25_start_delay_list_level.csv | 308173 | b3cbaffa058eaee7cec68b6ad093431025c027a919824450254222c82d6bb785 | 600 rows, 34 columns
+Phase_25_capacity_sensitivity.png | 165338 | 932ef1aa1b76f830327a644fe8f67f5d22e303f6ed0fdd0ca6f82e624a0f5c3d | 1952x1378, (189.992, 189.992) ppi
+Phase_25_sequencing_sensitivity.png | 136732 | 06662871eaed6bde62a07d52d265d72055183ee9589dbe1b5f30a6e3f15b3b15 | 1952x1378, (189.992, 189.992) ppi
+Scheduling_sensitivity_policy_and_change_intervals.png | 206239 | b1afff123de08f33b581cfa9bea8181d6d4f4dc169af0e203399bc1917e02df1 | 2921x1610, (189.992, 189.992) ppi
+Phase_25_overtime_threshold_comparison.png | 143232 | 7b144c76ac631b173c37a0eb6fe57d95f71984224d7e9c3f5426c559af4b191d | 1952x1378, (189.992, 189.992) ppi
+Phase_25_start_delay_decomposition.png | 97523 | 1eec1cd3ee3ff6092469cb948770282acf9596639ea6dd94fa36be77975e1a46 | 2142x922, (189.992, 189.992) ppi
+OTHER REPORTS ['Phase_24_paired_difference_intervals.png', 'Phase_24_sensitivity_curves.png', 'Phase_24_sensitivity_manuscript_conclusions.md', 'Phase_24_workload_interaction_intervals.png']
+HISTORICAL 188 hashes match
+SOURCE 24 runs 3200 cases 25600 rooms 9600 experiment sha 468f3cb501e73d764b605d68f1316f5cfa165cb07c3d836d9136f6f315c58754 stats sha 8c3e17890afe16aefe379d1213111679afc32505945af354866dcbc1b3dd8e0d
+SOURCE 25 runs 2000 cases 16000 rooms 6000 experiment sha 70002ca35f19e0df7e5482bce4dc98136757200b60e94464393c1af641af80d4 stats sha 2366ff36f0448fccf883fba4e9adb836ecc7cf8a7f5a5a7d66eefe7ef41469cd
+DEDUP 12 4800 2400
+CAPACITY MIGRATIONS 420 135 {('ordinary', 'overloaded'): 80, ('ordinary', 'ordinary'): 20, ('overloaded', 'overloaded'): 45, ('overloaded', 'above_overloaded'): 55}
+CAPACITY MIGRATIONS 480 0 {('ordinary', 'ordinary'): 100, ('overloaded', 'overloaded'): 100}
+CAPACITY MIGRATIONS 540 116 {('ordinary', 'ordinary'): 69, ('ordinary', 'below_ordinary'): 31, ('overloaded', 'ordinary'): 85, ('overloaded', 'overloaded'): 15}
+INVENTORY 1852 367 405 250
+12 OF 44 OVERALL SENSITIVITY ESTIMATES
+phase configuration                metric  mean_difference      ci95_low    ci95_high
+   24   turnover_10     total_start_delay     20.909113263   2.857274408 40.137221183
+   24   turnover_10     mean_actual_start      3.382345876   0.568756051  6.302703230
+   24  balance_0.25     total_start_delay     28.678132375  13.090539149 45.699225520
+   24  balance_0.25     mean_actual_start      3.790848905   1.522044633  6.186373818
+   24   balance_0.5     total_start_delay     24.029755058   9.031049013 40.739074666
+   24   balance_0.5     mean_actual_start      3.360131607   0.900904925  5.929145388
+   25  capacity_420     total_start_delay     22.057451350   3.151871878 42.260895902
+   25  capacity_540     total_start_delay     18.677769173   2.017843906 36.559596251
+   25  capacity_540     mean_actual_start      2.731452134   0.289328729  5.289801121
+   25  sequence_spt total_actual_overtime     16.329204851   3.764929363 28.496957086
+   25  sequence_lpt     total_start_delay     39.310604993  15.583325669 62.820367337
+   25  sequence_lpt       actual_makespan     -8.573365316 -16.919978280 -0.150451711
+COHORT SIGNS policy (14, 20)
+COHORT SIGNS sensitivity (11, 16)
+FOCUS ESTIMATES {
+  "capacity_420": {
+    "total_actual_overtime": {
+      "policy": [
+        2.0707997985258517,
+        -8.861024649840942,
+        12.999532471827264
+      ],
+      "sensitivity": [
+        -1.618683382970577,
+        -14.27275187705695,
+        10.865453734518663
+      ],
+      "absolute_fixed": [
+        173.83356653109678,
+        165.11181937511623,
+        182.78157116833785
+      ],
+      "absolute_case_specific": [
+        175.45224991406735,
+        168.16863823208288,
+        182.6923872467704
+      ]
+    },
+    "total_actual_overtime_480": {
+      "policy": [
+        0.644347067738042,
+        -10.22593607541121,
+        11.377523282744502
+      ],
+      "sensitivity": [
+        -3.0451361137583866,
+        -15.434441730874129,
+        9.23775505561014
+      ],
+      "absolute_fixed": [
+        2.7131590719138092,
+        -6.070944807697086,
+        11.743877214863051
+      ],
+      "absolute_case_specific": [
+        5.7582951856721944,
+        -0.8971871264225291,
+        12.479635358681461
+      ]
+    }
+  },
+  "baseline": {
+    "total_actual_overtime": {
+      "policy": [
+        3.6894831814964286,
+        -7.350378313040391,
+        14.934396491199294
+      ],
+      "sensitivity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_fixed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_case_specific": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "total_actual_overtime_480": {
+      "policy": [
+        3.6894831814964286,
+        -7.350378313040391,
+        14.934396491199294
+      ],
+      "sensitivity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_fixed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_case_specific": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "capacity_540": {
+    "total_actual_overtime": {
+      "policy": [
+        -2.3971685379080707,
+        -12.713152564705469,
+        8.053302977035
+      ],
+      "sensitivity": [
+        -6.0866517194045,
+        -16.694154722148387,
+        4.407029454146361
+      ],
+      "absolute_fixed": [
+        -155.83002712167354,
+        -165.2443480230405,
+        -146.4311349137128
+      ],
+      "absolute_case_specific": [
+        -149.743375402269,
+        -157.56915373185305,
+        -141.87295439665
+      ]
+    },
+    "total_actual_overtime_480": {
+      "policy": [
+        -1.7225595375240776,
+        -11.789137828952287,
+        8.571273643031587
+      ],
+      "sensitivity": [
+        -5.412042719020507,
+        -15.462671631405389,
+        4.279541445471406
+      ],
+      "absolute_fixed": [
+        -2.53475813197766,
+        -10.84409238277799,
+        5.7917435336683285
+      ],
+      "absolute_case_specific": [
+        2.8772845870428467,
+        -3.72514810918988,
+        9.356603110784222
+      ]
+    }
+  },
+  "sequence_lpt": {
+    "total_actual_overtime": {
+      "policy": [
+        -7.162096352441501,
+        -16.884289520986112,
+        2.55466445838377
+      ],
+      "sensitivity": [
+        -10.85157953393793,
+        -23.606956253957293,
+        1.418459693105376
+      ],
+      "absolute_fixed": [
+        -18.924798993789203,
+        -31.93144250382605,
+        -5.932719798907805
+      ],
+      "absolute_case_specific": [
+        -8.073219459851275,
+        -20.730047997512383,
+        4.511538106624662
+      ]
+    },
+    "total_start_delay": {
+      "policy": [
+        39.49940434001307,
+        14.673871651056462,
+        65.37214943427855
+      ],
+      "sensitivity": [
+        39.31060499295536,
+        15.583325668921736,
+        62.820367337044885
+      ],
+      "absolute_fixed": [
+        55.04937821055901,
+        29.233516637721205,
+        81.81675368306021
+      ],
+      "absolute_case_specific": [
+        15.73877321760364,
+        -4.7545755858169585,
+        34.92584519936623
+      ]
+    },
+    "mean_actual_start": {
+      "policy": [
+        1.477765595183144,
+        -1.744840123346526,
+        4.857208156736828
+      ],
+      "sensitivity": [
+        0.8863700901216622,
+        -2.5409213815929084,
+        4.255773686293038
+      ],
+      "absolute_fixed": [
+        24.227795428710348,
+        20.104194438366726,
+        28.473956329279144
+      ],
+      "absolute_case_specific": [
+        23.341425338588685,
+        19.449570589939157,
+        27.322119746162535
+      ]
+    },
+    "actual_makespan": {
+      "policy": [
+        -5.798019631549226,
+        -17.43164664654434,
+        5.691229744429566
+      ],
+      "sensitivity": [
+        -8.573365316098373,
+        -16.91997827972176,
+        -0.1504517106344419
+      ],
+      "absolute_fixed": [
+        -12.221392956137134,
+        -19.736099679015695,
+        -4.546315316411396
+      ],
+      "absolute_case_specific": [
+        -3.6480276400387606,
+        -10.536743839066185,
+        3.6693570873004697
+      ]
+    },
+    "total_planned_start": {
+      "policy": [
+        -27.677279578547918,
+        -35.0405581697717,
+        -20.432966657535566
+      ],
+      "sensitivity": [
+        -32.21964427198206,
+        -45.95149848474643,
+        -18.91643505166807
+      ],
+      "absolute_fixed": [
+        138.77298521912377,
+        122.51186747431716,
+        156.0959861340254
+      ],
+      "absolute_case_specific": [
+        170.99262949110584,
+        149.66424970104964,
+        193.36366426990259
+      ]
+    },
+    "total_actual_start": {
+      "policy": [
+        11.822124761465153,
+        -13.958720986772208,
+        38.85766525389462
+      ],
+      "sensitivity": [
+        7.090960720973298,
+        -20.327371052743267,
+        34.046189490344304
+      ],
+      "absolute_fixed": [
+        193.82236342968278,
+        160.8335555069338,
+        227.79165063423315
+      ],
+      "absolute_case_specific": [
+        186.73140270870948,
+        155.59656471951325,
+        218.57695796930028
+      ]
+    },
+    "mean_planned_start": {
+      "policy": [
+        -3.4596599473184897,
+        -4.3800697712214625,
+        -2.5541208321919457
+      ],
+      "sensitivity": [
+        -4.027455533997758,
+        -5.743937310593304,
+        -2.364554381458509
+      ],
+      "absolute_fixed": [
+        17.34662315239047,
+        15.313983434289645,
+        19.511998266753174
+      ],
+      "absolute_case_specific": [
+        21.37407868638823,
+        18.708031212631205,
+        24.170458033737823
+      ]
+    }
+  },
+  "sequence_spt": {
+    "total_actual_overtime": {
+      "policy": [
+        20.018688032662276,
+        9.39070009004751,
+        30.921374345832636
+      ],
+      "sensitivity": [
+        16.32920485116585,
+        3.7649293632067873,
+        28.496957086375776
+      ],
+      "absolute_fixed": [
+        33.70310101820557,
+        22.046152087773955,
+        45.65368536610079
+      ],
+      "absolute_case_specific": [
+        17.373896167039717,
+        5.269476946319656,
+        29.056188516475363
+      ]
+    },
+    "total_start_delay": {
+      "policy": [
+        -15.546069944736296,
+        -32.37064553597698,
+        0.9595715835240158
+      ],
+      "sensitivity": [
+        -15.734869291794002,
+        -37.78666170599427,
+        6.15726470865377
+      ],
+      "absolute_fixed": [
+        -53.96680429606101,
+        -77.93130597644246,
+        -32.30880087214644
+      ],
+      "absolute_case_specific": [
+        -38.231935004267,
+        -62.449067444895505,
+        -14.74458043151023
+      ]
+    },
+    "mean_actual_start": {
+      "policy": [
+        2.5686618762476643,
+        0.26020688069085857,
+        4.891371700756279
+      ],
+      "sensitivity": [
+        1.9772663711861815,
+        -1.3187994725898813,
+        5.195952644852707
+      ],
+      "absolute_fixed": [
+        -24.457636049277006,
+        -28.218719339998007,
+        -20.94599855994501
+      ],
+      "absolute_case_specific": [
+        -26.434902420463185,
+        -30.902179227379794,
+        -22.154082646632318
+      ]
+    },
+    "actual_makespan": {
+      "policy": [
+        7.989988081920545,
+        -5.097070841754046,
+        20.996484106278462
+      ],
+      "sensitivity": [
+        5.214642397371398,
+        -3.1634386449749545,
+        13.571123961403954
+      ],
+      "absolute_fixed": [
+        13.879310489417685,
+        7.187118671064173,
+        20.711536325143047
+      ],
+      "absolute_case_specific": [
+        8.664668092046288,
+        2.028686534841022,
+        15.231728331666842
+      ]
+    },
+    "total_planned_start": {
+      "policy": [
+        36.09536495471761,
+        28.683198158311285,
+        43.62998762041622
+      ],
+      "sensitivity": [
+        31.553000261283454,
+        17.483105986021584,
+        45.752598612479716
+      ],
+      "absolute_fixed": [
+        -141.69428409815504,
+        -158.02389617856812,
+        -126.18967954540955
+      ],
+      "absolute_case_specific": [
+        -173.24728435943848,
+        -194.3666907215274,
+        -152.42109517298093
+      ]
+    },
+    "total_actual_start": {
+      "policy": [
+        20.549295009981314,
+        2.0816550455268685,
+        39.13097360605023
+      ],
+      "sensitivity": [
+        15.818130969489452,
+        -10.55039578071905,
+        41.56762115882166
+      ],
+      "absolute_fixed": [
+        -195.66108839421605,
+        -225.74975471998405,
+        -167.56798847956009
+      ],
+      "absolute_case_specific": [
+        -211.47921936370548,
+        -247.21743381903835,
+        -177.23266117305855
+      ]
+    },
+    "mean_planned_start": {
+      "policy": [
+        4.511920619339701,
+        3.5853997697889106,
+        5.453748452552028
+      ],
+      "sensitivity": [
+        3.944125032660432,
+        2.185388248252698,
+        5.7190748265599645
+      ],
+      "absolute_fixed": [
+        -17.71178551226938,
+        -19.752987022321015,
+        -15.773709943176193
+      ],
+      "absolute_case_specific": [
+        -21.65591054492981,
+        -24.295836340190924,
+        -19.052636896622616
+      ]
+    }
+  },
+  "LPT_delay_reference": {
+    "policy": [
+      42.00960433070393,
+      10.507930186432814,
+      75.5696319165086
+    ],
+    "sensitivity": [
+      43.53998679303493,
+      10.675835618139994,
+      77.54532288494255
+    ]
+  },
+  "LPT_delay_independent": {
+    "policy": [
+      36.98920434932221,
+      -0.2287841424257941,
+      78.6447197268071
+    ],
+    "sensitivity": [
+      35.0812231928758,
+      3.5880588524798447,
+      70.04196138160616
+    ]
+  }
+}
+MAXIMUM ABSOLUTE ERRORS {
+  "delay identity per case": 2.2737367544323206e-13,
+  "delay identity per run": 4.547473508864641e-13,
+  "configured room overtime": 2.2737367544323206e-13,
+  "run metrics from details": 5.684341886080801e-13,
+  "480-threshold room overtime": 2.2737367544323206e-13,
+  "480-threshold run overtime": 4.547473508864641e-13,
+  "baseline deduplication": 2.2737367544323206e-13,
+  "paired list archived effects": 1.0231815394945443e-12,
+  "1560 archived estimates and CI endpoints": 1.2079226507921703e-13,
+  "2080 integrated CSV estimates and CI endpoints": 1.5354384430565915e-13,
+  "540 decomposition estimates and CI endpoints": 1.2079226507921703e-13,
+  "600 list level decomposition rows": 9.663381206337363e-13,
+  "all 600 decomposition identities": 1.0800249583553523e-12,
+  "prediction ordering by frozen case ID": 2.842170943040401e-14,
+  "migration descriptive CSV": 8.08242361927114e-14
+}
+ORIGINAL DELIVERABLES UNCHANGED 17
+
+=== phase25_final_audit_raster.log ===
+Phase_25_capacity_sensitivity panels / series-category estimates 4 24 recoverable intervals 20 max endpoint residual px 1.26 max centre-nearest px 4.12 overlap/limited [(1, 0, 'capacity_540', 'mean marker not separately recoverable')]
+Phase_25_sequencing_sensitivity panels / series-category estimates 4 24 recoverable intervals 16 max endpoint residual px 1.23 max centre-nearest px 0.44 overlap/limited []
+Phase_25_overtime_threshold_comparison panels / series-category estimates 4 24 recoverable intervals 18 max endpoint residual px 1.52 max centre-nearest px 0.5 overlap/limited []
+Phase_25_start_delay_decomposition panels / series-category estimates 2 18 recoverable intervals 15 max endpoint residual px 0.91 max centre-nearest px 0.49 overlap/limited []
+Scheduling_sensitivity_policy_and_change_intervals panels / series-category estimates 8 96 recoverable intervals 92 max endpoint residual px 1.62 max centre-nearest px 0.49 overlap/limited []
+
+=== phase25_final_audit_markdown.log ===
+Scheduling_sensitivity_integrated_conclusions.md precision checked cells 96 max printed rounding residual 0.004998569409131903
+Phase_25_extended_sensitivity_manuscript_conclusions.md precision checked cells 151 max printed rounding residual 0.004979659742307518
+line 9 literal tabs 4 literal raw Delta 0
+line 89 literal tabs 0 literal raw Delta 2
+line 103 literal tabs 0 literal raw Delta 8
+Final Validation Scheduling absent from progress table.
+
+Final: 24 checks; 19 passed, 5 minor issues, 0 critical failures. PASS WITH MINOR ISSUES. No existing report, chart, manifest, input list or experiment output modified.

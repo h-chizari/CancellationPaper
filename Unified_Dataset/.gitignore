@@ -16,6 +16,11 @@ outputs/
 *.joblib
 *.zip
 
+# Reviewed aggregate Phase 25 tables for the authorised private repository
+!/reports/Scheduling_sensitivity_integrated_results.csv
+!/reports/Phase_25_capacity_migration_descriptive.csv
+!/reports/Phase_25_start_delay_decomposition.csv
+
 
 
 
