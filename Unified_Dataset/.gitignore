@@ -67,3 +67,16 @@ __pycache__/
 .DS_Store
 .AppleDouble
 .LSOverride
+
+
+# ==================================================
+# Reviewed research outputs
+# ==================================================
+
+# Allow Git to traverse the outputs directory
+!/outputs/
+/outputs/**
+!/outputs/**/
+
+# Approved aggregate research outputs
+# Add exact reviewed file paths below
