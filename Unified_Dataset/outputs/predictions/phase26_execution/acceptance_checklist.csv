@@ -1,0 +1,9 @@
+check,status
+"approved Smoke record, current code and versions, formal Smoke rejection",PASS
+26 inherited tests,PASS
+"frozen cohorts, historical Master models, hash chain, P1 raw crossing evidence",PASS
+"unchanged formal prediction CLI, ten units, four formal fits and feature checks",PASS
+"pinned statistics CLI, 15 comparisons and 75 complete intervals",PASS
+"independent prediction metrics, archive reuse and fixed panel counts",PASS
+"independent all 75 points and 150 endpoints, interaction and complement",PASS
+"protected histories, Smoke archives and private output protection",PASS

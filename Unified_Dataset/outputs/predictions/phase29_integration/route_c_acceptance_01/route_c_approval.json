@@ -1,0 +1,401 @@
+{
+  "phase": "29.1",
+  "created_at": "2026-12-26T13:14:49.776998+08:00",
+  "route": "matched-rebuild",
+  "run_id": "route_c_master_01",
+  "max_fits": 4,
+  "approved_real_fit_attempts": 4,
+  "fit_order": [
+    [
+      "P1",
+      0.5
+    ],
+    [
+      "P1",
+      0.9
+    ],
+    [
+      "P2",
+      0.5
+    ],
+    [
+      "P2",
+      0.9
+    ]
+  ],
+  "peter_approval": "APPROVED",
+  "peter_execution_approval": "APPROVED",
+  "hassan_academic_approval": "CONFIRMED",
+  "hassan_academic_scope": "CONFIRMED_BY_EXISTING_EMAIL_INSTRUCTIONS",
+  "academic_scope_evidence": [
+    "P2 = procedure + age + sex, labelled exploratory. Keep LightGBM fixed, with XGBoost as a robustness check.",
+    "Finish P0/P1/P2 and the sensitivity runs, then freeze the protocol (model, λ, metrics) before a single test-set run."
+  ],
+  "peter_evidence": {
+    "path": "Unified_Dataset/outputs/predictions/phase29_integration/route_c_acceptance_01/peter_execution_scope.txt",
+    "sha256": "34206e89591201c1c0af8aa8ca2d01ed0ddd6c2a482ecfe7ee6263becb424e1c"
+  },
+  "hassan_evidence": {
+    "path": "Unified_Dataset/outputs/predictions/phase29_integration/route_c_acceptance_01/hassan_scope.txt",
+    "sha256": "7b6d9df76edd81c304b8b62668b79fc5d9233473318e88a4b82b2e3ef6f2d3f8"
+  },
+  "interpretation": "Email instructions quoted by Peter support the exploratory research scope only. No inference of approval of code, tolerances or scheduling reuse by Hassan.",
+  "qian_original_case_level_source": "NOT_AVAILABLE_LOCALLY",
+  "qian_original_source_confirmation": "NOT_OBTAINED",
+  "qian_source_confirmation": "NOT_USING_QIAN_PREDICTIONS",
+  "qian_archive_reuse": false,
+  "prediction_generation_source": "PETER_LOCAL_MATCHED_REBUILD",
+  "scope": "retrospective_master_validation",
+  "reviewed_sources": "APPROVED_FOR_THIS_ROUTE",
+  "test_evaluation_authorised": false,
+  "scheduling_execution_authorised": false,
+  "protocol_final_freeze_completed": false,
+  "git_head": "af1d220eaad2c735f762aeb7f87b71e78ceda6f1",
+  "code_sha256": {
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py": "6680c5c3e62a3402d3703599f438478dc8c4e505f514f8cf96bfa34656f6ec07",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py": "f231f43fbe3a8ee278980f33535fb473ebcc7a3ec3c1701758cd342488387855"
+  },
+  "python": "3.10.0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "previous_design_decisions": [
+    {
+      "decision_id": "D29-01",
+      "decision": "P0/P1 优先复用；P2 优先采用可核验归档，否则建立同环境匹配对照",
+      "peter_approval": "CONDITIONAL_APPROVAL",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "PENDING",
+      "required_evidence": "Matched provenance or separately authorised rebuild",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Matched provenance or separately authorised rebuild",
+      "current_status": "PETER_CONDITIONAL_APPROVAL"
+    },
+    {
+      "decision_id": "D29-02",
+      "decision": "强制进行同协议比较及 P1 逐病例等价验证",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "PENDING",
+      "required_evidence": "Matched control and full key comparison",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Matched control and full key comparison",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-03",
+      "decision": "冻结原200组清单及原始分层",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Original lists and split",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Original lists and split",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-04",
+      "decision": "统一 λ=0.4，不视为所有模型的最终最优参数",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Frozen scheduling configuration",
+      "effective_stage": "29.2",
+      "conditions": "Separate stage authorisation. Frozen scheduling configuration",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-05",
+      "decision": "满足全部条件后复用 Phase 24 的400条 P1 历史调度记录",
+      "peter_approval": "CONDITIONAL_APPROVAL",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Exact P1 and scheduling gates",
+      "effective_stage": "29.2",
+      "conditions": "Separate stage authorisation. Exact P1 and scheduling gates",
+      "current_status": "PETER_CONDITIONAL_APPROVAL"
+    },
+    {
+      "decision_id": "D29-06",
+      "decision": "Total Actual Overtime 为主要终点",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Endpoint specification",
+      "effective_stage": "29.3",
+      "conditions": "Separate stage authorisation. Endpoint specification",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-07",
+      "decision": "总体加班的两项 P2−P1、Δ_P2 和 I_21 为优先比较",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Prespecified contrasts",
+      "effective_stage": "29.3",
+      "conditions": "Separate stage authorisation. Prespecified contrasts",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-08",
+      "decision": "240项探索性点态95% CI",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Pointwise CI labelling",
+      "effective_stage": "29.3",
+      "conditions": "Separate stage authorisation. Pointwise CI labelling",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-09",
+      "decision": "默认不启动预算标准化补充实验",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Separate supplemental approval",
+      "effective_stage": "29.5",
+      "conditions": "Separate stage authorisation. Separate supplemental approval",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-10",
+      "decision": "四层各取稳定排序后的前2组，共8组 Smoke Test",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Deterministic sampling",
+      "effective_stage": "29.4",
+      "conditions": "Separate stage authorisation. Deterministic sampling",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-11",
+      "decision": "保留原 MILP 参数、60秒限时及历史验收门槛",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Solver diagnostics",
+      "effective_stage": "29.2",
+      "conditions": "Separate stage authorisation. Solver diagnostics",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-12",
+      "decision": "新增七个独立模块，保持历史核心代码不变",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Independent review",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Independent review",
+      "current_status": "PETER_APPROVED"
+    }
+  ],
+  "previous_record_sha256": "01556a7a3f283e4736d61c4d7ddee20b13b4446564b6e219a399edb40b90dd78",
+  "design_sha256": "5a1596e3d55754f12cd7f393ffc945037f3ca08bba7131245e6a156287ee5491",
+  "test_manifest_sha256": "3935531a181e71e9648d69f3cef7c81bc015d6e46f80629f43c9a96f09f175e3",
+  "preflight_directory": "Unified_Dataset/outputs/predictions/phase29_integration/preflight_03",
+  "preflight_manifest_sha256": "be1def924692a564ba0b15ff6f1d3aeafd126a96fb42f280b412e935860df9c2",
+  "model_protocols": {
+    "P0": {
+      "model": "P0",
+      "feature_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "categorical_features": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "numerical_features": [],
+      "transformer_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "parameters": {
+        "threshold": 1,
+        "interpolation": "linear",
+        "fallback": "global training quantiles"
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+      "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+      "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "reference_script_sha256": "d0b3ab330d2af47c53b0f6446626889cd890154e8871d5f9b9611a235deb0061",
+      "target_transform": "identity",
+      "quantiles": [
+        0.5,
+        0.9
+      ],
+      "crossing_rule": "P90=max(P50,P90_RAW)",
+      "encoding": "empirical",
+      "n_jobs": null,
+      "seed": null,
+      "integration_packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.3",
+        "lightgbm": "4.6.0",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0"
+      },
+      "scope": "exploratory retrospective validation"
+    },
+    "P1": {
+      "model": "P1",
+      "feature_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "categorical_features": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "numerical_features": [],
+      "transformer_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "parameters": {
+        "objective": "quantile",
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+      "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+      "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "reference_script_sha256": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+      "target_transform": "log1p/expm1",
+      "quantiles": [
+        0.5,
+        0.9
+      ],
+      "crossing_rule": "P90=max(P50,P90_RAW)",
+      "encoding": "constant __MISSING__, one-hot ignore unknown; numeric median and standard scaler",
+      "n_jobs": 4,
+      "seed": 42,
+      "integration_packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.3",
+        "lightgbm": "4.6.0",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0"
+      },
+      "scope": "exploratory retrospective validation"
+    },
+    "P2": {
+      "model": "P2",
+      "feature_order": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ],
+      "categorical_features": [
+        "PRIMARY_PROCEDURE_NM",
+        "SEX"
+      ],
+      "numerical_features": [
+        "AGE_YEARS"
+      ],
+      "transformer_order": [
+        "PRIMARY_PROCEDURE_NM",
+        "SEX",
+        "AGE_YEARS"
+      ],
+      "parameters": {
+        "objective": "quantile",
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+      "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+      "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "reference_script_sha256": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+      "target_transform": "log1p/expm1",
+      "quantiles": [
+        0.5,
+        0.9
+      ],
+      "crossing_rule": "P90=max(P50,P90_RAW)",
+      "encoding": "constant __MISSING__, one-hot ignore unknown; numeric median and standard scaler",
+      "n_jobs": 4,
+      "seed": 42,
+      "integration_packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.3",
+        "lightgbm": "4.6.0",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0"
+      },
+      "scope": "exploratory retrospective validation"
+    }
+  },
+  "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+  "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+  "frozen_fingerprints": {
+    "data\\processed\\master_cohort_v1_with_split.csv": {
+      "raw_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "lf_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+      "archived_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662"
+    },
+    "data\\processed\\complete_case_v1_with_split.csv": {
+      "raw_sha256": "9107571a9da9ec5c0895f44d31a6de2715daf8945fbbc3b74252eca7774f6ceb",
+      "lf_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+      "archived_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587"
+    },
+    "data\\processed\\duration_720_v1_with_split.csv": {
+      "raw_sha256": "b61ee2088f9c3a18953eb425ea9c76fff8542bd563fcf4a20d9dbd7c985caeb9",
+      "lf_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+      "archived_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f"
+    },
+    "data\\processed\\master_cohort_v1.csv": {
+      "raw_sha256": "94dacefde950c01c590fb46a0db49036a8ba2ae5a4009230b6ce99fa02dd42ae",
+      "lf_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+      "archived_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b"
+    }
+  },
+  "equivalence_tolerances": {
+    "atol": 1e-10,
+    "rtol": 1e-12,
+    "archived_metric_atol": 1e-12
+  },
+  "retry_authorised": false,
+  "next_phase_authorisation": false,
+  "conditions": "Compare matched control before retaining exact historical P1. Do not publish on mismatch."
+}

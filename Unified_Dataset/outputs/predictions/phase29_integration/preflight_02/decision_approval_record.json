@@ -1,0 +1,148 @@
+{
+  "design_audit_status": "CONDITIONAL_READINESS",
+  "closure_status": "CONDITIONAL_CLOSURE",
+  "peter_execution_decisions": "CONFIRMED",
+  "next_phase": "29.1",
+  "decisions": [
+    {
+      "decision_id": "D29-01",
+      "decision": "P0/P1 优先复用；P2 优先采用可核验归档，否则建立同环境匹配对照",
+      "peter_approval": "CONDITIONAL_APPROVAL",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "PENDING",
+      "required_evidence": "Matched provenance or separately authorised rebuild",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Matched provenance or separately authorised rebuild",
+      "current_status": "PETER_CONDITIONAL_APPROVAL"
+    },
+    {
+      "decision_id": "D29-02",
+      "decision": "强制进行同协议比较及 P1 逐病例等价验证",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "PENDING",
+      "required_evidence": "Matched control and full key comparison",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Matched control and full key comparison",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-03",
+      "decision": "冻结原200组清单及原始分层",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Original lists and split",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Original lists and split",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-04",
+      "decision": "统一 λ=0.4，不视为所有模型的最终最优参数",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Frozen scheduling configuration",
+      "effective_stage": "29.2",
+      "conditions": "Separate stage authorisation. Frozen scheduling configuration",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-05",
+      "decision": "满足全部条件后复用 Phase 24 的400条 P1 历史调度记录",
+      "peter_approval": "CONDITIONAL_APPROVAL",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Exact P1 and scheduling gates",
+      "effective_stage": "29.2",
+      "conditions": "Separate stage authorisation. Exact P1 and scheduling gates",
+      "current_status": "PETER_CONDITIONAL_APPROVAL"
+    },
+    {
+      "decision_id": "D29-06",
+      "decision": "Total Actual Overtime 为主要终点",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Endpoint specification",
+      "effective_stage": "29.3",
+      "conditions": "Separate stage authorisation. Endpoint specification",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-07",
+      "decision": "总体加班的两项 P2−P1、Δ_P2 和 I_21 为优先比较",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Prespecified contrasts",
+      "effective_stage": "29.3",
+      "conditions": "Separate stage authorisation. Prespecified contrasts",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-08",
+      "decision": "240项探索性点态95% CI",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Pointwise CI labelling",
+      "effective_stage": "29.3",
+      "conditions": "Separate stage authorisation. Pointwise CI labelling",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-09",
+      "decision": "默认不启动预算标准化补充实验",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Separate supplemental approval",
+      "effective_stage": "29.5",
+      "conditions": "Separate stage authorisation. Separate supplemental approval",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-10",
+      "decision": "四层各取稳定排序后的前2组，共8组 Smoke Test",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Deterministic sampling",
+      "effective_stage": "29.4",
+      "conditions": "Separate stage authorisation. Deterministic sampling",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-11",
+      "decision": "保留原 MILP 参数、60秒限时及历史验收门槛",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Solver diagnostics",
+      "effective_stage": "29.2",
+      "conditions": "Separate stage authorisation. Solver diagnostics",
+      "current_status": "PETER_APPROVED"
+    },
+    {
+      "decision_id": "D29-12",
+      "decision": "新增七个独立模块，保持历史核心代码不变",
+      "peter_approval": "APPROVED",
+      "hassan_academic_approval": "NOT_DOCUMENTED_FOR_THIS_PHASE",
+      "qian_source_confirmation": "NOT_REQUIRED",
+      "required_evidence": "Independent review",
+      "effective_stage": "29.1",
+      "conditions": "Separate stage authorisation. Independent review",
+      "current_status": "PETER_APPROVED"
+    }
+  ],
+  "unresolved_technical_items": [
+    "P2 source",
+    "P1 casewise equivalence"
+  ],
+  "design_manifest_sha256": "5a1596e3d55754f12cd7f393ffc945037f3ca08bba7131245e6a156287ee5491",
+  "request_sha256": "a3288b869c4d41059e777e139ed4bbd70291e098391d87cd6f48af94fc0eb960",
+  "decision_register_sha256": "1c175e6526e0efd38e6356ebb1129875719b3fcbb10a83c492202735825f215e",
+  "scope": "Development, synthetic tests and read-only preflight. No real fit authority."
+}

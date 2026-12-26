@@ -1,0 +1,11 @@
+unit_id,train_procedures,train_procedures_with_one_case,unseen_n,unseen_rate,unseen_procedure_count,fallback_n,fallback_rate,fallback_usage
+P0__master__master,1596,270,69,0.007917383820998278,59,69.0,0.007917383820998278,global_train_quantiles
+P1__master__master,1596,270,69,0.007917383820998278,59,,,not_applicable
+P0__master__complete_case,1596,270,52,0.00758238553514144,46,52.0,0.00758238553514144,global_train_quantiles
+P1__master__complete_case,1596,270,52,0.00758238553514144,46,,,not_applicable
+P0__master__duration_720,1596,270,66,0.00765039990726788,57,66.0,0.00765039990726788,global_train_quantiles
+P1__master__duration_720,1596,270,66,0.00765039990726788,57,,,not_applicable
+P0__complete_case__complete_case,1512,293,67,0.009769612131816856,57,67.0,0.009769612131816856,global_train_quantiles
+P1__complete_case__complete_case,1512,293,67,0.009769612131816856,57,,,not_applicable
+P0__duration_720__duration_720,1592,268,66,0.00765039990726788,57,66.0,0.00765039990726788,global_train_quantiles
+P1__duration_720__duration_720,1592,268,66,0.00765039990726788,57,,,not_applicable

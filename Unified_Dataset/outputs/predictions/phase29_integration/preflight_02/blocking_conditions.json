@@ -1,0 +1,19 @@
+{
+  "missing": [
+    "Matched P1/P2 source evidence",
+    "Peter explicit real execution authority",
+    "Hassan retrospective scope evidence"
+  ],
+  "recommended_route": "matched-rebuild",
+  "training_plan": [
+    "P1 P50",
+    "P1 P90",
+    "P2 P50",
+    "P2 P90"
+  ],
+  "rejected": {
+    "A": "No verified paired predictions",
+    "B": "No paired casewise control"
+  },
+  "downstream": "No formal predictions or reuse released"
+}

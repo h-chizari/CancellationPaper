@@ -1,0 +1,72 @@
+{
+  "run_type": "phase26_system_acceptance_smoke",
+  "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+  "checks": [
+    {
+      "training_panel": "complete_case",
+      "quantile": 0.5,
+      "encoded_features": 691,
+      "unknown_cases": 93,
+      "train_cases": 2380,
+      "validation_cases": 585,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "training_panel": "complete_case",
+      "quantile": 0.9,
+      "encoded_features": 691,
+      "unknown_cases": 93,
+      "train_cases": 2380,
+      "validation_cases": 585,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "training_panel": "duration_720",
+      "quantile": 0.5,
+      "encoded_features": 782,
+      "unknown_cases": 88,
+      "train_cases": 3034,
+      "validation_cases": 735,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "training_panel": "duration_720",
+      "quantile": 0.9,
+      "encoded_features": 782,
+      "unknown_cases": 88,
+      "train_cases": 3034,
+      "validation_cases": 735,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    }
+  ],
+  "warnings": [
+    {
+      "training_panel": "complete_case",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    },
+    {
+      "training_panel": "complete_case",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    },
+    {
+      "training_panel": "duration_720",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    },
+    {
+      "training_panel": "duration_720",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    }
+  ]
+}

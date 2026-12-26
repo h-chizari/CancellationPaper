@@ -1,0 +1,90 @@
+[
+  {
+    "quantile": 0.5,
+    "feature_order": [
+      "PRIMARY_PROCEDURE_NM",
+      "AGE_YEARS",
+      "SEX"
+    ],
+    "transformer_order": [
+      "PRIMARY_PROCEDURE_NM",
+      "SEX",
+      "AGE_YEARS"
+    ],
+    "encoded_feature_count": 1599,
+    "names_verified": true,
+    "feature_names_sha256": "b08ca4e1c4b76b54012c6989d3cc35461614dea51986700c86208c1f4974c355",
+    "booster_names_sha256": "f626728b37b20e054a64dafa269f26da8f089ddf2546b6edaf89d828f2bccf8a",
+    "train": {
+      "rows": 40442,
+      "matrix_sha256": "b76789eb5628ab0e06cf3cb5913f163eb6dbb0a1658bee6df9da0360b40fb481",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 0,
+        "SEX": 0
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0,
+        "AGE_YEARS": 0,
+        "SEX": 0
+      }
+    },
+    "validation": {
+      "rows": 8715,
+      "matrix_sha256": "b9f995f0460a0324e8a2dbdfc13f16dce0b83ef2203077ad270c8c4cc636e3e2",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 69,
+        "SEX": 0
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0,
+        "AGE_YEARS": 0,
+        "SEX": 0
+      }
+    },
+    "pipeline_booster_max_abs_minutes": 0.0
+  },
+  {
+    "quantile": 0.9,
+    "feature_order": [
+      "PRIMARY_PROCEDURE_NM",
+      "AGE_YEARS",
+      "SEX"
+    ],
+    "transformer_order": [
+      "PRIMARY_PROCEDURE_NM",
+      "SEX",
+      "AGE_YEARS"
+    ],
+    "encoded_feature_count": 1599,
+    "names_verified": true,
+    "feature_names_sha256": "b08ca4e1c4b76b54012c6989d3cc35461614dea51986700c86208c1f4974c355",
+    "booster_names_sha256": "f626728b37b20e054a64dafa269f26da8f089ddf2546b6edaf89d828f2bccf8a",
+    "train": {
+      "rows": 40442,
+      "matrix_sha256": "b76789eb5628ab0e06cf3cb5913f163eb6dbb0a1658bee6df9da0360b40fb481",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 0,
+        "SEX": 0
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0,
+        "AGE_YEARS": 0,
+        "SEX": 0
+      }
+    },
+    "validation": {
+      "rows": 8715,
+      "matrix_sha256": "b9f995f0460a0324e8a2dbdfc13f16dce0b83ef2203077ad270c8c4cc636e3e2",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 69,
+        "SEX": 0
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0,
+        "AGE_YEARS": 0,
+        "SEX": 0
+      }
+    },
+    "pipeline_booster_max_abs_minutes": 0.0
+  }
+]

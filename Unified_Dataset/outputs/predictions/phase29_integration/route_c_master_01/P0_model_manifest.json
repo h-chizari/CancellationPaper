@@ -1,0 +1,60 @@
+{
+  "model": "P0",
+  "feature_order": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "categorical_features": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "numerical_features": [],
+  "transformer_order": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "parameters": {
+    "threshold": 1,
+    "interpolation": "linear",
+    "fallback": "global training quantiles"
+  },
+  "train_n": 40442,
+  "train_patients": 26654,
+  "validation_n": 8715,
+  "validation_patients": 5711,
+  "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+  "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+  "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+  "reference_script_sha256": "d0b3ab330d2af47c53b0f6446626889cd890154e8871d5f9b9611a235deb0061",
+  "target_transform": "identity",
+  "quantiles": [
+    0.5,
+    0.9
+  ],
+  "crossing_rule": "P90=max(P50,P90_RAW)",
+  "encoding": "empirical",
+  "n_jobs": null,
+  "seed": null,
+  "integration_packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "scope": "exploratory retrospective validation",
+  "prediction_source": "phase26_master",
+  "raw_available": true,
+  "crossing_source": "case_level_raw",
+  "rows": 8715,
+  "encoded_feature_count": null,
+  "prediction_values_sha256": "a8e40182f524188d13a3883e745d7e45835195498f9c029bd21e5a5158e4e116",
+  "panel_sha256": "ccdcb5d59e6f1dee774dc479388f09d1c5ff890ec5b8edbfc2f6aa87ed776ee0",
+  "projection_sha256": "10db44d3102a97c98bf3394bd1e93ce42e687b190474f9f82082b3b6d748edb3",
+  "approval_ref": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "route": "matched-rebuild",
+  "code_sha256": {
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py": "6680c5c3e62a3402d3703599f438478dc8c4e505f514f8cf96bfa34656f6ec07",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py": "f231f43fbe3a8ee278980f33535fb473ebcc7a3ec3c1701758cd342488387855"
+  },
+  "fit_events": [],
+  "input_source_sha256": "f07a6b7fefe42c55edaf4be92b92f191639431ac74cda27fd10d466bd88c173f"
+}

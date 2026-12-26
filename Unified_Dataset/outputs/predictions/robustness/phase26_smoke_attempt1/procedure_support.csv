@@ -1,0 +1,11 @@
+run_label,unit_id,train_procedures,train_procedures_with_one_case,unseen_n,unseen_rate,unseen_procedure_count,fallback_n,fallback_rate,fallback_usage
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P0__master__master,1596,270,8,0.010796221322537112,8,8.0,0.010796221322537112,global_train_quantiles
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P1__master__master,1596,270,8,0.010796221322537112,8,,,not_applicable
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P0__master__complete_case,1596,270,7,0.011965811965811967,7,7.0,0.011965811965811967,global_train_quantiles
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P1__master__complete_case,1596,270,7,0.011965811965811967,7,,,not_applicable
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P0__master__duration_720,1596,270,8,0.010884353741496598,8,8.0,0.010884353741496598,global_train_quantiles
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P1__master__duration_720,1596,270,8,0.010884353741496598,8,,,not_applicable
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P0__complete_case__complete_case,691,327,93,0.15897435897435896,88,93.0,0.15897435897435896,global_train_quantiles
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P1__complete_case__complete_case,691,327,93,0.15897435897435896,88,,,not_applicable
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P0__duration_720__duration_720,782,340,88,0.11972789115646258,80,88.0,0.11972789115646258,global_train_quantiles
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,P1__duration_720__duration_720,782,340,88,0.11972789115646258,80,,,not_applicable

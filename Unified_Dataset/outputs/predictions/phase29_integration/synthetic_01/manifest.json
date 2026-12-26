@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "run_id": "synthetic_01",
+  "phase": "29.1",
+  "mode": "synthetic",
+  "status": "PASS",
+  "created_at": "2026-12-26T04:56:03.201204+00:00",
+  "git_head": "af1d220eaad2c735f762aeb7f87b71e78ceda6f1",
+  "code_sha256": {
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py": "a7a980cb0242a6e6991ee643be679c1c1d194e69d41125af361f162c41baf984",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py": "7f4ee3e0898ffff0cb566d0d9a67a4424523cfb3869a1519e95d968147d7596e"
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "parent_manifests": {
+    "Unified_Dataset/outputs/phase29_design/Phase_29_readiness_manifest.json": "5a1596e3d55754f12cd7f393ffc945037f3ca08bba7131245e6a156287ee5491",
+    "Unified_Dataset/outputs/predictions/robustness/phase26_run/manifest.json": "51c003f0a66bb97fb87521a1898333ea6cb46ec0c690744b59a3df06424c6d4a"
+  },
+  "input_sha256": {},
+  "output_sha256": {
+    "unit_test_results.csv": "87a1076f4e0f82c2ae8b051fe12c65fa21ea927ffb52ebcc69f6db41b8573464"
+  },
+  "rows": {
+    "unit_test_results.csv": 50
+  },
+  "configuration": {
+    "features": {
+      "P0": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "P1": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "P2": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ]
+    }
+  },
+  "approval_ref": "a3288b869c4d41059e777e139ed4bbd70291e098391d87cd6f48af94fc0eb960",
+  "checks": {
+    "passed": 50,
+    "failed": 0,
+    "synthetic_preprocessors": 2
+  },
+  "observed_counts": {
+    "validation_prediction_count": 0,
+    "projection_count": 0,
+    "actual_fit_count": 0,
+    "successful_fit_count": 0,
+    "failed_fit_count": 0,
+    "synthetic_fit_count": 0,
+    "test_prediction_count": 0,
+    "test_evaluation_count": 0,
+    "milp_solve_count": 0,
+    "replay_count": 0,
+    "bootstrap_count": 0,
+    "test_scheduling_count": 0,
+    "actual_reused_records": 0
+  },
+  "failures": [],
+  "selected_prediction_route": null,
+  "expected_fit_count": 0,
+  "p0_source": "Unified_Dataset/outputs/predictions/robustness/phase26_run/private/predictions_PRIVATE.csv",
+  "p1_source": "Unified_Dataset/outputs/predictions/lightgbm_P1_scheduling/validation_predictions_PRIVATE.csv",
+  "p2_source": "NOT_PRODUCED",
+  "training_protocol": {
+    "parameters": {
+      "objective": "quantile",
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "random_state": 42,
+      "verbosity": -1
+    },
+    "n_jobs": 4,
+    "threshold": 1
+  },
+  "prediction_protocol": "Master validation, log1p/expm1 LightGBM, adjusted P90; empirical P0",
+  "equivalence_tolerances": {
+    "atol": 1e-10,
+    "rtol": 1e-12,
+    "archived_metric_atol": 1e-12
+  },
+  "p1_equivalence_status": "NOT_EXECUTED",
+  "historical_reuse_status": "BLOCKED_PENDING_EVIDENCE",
+  "historical_changes": 0,
+  "next_phase_authorisation": false,
+  "validation_prediction_count": 0,
+  "projection_count": 0,
+  "actual_fit_count": 0,
+  "successful_fit_count": 0,
+  "failed_fit_count": 0,
+  "synthetic_fit_count": 0,
+  "test_prediction_count": 0,
+  "test_evaluation_count": 0,
+  "milp_solve_count": 0,
+  "replay_count": 0,
+  "bootstrap_count": 0,
+  "test_scheduling_count": 0,
+  "actual_reused_records": 0,
+  "formal_assets": {
+    "model_predictions_PRIVATE.csv": "NOT_PRODUCED",
+    "case_list_predictions_PRIVATE.csv": "NOT_PRODUCED",
+    "matched_p1_PRIVATE.csv": "NOT_PRODUCED",
+    "prediction_metrics.csv": "NOT_PRODUCED",
+    "P0_model_manifest.json": "NOT_PRODUCED",
+    "P1_model_manifest.json": "NOT_PRODUCED",
+    "P2_model_manifest.json": "NOT_PRODUCED"
+  }
+}

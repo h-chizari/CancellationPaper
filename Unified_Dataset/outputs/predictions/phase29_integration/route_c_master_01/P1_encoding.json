@@ -1,0 +1,70 @@
+[
+  {
+    "quantile": 0.5,
+    "feature_order": [
+      "PRIMARY_PROCEDURE_NM"
+    ],
+    "transformer_order": [
+      "PRIMARY_PROCEDURE_NM"
+    ],
+    "encoded_feature_count": 1596,
+    "names_verified": true,
+    "feature_names_sha256": "4fbe09b539a883c3577474bd473b9379cc85dd4d2945b7e64ba9575cc77feeba",
+    "booster_names_sha256": "5020713e2ec352d57e2aa56f57d3ce8a9a7812af2f3ea0cb425fc756b844d51a",
+    "train": {
+      "rows": 40442,
+      "matrix_sha256": "92284a80a3128dc39b1660126417594657b7d506ec2fd611cc818b8c20c4de12",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 0
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0
+      }
+    },
+    "validation": {
+      "rows": 8715,
+      "matrix_sha256": "b3a7fc0d2f32f607a217afe6cb3b8b9a8daf4a9133307a906f4b965a7b158833",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 69
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0
+      }
+    },
+    "pipeline_booster_max_abs_minutes": 0.0
+  },
+  {
+    "quantile": 0.9,
+    "feature_order": [
+      "PRIMARY_PROCEDURE_NM"
+    ],
+    "transformer_order": [
+      "PRIMARY_PROCEDURE_NM"
+    ],
+    "encoded_feature_count": 1596,
+    "names_verified": true,
+    "feature_names_sha256": "4fbe09b539a883c3577474bd473b9379cc85dd4d2945b7e64ba9575cc77feeba",
+    "booster_names_sha256": "5020713e2ec352d57e2aa56f57d3ce8a9a7812af2f3ea0cb425fc756b844d51a",
+    "train": {
+      "rows": 40442,
+      "matrix_sha256": "92284a80a3128dc39b1660126417594657b7d506ec2fd611cc818b8c20c4de12",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 0
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0
+      }
+    },
+    "validation": {
+      "rows": 8715,
+      "matrix_sha256": "b3a7fc0d2f32f607a217afe6cb3b8b9a8daf4a9133307a906f4b965a7b158833",
+      "unknown": {
+        "PRIMARY_PROCEDURE_NM": 69
+      },
+      "missing": {
+        "PRIMARY_PROCEDURE_NM": 0
+      }
+    },
+    "pipeline_booster_max_abs_minutes": 0.0
+  }
+]

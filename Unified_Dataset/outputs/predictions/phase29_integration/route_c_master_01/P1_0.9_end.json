@@ -1,0 +1,40 @@
+{
+  "model": "P1",
+  "quantile": 0.9,
+  "start": "2026-12-26T05:17:01.403424+00:00",
+  "status": "success",
+  "features": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "parameters": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.05,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 4,
+    "num_leaves": 31,
+    "objective": "quantile",
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "alpha": 0.9,
+    "verbosity": -1
+  },
+  "train_n": 40442,
+  "train_patients": 26654,
+  "validation_n": 8715,
+  "validation_patients": 5711,
+  "encoded_feature_count": 1596,
+  "end": "2026-12-26T05:17:01.558521+00:00",
+  "seconds": 0.14826319999974658,
+  "warnings": []
+}

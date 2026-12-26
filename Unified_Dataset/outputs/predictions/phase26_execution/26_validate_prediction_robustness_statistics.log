@@ -1,0 +1,23 @@
+Independent expansion of all 75 synthetic intervals: max error 1.137e-13
+test_15_contrasts_and_75_intervals (__main__.StatisticsTests) ... ok
+test_complete_keys_flags_and_metrics_are_enforced (__main__.StatisticsTests) ... ok
+test_empty_population_and_invalid_bootstrap (__main__.StatisticsTests) ... ok
+test_fixed_panel_and_masked_population_are_distinct (__main__.StatisticsTests) ... ok
+test_full_input_loader_reconciles_provenance_and_scores (__main__.StatisticsTests) ... ok
+test_input_order_and_seed_reproducibility (__main__.StatisticsTests) ... ok
+test_interaction_components_rates_and_complement (__main__.StatisticsTests) ... ok
+test_legacy_lightgbm_name_warning_schema_probe (__main__.StatisticsTests) ... C:\Users\Jaaaa\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\utils\validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\Jaaaa\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\utils\validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+ok
+test_manifest_checksums_and_unexpected_files (__main__.StatisticsTests) ... ok
+test_patient_and_outcome_conflicts_are_rejected (__main__.StatisticsTests) ... ok
+test_patient_multiplicity_and_case_weighting (__main__.StatisticsTests) ... ok
+test_shared_draws_and_direction_for_all_intervals_against_direct_cases (__main__.StatisticsTests) ... ok
+test_summary_outputs_redact_keys_and_refuse_overwrite (__main__.StatisticsTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.374s
+
+OK

@@ -1,0 +1,185 @@
+{
+  "mode": "synthetic",
+  "fits": [
+    {
+      "model": "P1",
+      "quantile": 0.5,
+      "start": "2026-12-26T04:57:45.507291+00:00",
+      "status": "success",
+      "features": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "quantile",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "alpha": 0.5,
+        "verbosity": -1
+      },
+      "train_n": 160,
+      "train_patients": 160,
+      "validation_n": 16,
+      "validation_patients": 16,
+      "encoded_feature_count": 5,
+      "end": "2026-12-26T04:57:45.524112+00:00",
+      "seconds": 0.016582300000209216,
+      "warnings": []
+    },
+    {
+      "model": "P1",
+      "quantile": 0.9,
+      "start": "2026-12-26T04:57:45.525109+00:00",
+      "status": "success",
+      "features": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "quantile",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "alpha": 0.9,
+        "verbosity": -1
+      },
+      "train_n": 160,
+      "train_patients": 160,
+      "validation_n": 16,
+      "validation_patients": 16,
+      "encoded_feature_count": 5,
+      "end": "2026-12-26T04:57:45.532614+00:00",
+      "seconds": 0.006827300000168179,
+      "warnings": []
+    },
+    {
+      "model": "P2",
+      "quantile": 0.5,
+      "start": "2026-12-26T04:57:45.539621+00:00",
+      "status": "success",
+      "features": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ],
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "quantile",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "alpha": 0.5,
+        "verbosity": -1
+      },
+      "train_n": 160,
+      "train_patients": 160,
+      "validation_n": 16,
+      "validation_patients": 16,
+      "encoded_feature_count": 8,
+      "end": "2026-12-26T04:57:45.548409+00:00",
+      "seconds": 0.008381900000131282,
+      "warnings": []
+    },
+    {
+      "model": "P2",
+      "quantile": 0.9,
+      "start": "2026-12-26T04:57:45.548409+00:00",
+      "status": "success",
+      "features": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ],
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "quantile",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "alpha": 0.9,
+        "verbosity": -1
+      },
+      "train_n": 160,
+      "train_patients": 160,
+      "validation_n": 16,
+      "validation_patients": 16,
+      "encoded_feature_count": 8,
+      "end": "2026-12-26T04:57:45.553449+00:00",
+      "seconds": 0.008184799999980896,
+      "warnings": []
+    }
+  ],
+  "predictions": {
+    "P1_prediction.json": {
+      "seconds": 0.0033542999999554013,
+      "warnings": [
+        "X does not have valid feature names, but LGBMRegressor was fitted with feature names",
+        "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+      ]
+    },
+    "P2_prediction.json": {
+      "seconds": 0.00453239999978905,
+      "warnings": [
+        "X does not have valid feature names, but LGBMRegressor was fitted with feature names",
+        "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+      ]
+    }
+  }
+}

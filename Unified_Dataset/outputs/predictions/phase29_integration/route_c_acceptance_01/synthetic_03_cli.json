@@ -1,0 +1,16 @@
+{
+  "command": "python -B Unified_Dataset/scripts/29_validate_model_predictions.py --run-unit-tests --output Unified_Dataset/outputs/predictions/phase29_integration/synthetic_03",
+  "args": [
+    "python",
+    "-B",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py",
+    "--run-unit-tests",
+    "--output",
+    "Unified_Dataset/outputs/predictions/phase29_integration/synthetic_03"
+  ],
+  "started": "2026-12-26T13:13:54.695177+08:00",
+  "seconds": 2.0031069999995452,
+  "exit_code": 0,
+  "stdout": "58 synthetic checks, failures: []\n",
+  "stderr": ""
+}

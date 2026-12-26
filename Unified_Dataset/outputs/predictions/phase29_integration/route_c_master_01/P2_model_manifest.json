@@ -1,0 +1,155 @@
+{
+  "model": "P2",
+  "feature_order": [
+    "PRIMARY_PROCEDURE_NM",
+    "AGE_YEARS",
+    "SEX"
+  ],
+  "categorical_features": [
+    "PRIMARY_PROCEDURE_NM",
+    "SEX"
+  ],
+  "numerical_features": [
+    "AGE_YEARS"
+  ],
+  "transformer_order": [
+    "PRIMARY_PROCEDURE_NM",
+    "SEX",
+    "AGE_YEARS"
+  ],
+  "parameters": {
+    "objective": "quantile",
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "train_n": 40442,
+  "train_patients": 26654,
+  "validation_n": 8715,
+  "validation_patients": 5711,
+  "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+  "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+  "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+  "reference_script_sha256": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+  "target_transform": "log1p/expm1",
+  "quantiles": [
+    0.5,
+    0.9
+  ],
+  "crossing_rule": "P90=max(P50,P90_RAW)",
+  "encoding": "constant __MISSING__, one-hot ignore unknown; numeric median and standard scaler",
+  "n_jobs": 4,
+  "seed": 42,
+  "integration_packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "scope": "exploratory retrospective validation",
+  "prediction_source": "matched_rebuild",
+  "raw_available": true,
+  "crossing_source": "case_level_raw",
+  "rows": 8715,
+  "encoded_feature_count": 1599,
+  "prediction_values_sha256": "0ebd1c6e2b2f5d619881141e84b4a4ef06f234cebe3fed8feb564489f5201870",
+  "panel_sha256": "ccdcb5d59e6f1dee774dc479388f09d1c5ff890ec5b8edbfc2f6aa87ed776ee0",
+  "projection_sha256": "10db44d3102a97c98bf3394bd1e93ce42e687b190474f9f82082b3b6d748edb3",
+  "approval_ref": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "route": "matched-rebuild",
+  "code_sha256": {
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py": "6680c5c3e62a3402d3703599f438478dc8c4e505f514f8cf96bfa34656f6ec07",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py": "f231f43fbe3a8ee278980f33535fb473ebcc7a3ec3c1701758cd342488387855"
+  },
+  "fit_events": [
+    {
+      "model": "P2",
+      "quantile": 0.5,
+      "start": "2026-12-26T05:17:03.457615+00:00",
+      "status": "success",
+      "features": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ],
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "quantile",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "alpha": 0.5,
+        "verbosity": -1
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "encoded_feature_count": 1599,
+      "end": "2026-12-26T05:17:03.652441+00:00",
+      "seconds": 0.18818029999965802,
+      "warnings": []
+    },
+    {
+      "model": "P2",
+      "quantile": 0.9,
+      "start": "2026-12-26T05:17:03.653441+00:00",
+      "status": "success",
+      "features": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ],
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "quantile",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "alpha": 0.9,
+        "verbosity": -1
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "encoded_feature_count": 1599,
+      "end": "2026-12-26T05:17:03.828006+00:00",
+      "seconds": 0.1685064000002967,
+      "warnings": []
+    }
+  ],
+  "input_source_sha256": "ccdcb5d59e6f1dee774dc479388f09d1c5ff890ec5b8edbfc2f6aa87ed776ee0"
+}

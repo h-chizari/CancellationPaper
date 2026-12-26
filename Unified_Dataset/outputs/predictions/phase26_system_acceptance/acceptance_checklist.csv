@@ -1,0 +1,14 @@
+run_label,check,status
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,protected Phase 26.2 baseline,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,26 inherited tests and synthetic failure paths,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,"frozen partition, P1 archive, configuration and raw zero-crossing evidence",PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,"full 40,442-case Master P0 historical regression",PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,deterministic common patient samples and frozen subset masks,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,ten predictions and four real Smoke LightGBM encoding checks,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,controlled output and formal ingestion rejects Smoke,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction artifacts ingested with production provenance and key checks,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,production 15 contrasts and 75 intervals,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,"independent unit metrics, P0 fallback and P1 archive/crossing",PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,"independent points, 150 interval endpoints, interaction and coverage complement",PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,255 protected SHA-256 values unchanged,PASS
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,statistics output hashes and aggregate-only schema,PASS

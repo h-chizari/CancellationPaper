@@ -1,0 +1,29 @@
+{
+  "run_type": "phase26_system_acceptance_smoke",
+  "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+  "status": "passed",
+  "validated_units": 10,
+  "validated_contrasts": 15,
+  "validated_intervals": 75,
+  "max_abs_error_case_weighted_point_estimates": 1.8758328224066645e-12,
+  "max_abs_error_direct_bootstrap_replay": 1.7053025658242404e-13,
+  "max_abs_error_complement_percentage_points": 1.1102230246251565e-14,
+  "direct_audit": "First, middle and last replicate per unit and population, expanded to individual cases",
+  "invalid_replicates": 0,
+  "coverage_note": "Coverage and exceedance are complementary, not independent evidence",
+  "max_abs_error_source_metrics": 1.4210854715202004e-14,
+  "independent": {
+    "replicates_per_population": 10000,
+    "checked_contrasts": 15,
+    "checked_intervals": 75,
+    "interval_endpoints": 150,
+    "max_abs_error_points": 3.410605131648481e-13,
+    "max_abs_error_intervals": 9.947598300641403e-14,
+    "max_interaction_error": 2.2737367544323206e-13,
+    "max_complement_error_percentage_points": 1.1102230246251565e-14,
+    "absolute_tolerance": 1e-10,
+    "discrepancies": 0,
+    "method": "Independent individual case weights from shared patient draws"
+  },
+  "independent_unit_max_abs_error": 1.7621459846850485e-12
+}

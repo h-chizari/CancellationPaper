@@ -1,0 +1,63 @@
+{
+  "model": "P1",
+  "feature_order": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "categorical_features": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "numerical_features": [],
+  "transformer_order": [
+    "PRIMARY_PROCEDURE_NM"
+  ],
+  "parameters": {
+    "objective": "quantile",
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "train_n": 40442,
+  "train_patients": 26654,
+  "validation_n": 8715,
+  "validation_patients": 5711,
+  "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+  "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+  "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+  "reference_script_sha256": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+  "target_transform": "log1p/expm1",
+  "quantiles": [
+    0.5,
+    0.9
+  ],
+  "crossing_rule": "P90=max(P50,P90_RAW)",
+  "encoding": "constant __MISSING__, one-hot ignore unknown; numeric median and standard scaler",
+  "n_jobs": 4,
+  "seed": 42,
+  "integration_packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "scope": "exploratory retrospective validation",
+  "prediction_source": "scheduling_original",
+  "raw_available": false,
+  "crossing_source": "derived_full_zero",
+  "rows": 8715,
+  "encoded_feature_count": 1596,
+  "prediction_values_sha256": "24ab9d64c7ea541ebfe425d635bc673758de22802ed26c7093e757b1f3005019",
+  "panel_sha256": "ccdcb5d59e6f1dee774dc479388f09d1c5ff890ec5b8edbfc2f6aa87ed776ee0",
+  "projection_sha256": "10db44d3102a97c98bf3394bd1e93ce42e687b190474f9f82082b3b6d748edb3",
+  "approval_ref": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "route": "matched-rebuild",
+  "code_sha256": {
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py": "6680c5c3e62a3402d3703599f438478dc8c4e505f514f8cf96bfa34656f6ec07",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py": "f231f43fbe3a8ee278980f33535fb473ebcc7a3ec3c1701758cd342488387855"
+  },
+  "fit_events": [],
+  "input_source_sha256": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0"
+}

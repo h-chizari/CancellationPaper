@@ -1,0 +1,408 @@
+{
+  "phase": "29.0",
+  "request_version": "2026-12-26 v3",
+  "started_at": "2026-12-26T12:12:17.182806+08:00",
+  "audit_timestamp": "2026-12-26T12:31:34.433664+08:00",
+  "git_root": "E:/Github-assessment/CancellationPaper",
+  "branch": "main",
+  "git_head": "af1d220eaad2c735f762aeb7f87b71e78ceda6f1",
+  "pr2_ancestry": "exact HEAD",
+  "phase26_run_commit": "20219ec16db52582dbca48109cf52b77e1022b18",
+  "audit_commit": "daae4ed8dff00287c2147fa8b261e3e1eb4c90dd",
+  "initial_untracked_out_of_scope": 2,
+  "tracked_diff": 0,
+  "staged_diff": 0,
+  "environment": {
+    "python": "3.10.0",
+    "executable": "C:\\Users\\Jaaaa\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "packages": {
+      "pandas": "2.3.3",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "lightgbm": "4.6.0",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.2.0"
+    },
+    "scipy_bundled_highs": "1.8.0"
+  },
+  "source_file_hashes": {
+    "Unified_Dataset/DATA_CLEANING_REPORT.md": "cfd93f266345632e9e31f85b3a9f2b192a2bff49ff6c4eda7132ec8d7b00d9d1",
+    "Unified_Dataset/DATA_DICTIONARY.md": "e7b08704dab569b761f4bd005e1886f0d6b11e356088eb6e2129c9bf8d743d8f",
+    "Unified_Dataset/ENVIRONMENT.md": "d560a09c5fa919addf2093acca5d3373f189bcd264c7c752355cc98d3a875ae8",
+    "Unified_Dataset/outputs/dataset_manifest_v1.json": "ec3b1201abe991040eb9ca1d617880169570954e2ea75327779dc9261e01edd2",
+    "Unified_Dataset/outputs/predictions/historical/selected_metrics.csv": "5b459fa16c88fbb74aa94d3089f1410df3016921acb98b0891be82b4650fd5af",
+    "Unified_Dataset/outputs/predictions/lightgbm_P1/model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+    "Unified_Dataset/outputs/predictions/lightgbm_P1/selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2",
+    "Unified_Dataset/outputs/predictions/lightgbm_P1_scheduling/model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+    "Unified_Dataset/outputs/predictions/lightgbm_P1_scheduling/selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2",
+    "Unified_Dataset/outputs/predictions/lightgbm_P1_scheduling/validation_predictions_PRIVATE.csv": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+    "Unified_Dataset/outputs/predictions/phase26_execution/execute_phase26.py": "23587776cdcb56ad06848aa40eeff0d8678a609786927badef79964f08b4abf5",
+    "Unified_Dataset/outputs/predictions/phase26_execution/manifest.json": "581fc0913b8cf697548dc135d3c6bb973bbb1475d251dfb4497679aacebae05b",
+    "Unified_Dataset/outputs/predictions/phase26_execution/sitecustomize.py": "0bb02b63fd4cf958c283e4d7d333e9ad2921b116eafa3eef30a374ae40a7a09d",
+    "Unified_Dataset/outputs/predictions/phase26_execution/summary.md": "cd5cec87eeb751d225ac67e026df3d7fc250de98390f4aca6f1133c2eee1c678",
+    "Unified_Dataset/outputs/predictions/phase26_git_data_governance/audit_manifest.json": "4438d14b4598f13e443e9f6551cf8641658827bd41a8fef2b2b69ea48b061b33",
+    "Unified_Dataset/outputs/predictions/phase26_git_data_governance/Phase_26_git_data_governance_audit.md": "02a14dd227e3175d65091e130272f0987f55db4d872ab5263dc7c110c500cafb",
+    "Unified_Dataset/outputs/predictions/phase26_git_data_governance/remediation_options.md": "c5056bdf714a06d59e8dc14ca2018cdf28ca89e23c5329b816e4c11511c70d68",
+    "Unified_Dataset/outputs/predictions/phase26_system_acceptance/manifest.json": "9b74948c5c2658dc08d87846d74ec3439ba2d5fea96da86dfafe9239cf8e8ad9",
+    "Unified_Dataset/outputs/predictions/phase26_system_acceptance/summary.md": "edb98d807a49afcbb38c8aea0ecdd1449de8bdbf519261540a242669dc3553d9",
+    "Unified_Dataset/outputs/predictions/robustness/phase26_run/manifest.json": "51c003f0a66bb97fb87521a1898333ea6cb46ec0c690744b59a3df06424c6d4a",
+    "Unified_Dataset/outputs/predictions/robustness/phase26_run/private/predictions_PRIVATE.csv": "f07a6b7fefe42c55edaf4be92b92f191639431ac74cda27fd10d466bd88c173f",
+    "Unified_Dataset/outputs/predictions/robustness/phase26_smoke/manifest.json": "ff60f66d2b7429f3959f4dbb892c79dc6297f696133b190d2f4a7e096f626422",
+    "Unified_Dataset/outputs/predictions/robustness/phase26_smoke_attempt1/manifest.json": "ff60f66d2b7429f3959f4dbb892c79dc6297f696133b190d2f4a7e096f626422",
+    "Unified_Dataset/outputs/predictions/robustness_statistics/phase26_run/manifest.json": "2bc995b0eae3ca1a82d48809412047932f76b3ed3af108aa3dc35ea44c624b5f",
+    "Unified_Dataset/outputs/predictions/robustness_statistics/phase26_smoke/manifest.json": "e87298691345144dd9c110895f10ba4dca661ec026e4f011e6af848491b7d829",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_expanded/case_list_summary.csv": "609dc60a46b4c3b1ca2705c95591f2559b9f355e1242e3bc1cab0c4a5366d37a",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_expanded/case_lists_PRIVATE.csv": "c6457ab16bc8b450c94d6ecf9b614e140a11d636153951e58fd7c35b60419770",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_expanded/manifest.json": "b3df2fa0e0121f5d76e91f6f2d64c472878b13c7b27d82649f7befc2bd3fef5b",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_independent/case_list_summary.csv": "128f09142fba10706a094738ca64ac48fabb46093176bc8cf51fc0fd88e9fe0e",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_independent/case_lists_PRIVATE.csv": "569b529fb3367a7de0edd72f83ee9767d3cff5ee0ce55c9729d3b98ab085fbf8",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_independent/manifest.json": "3d0be5cb2a439ee5dc4beb7db1662a7385bb0b89e72a85a7cbcc006bc10192e7",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_pilot/case_list_summary.csv": "c9afe5447710dc403627eeb7b1ad1de874a8aea51574fce3f5d66da3238a5eb3",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_pilot/case_lists_PRIVATE.csv": "e18dc880c3799ebb0f1478dc1c9a2272802331cce47de4811d9494fe3d5decab",
+    "Unified_Dataset/outputs/scheduling/case_lists/P1_pilot/manifest.json": "4ba1a6ae90d43a7e1e27fd33cd2f1939ee14cf25e18b963dd6f2d69f9d33acf8",
+    "Unified_Dataset/outputs/scheduling/expanded/P1_evaluation/manifest.json": "81e1eb943e1c5a06b586747e54043c1f841f282de324d5dea07b1a3103bdaab8",
+    "Unified_Dataset/outputs/scheduling/expanded/P1_fine_evaluation/manifest.json": "1d1c1a35101c414cc638905fdcc7f0500c5526c8e82df01b00517240526d1137",
+    "Unified_Dataset/outputs/scheduling/expanded/P1_fine_grid/manifest.json": "9589cfab0fcdbd74fc008f8f64b7df0516736978a393a9fa3e812edc9c455133",
+    "Unified_Dataset/outputs/scheduling/expanded/P1_fine_optimization/manifest.json": "e7b40a3f90094bb8981024ade6fec56c5f100f2149babd18a346ac6135360f76",
+    "Unified_Dataset/outputs/scheduling/expanded/P1_lambda_grid/manifest.json": "f1094149f58300e852cd4c08174818d9994c3979285d8b636dd35d964d0709e5",
+    "Unified_Dataset/outputs/scheduling/expanded/P1_lambda_optimization/manifest.json": "54586d5fd7dec8c2394c3f5df0501435952bfdd950dad8e51bd48501bf991e7a",
+    "Unified_Dataset/outputs/scheduling/extended_sensitivity/manifest.json": "70002ca35f19e0df7e5482bce4dc98136757200b60e94464393c1af641af80d4",
+    "Unified_Dataset/outputs/scheduling/extended_sensitivity_statistics/manifest.json": "2366ff36f0448fccf883fba4e9adb836ecc7cf8a7f5a5a7d66eefe7ef41469cd",
+    "Unified_Dataset/outputs/scheduling/extended_sensitivity_statistics_smoke/manifest.json": "eeca0cdf3c4bd0802b4421340db0d2d2939010f5ac7d683ffce08520b1ce8b0f",
+    "Unified_Dataset/outputs/scheduling/independent/P1_evaluation/manifest.json": "a52f327b8c67b90719161e5bb4de74b2b31e05aa839181f727c9357711828e5d",
+    "Unified_Dataset/outputs/scheduling/independent/P1_fine_grid/manifest.json": "31ac9fa5e9e6530d28ffecbe702eb720a28c147c2a140766990c6e15305c4c17",
+    "Unified_Dataset/outputs/scheduling/independent/P1_lambda_optimization/manifest.json": "37b48fc1d36ee0c4efe7b0cb7a0b9ec2c897352237edb995dc04435655596ac1",
+    "Unified_Dataset/outputs/scheduling/phase24_acceptance/smoke/manifest.json": "c12e9065a073c73e11b0b0760dadce0ba36de79f8c96968237d4814ef765945c",
+    "Unified_Dataset/outputs/scheduling/phase24_acceptance/statistics/manifest.json": "edb99ca797332cd8afec591bfdd8600d148e4a9b25a5cfca57d62b1f61ac69df",
+    "Unified_Dataset/outputs/scheduling/phase24_acceptance/validation_report.md": "7786aee53675e2ec828b6408466c083cd446d0c1f3d92133f4472c93d6b2a6d8",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/phase24_regression/smoke/manifest.json": "6826f1ba048edbe450ecb2b7f4622c58fec957cbc7d60bc96854029092d88d9d",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/phase24_regression/statistics/manifest.json": "7b2be5469a2b3e260d92f61a092550852721fc2df713a0a334ea80b80455a597",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/phase24_regression/validation_report.md": "7786aee53675e2ec828b6408466c083cd446d0c1f3d92133f4472c93d6b2a6d8",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/phase24_statistics_regression/manifest.json": "8c3e17890afe16aefe379d1213111679afc32505945af354866dcbc1b3dd8e0d",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/smoke/manifest.json": "732d3f2ed5771700536a4bbe0fcaabba5d99e0d258d64a7adf82e9a1adaf2a7e",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/statistics/manifest.json": "6ea352c08b4d6273b9f909bac049c4d510078bf032c388a4be54dfa272858e4c",
+    "Unified_Dataset/outputs/scheduling/phase25_acceptance/validation_report.md": "55a3e052cd43f050175875c66a1cac2870a91921e0253409a7890847e23b7d4b",
+    "Unified_Dataset/outputs/scheduling/phase25_execution/summary.md": "f595eed7e79ade9554821425e8fd3ee8a177725f60732ad32345f667ff397e21",
+    "Unified_Dataset/outputs/scheduling/pilot/P1_evaluation/manifest.json": "fe603e0683b7459ecf6d4f95ce61059596efe14f3e3f68c82b2f0eea260df003",
+    "Unified_Dataset/outputs/scheduling/pilot/P1_lambda_grid/manifest.json": "257aa6d5f0f6c6fdc51e7deed7b9b1ee8ef2f6288d0beda50e55dc7c98ee6182",
+    "Unified_Dataset/outputs/scheduling/pilot/P1_lambda_optimization/manifest.json": "8b513b1a4850916a6d45b10eb1b9d8ca60cd51581e85779d0dd8399c794526d6",
+    "Unified_Dataset/outputs/scheduling/sensitivity/experiment/manifest.json": "468f3cb501e73d764b605d68f1316f5cfa165cb07c3d836d9136f6f315c58754",
+    "Unified_Dataset/outputs/scheduling/sensitivity/statistics/manifest.json": "8c3e17890afe16aefe379d1213111679afc32505945af354866dcbc1b3dd8e0d",
+    "Unified_Dataset/outputs/scheduling/sensitivity/summary.md": "24528d0c6b788f7fd803f038d283012710fca68e6f3c2ff29f9c1e7e83fedd79",
+    "Unified_Dataset/outputs/scheduling/stability/P1_lambda_stability/manifest.json": "78587069542eb89e4a23d8a6cf6c539c7ff7ba8d5f6c51f5cf46f6190ad26a72",
+    "Unified_Dataset/outputs/sensitivity_manifest_v1.json": "80d143a8d52c74a49b477591987f3182a313e70a3996ee0d28d390950ed2d1ff",
+    "Unified_Dataset/outputs/split_manifest_v1.json": "5e0634f5b8bb564896001568232e9cb3e4ec9be228410b12b3f407c47dea1984",
+    "Unified_Dataset/README.md": "202563b2aefb7da1f7235ee1ccec5af5d07e5148c552f40a9c38aff3c484c2db",
+    "Unified_Dataset/reports/Phase_24_sensitivity_manuscript_conclusions.md": "3b699e070d3c9595788a98c112b90fa846be6529211fc0177b65c12e9900b829",
+    "Unified_Dataset/reports/Phase_25_deliverable_archive_manifest.json": "64614bd31a87e1b0a5bf86ce91ff898ff20b92aa9f06b8098c87fc112185deb4",
+    "Unified_Dataset/reports/Phase_25_extended_sensitivity_manuscript_conclusions.md": "1341972949647f9fb0ec334bb07b98813c41cbc01cdaee84763609acaf6b429b",
+    "Unified_Dataset/reports/Phase_25_final_deliverable_audit.md": "49af1ebec05894524fb4979fc8c11a66cddfc4a737460086c5252403136b8fd4",
+    "Unified_Dataset/reports/Phase_25_final_reaudit.md": "dc064e9d5a3c86f97ec51d911fa5c3476b6a1864a86aa551902d43194c20eb4e",
+    "Unified_Dataset/reports/Phase_25_final_remediation_report.md": "6d67c42681ab359e09f9aa54bfb349d5aecebd9dbfa578c033498bc6f3b53716",
+    "Unified_Dataset/reports/Phase_26_deliverable_archive_manifest.json": "61badb89459dd928fc5882831c437f6111b1728f20eb6b0e4cf1ba498937c369",
+    "Unified_Dataset/reports/Phase_26_final_deliverable_audit.md": "be8d929a0caf4832a980e3178ac2d1e93017c055a98c9bae0954358f31eb5506",
+    "Unified_Dataset/reports/Phase_26_prediction_robustness_interval_inventory.md": "75877151c5c03a0d9db612fdfea6605f61690f755c337b7a31d3619221e82a03",
+    "Unified_Dataset/reports/Phase_26_prediction_robustness_manuscript_conclusions.md": "fe0334b50bb157507ac0da4832f9f6e1750a8de53fb7cc3dcc68b1d379b13071",
+    "Unified_Dataset/reports/Research_progress.md": "5b5ab6496a44637c5be63a7018fab0ff075c081d73aa5d3f9f7c6d8d2b8002be",
+    "Unified_Dataset/reports/Scheduling_sensitivity_integrated_conclusions.md": "c812c5c0da17d0f7fbf4707c4906f3ac24a0a9a1baad31ac93cacbd61e089ceb",
+    "Unified_Dataset/reports/Scheduling_sensitivity_interval_inventory.md": "1c0779575bd4ee6057814b7c61fcea35b1dd4cd953275600141e47672e9f44d9",
+    "Unified_Dataset/scripts/01_inspect_data.py": "06664ee3c48d05b88b75ab6842b0fec82b1b150c2caa20f41e9ff1b007638e74",
+    "Unified_Dataset/scripts/02_audit_data.py": "93f8c9489e1d3d487fc80a47c704ffd49269f617cc407e304d8556c7339b9c3b",
+    "Unified_Dataset/scripts/03_audit_conflicts.py": "78d196cad9a824f6a20f004aaeb8578ab2feaaebfbf36bdb4ec8f274dc879966",
+    "Unified_Dataset/scripts/04_clean_patient_information.py": "bb34523b40e8886f97eed9e2d58cb771d7e4a609ab8d43f6eaf652e00ff94aa0",
+    "Unified_Dataset/scripts/05_inspect_procedure_events.py": "4cad26bca2bee26f6af71bcb23fb1b2bd0f6fde041497249aa079d7d3f0da753",
+    "Unified_Dataset/scripts/06_audit_event_types.py": "46487d28bcf194776e24dbeeb89cae2fd9f52c301edc06be18357c87576f528a",
+    "Unified_Dataset/scripts/07_inspect_clinical_tables.py": "86b8faaf3a3ac78bf84dd5802baeec68baab373961fdbbff3a6a696dee88377b",
+    "Unified_Dataset/scripts/08_audit_categorical_standardisation.py": "2fc09248547817bf15163af491a955d705de006a666d1ca11b208ae71f11dadd",
+    "Unified_Dataset/scripts/09_finalize_dataset.py": "7a870090f76684e745f3091e7e761692e4b70eb4c4a6f6e04ce709984fbd861f",
+    "Unified_Dataset/scripts/10_patient_grouped_split.py": "c5cdad0abf1da40fab7f0854ef3199520322363548dacf7af07a537eeb2dac48",
+    "Unified_Dataset/scripts/11_generate_sensitivity_datasets.py": "44ef0eb3df1a628c874d72961d66bd0617454ed883b87151e14a0fadd267bc1e",
+    "Unified_Dataset/scripts/12_validate_final_datasets.py": "1eb01ebf0b0f1b93c8a0066067661a130bfd4d489fa567516db6121f5b854032",
+    "Unified_Dataset/scripts/13_historical_quantiles.py": "d0b3ab330d2af47c53b0f6446626889cd890154e8871d5f9b9611a235deb0061",
+    "Unified_Dataset/scripts/14_quantile_uncertainty_LightGBM.py": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+    "Unified_Dataset/scripts/15_booking_time_audit.py": "f70b2a4fb71c6eec54bfc4212f43a96671a74580168f6eb29d87a75f5c4651f5",
+    "Unified_Dataset/scripts/16_validate_room_finish.py": "bf025ed4ed80559e78218a9d9e252c6aee98ccff84f9c0eadbd55953ffe11350",
+    "Unified_Dataset/scripts/17_scheduling_optimizer.py": "03014fddb254f82f63b9137a17f05392d4db8610992f10a682ba4eba722aa481",
+    "Unified_Dataset/scripts/18_realised_replay.py": "d49083776d225515a50ea3143306e5d1afeaa73fa9392accc8d7eb9b95a09d6c",
+    "Unified_Dataset/scripts/18_validate_realised_replay.py": "c7393c5e2db03fdd64b13030adc0a899e0814ae5ce9af84c1bdd74c4f6d97d6e",
+    "Unified_Dataset/scripts/19_buffer_policies.py": "933bd93c3450cd152574c6bb6d9219fcbd51249058c342ded1060c0e1739b107",
+    "Unified_Dataset/scripts/19_validate_buffer_policies.py": "cd09171a904eeaa3d3a189c94a5b4ac9ae620766a12bfcacffe9b0bef423f68e",
+    "Unified_Dataset/scripts/20_generate_case_lists.py": "e74fef7d6dfe30e27bac4f3232590a9dc1edbc3275860e74d5438481c09e4cbd",
+    "Unified_Dataset/scripts/20_validate_case_lists.py": "99b6afe58e3daf5884300716df486f4dca5fbd6393c58199afb6d5aae09ed914",
+    "Unified_Dataset/scripts/21_scheduling_experiments.py": "5bec67e5925acdb22f34f530cc50d42e67c09e6a4fad30af782260f0e1128d72",
+    "Unified_Dataset/scripts/22_evaluate_schedules.py": "15afcb378747fd90c6f72ff912f284c1c23022cd068565dd8075c22836891cf6",
+    "Unified_Dataset/scripts/23_lambda_optimization.py": "e10af3ea6bdc9b0c4318432fe1c502ebcd2eb839082782b3d9242cf7da15994d",
+    "Unified_Dataset/scripts/23_validate_lambda_stability.py": "6b735784f86dc222799462175aa558a4e8929deed0d678299c71f7dd301e55d0",
+    "Unified_Dataset/scripts/24_evaluate_sensitivity.py": "f3223eaa2498beae17426e4f04dfcea5aa4b45850c3e7f71f6a20e72b94b8526",
+    "Unified_Dataset/scripts/24_sensitivity_analysis.py": "453b91064ec2d429ca09969e05774c0a210dcdc232d743f7bcaa5c57fc1360b4",
+    "Unified_Dataset/scripts/24_validate_sensitivity.py": "56c072de955e9863c787c7cacf77ec9ae1bc736a737508d04a752b97c85f1896",
+    "Unified_Dataset/scripts/24_validate_sensitivity_statistics.py": "9d076f496fd552d08f4ca67d658fdf67136b08373bf35e385b98645b0d237c5f",
+    "Unified_Dataset/scripts/25_evaluate_extended_sensitivity.py": "593708870d8fdbc47ea1210e4751d77874c0f519c6320327fc0cf6f2a05637b4",
+    "Unified_Dataset/scripts/25_extended_sensitivity.py": "ab5c9a23b73b85f4b0bdf1a9fac0cd3086d63bcddd83580df5e7886c1aca4141",
+    "Unified_Dataset/scripts/25_validate_extended_sensitivity.py": "38af0854200b1ba328803bb90da0805d403a7f4b90e0aec252ff8ba704ec8323",
+    "Unified_Dataset/scripts/25_validate_extended_statistics.py": "20726ea63f07588dbce8e88a43193321fd17c0d537aeec96e1ea653acbf3522c",
+    "Unified_Dataset/scripts/26_evaluate_prediction_robustness.py": "8ae907bd44ddf51929ffa3e9fb2245e4939cffc37cbaac2a8845814b99ff344e",
+    "Unified_Dataset/scripts/26_prediction_robustness.py": "60363b62495cd82a25f9b3f1c7ca9f670bd1129cb6435e4c4d7013d75a91fee5",
+    "Unified_Dataset/scripts/26_validate_prediction_robustness.py": "49032c290e8b2378ef91f56cb1faf324bc2cffb4f396b0de37210380fab565b5",
+    "Unified_Dataset/scripts/26_validate_prediction_robustness_statistics.py": "7310365f09b00861f2e4a76017efbead016b7239e92b41f6ed2eae6f201232cd",
+    "Unified_Dataset/scripts/26_validate_prediction_robustness_system.py": "c0ea0530b30bb703f9da2a4932f6ff4389565cfa81b6e408b23efb9be7693a03",
+    "Joint_Experiments/prediction/p28_xgboost/run_p28_xgboost.py": "1a1ef19a44ff87f94b4a470f4ae53ddb42290d4e72179c374333e88cc93bff0a",
+    "Joint_Experiments/prediction/p2_lightgbm/run_p28_duration_720.py": "3eca065b41bcead7ced55ea3f5e03d9f1ed408cb9865bc8242eb4ba186078185",
+    "Joint_Experiments/prediction/p2_lightgbm/run_p2_complete_case.py": "20a7be81a50897d2f095cf6c9cf2ab7f374a24e5b1d08fa1ff8123675ddb2166",
+    "Joint_Experiments/prediction/p2_lightgbm/run_p2_paired_bootstrap.py": "1a52fe815a4cc3d0b63b45829d53d143fa3a20d60877dd7b52dfdc300b773124",
+    "Joint_Experiments/prediction/p2_lightgbm/run_p2_validation.py": "539b3a149642b8fcc37e5c8d9d08983c42860f337ece340d2195015e59b40562",
+    "Joint_Experiments/reports/P2_prediction_manuscript_conclusions.md": "56e2480856240935ca8b67c60336416404df08af2f845b1aa65b254aaba9ff0c",
+    "Joint_Experiments/reports/Phase_28_aggregate_numerical_audit.md": "9a9d4fc28c8c093d4863dd8f2d732d2efc28414d71118e80f46aa70b87d9fc8e",
+    "Joint_Experiments/reports/Phase_28_prediction_robustness_manuscript_conclusions.md": "8b1b2b28037ac49b1dbee696c3b7fdc1c7924c96003486f5098531f1197e26f0"
+  },
+  "all_source_hashes": "Phase_29_protected_assets_inventory.csv",
+  "generated_deliverables": [
+    {
+      "path": "Unified_Dataset/outputs/phase29_design/Phase_29_code_reuse_matrix.csv",
+      "sha256": "5b0f7f91adb60d3dbe0f787f6f9ad1d804cc9bbfbdfab54041454fa0fd91571e",
+      "bytes": 35327,
+      "access": "local_controlled"
+    },
+    {
+      "path": "Unified_Dataset/outputs/phase29_design/Phase_29_experiment_matrix.csv",
+      "sha256": "aa2921727ac46310802ddba1129053e3e7b49ff6804552e41dab7fc48317d2e9",
+      "bytes": 198428,
+      "access": "local_controlled"
+    },
+    {
+      "path": "Unified_Dataset/outputs/phase29_design/Phase_29_protected_assets_inventory.csv",
+      "sha256": "ef43076fdaf332b4fe61835c9861f4e4180f374b803baed945cd9806a055e442",
+      "bytes": 87953,
+      "access": "local_controlled"
+    },
+    {
+      "path": "Unified_Dataset/reports/phase29_design/Phase_29_acceptance_criteria.md",
+      "sha256": "3f3ae218fec42144661f342434ab7fb38317baef30fc42e651f338e3025cf1d7",
+      "bytes": 7644,
+      "access": "design_only"
+    },
+    {
+      "path": "Unified_Dataset/reports/phase29_design/Phase_29_decision_register.md",
+      "sha256": "1c175e6526e0efd38e6356ebb1129875719b3fcbb10a83c492202735825f215e",
+      "bytes": 3384,
+      "access": "design_only"
+    },
+    {
+      "path": "Unified_Dataset/reports/phase29_design/Phase_29_experimental_design.md",
+      "sha256": "26b63c2fb2d1dd190ff01b4daabef1cbf31176bc0dcbe0b016ff8bfae91febba",
+      "bytes": 8049,
+      "access": "design_only"
+    },
+    {
+      "path": "Unified_Dataset/reports/phase29_design/Phase_29_input_contract.md",
+      "sha256": "23bdf489755c44ae15a25501d25038c857661e0570d1360a6b7c584ce4c88eb8",
+      "bytes": 9199,
+      "access": "design_only"
+    },
+    {
+      "path": "Unified_Dataset/reports/phase29_design/Phase_29_readiness_audit.md",
+      "sha256": "079996a1d537d38ef011b50fc6dc2109d62b86a09d34b740a3ff0fef6f2a522b",
+      "bytes": 10648,
+      "access": "design_only"
+    }
+  ],
+  "self_hash": "excluded",
+  "local_output_protection": "Unified_Dataset/.gitignore line 5 outputs/; check-ignore -v and empty index path verified. No remote operations.",
+  "read_only_scope": "local file hashes, AST, archival reconciliation, validation keys and summary evidence. Test structure only. No study execution.",
+  "protected_asset_verification": {
+    "scope": "Unified_Dataset + Joint_Experiments, excluding phase29_design, __pycache__, .venv and .git",
+    "before": 391,
+    "unchanged": 391,
+    "changed": 0
+  },
+  "evidence": {
+    "manifest_verified_outputs": {
+      "Unified_Dataset/outputs/scheduling/stability/P1_lambda_stability": 5,
+      "Unified_Dataset/outputs/scheduling/sensitivity/experiment": 5,
+      "Unified_Dataset/outputs/scheduling/sensitivity/statistics": 6,
+      "Unified_Dataset/outputs/scheduling/extended_sensitivity": 6,
+      "Unified_Dataset/outputs/scheduling/extended_sensitivity_statistics": 9,
+      "Unified_Dataset/outputs/predictions/robustness/phase26_run": 5,
+      "Unified_Dataset/outputs/predictions/robustness_statistics/phase26_run": 3
+    },
+    "data": {
+      "master_cohort_v1_with_split.csv": {
+        "raw_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+        "lf_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+        "archived_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf",
+        "index_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+        "cases_patients": {
+          "train": [
+            40442,
+            26654
+          ],
+          "test": [
+            8650,
+            5712
+          ],
+          "validation": [
+            8715,
+            5711
+          ]
+        }
+      },
+      "complete_case_v1_with_split.csv": {
+        "raw_sha256": "9107571a9da9ec5c0895f44d31a6de2715daf8945fbbc3b74252eca7774f6ceb",
+        "lf_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+        "archived_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf",
+        "index_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+        "cases_patients": {
+          "train": [
+            31985,
+            21547
+          ],
+          "test": [
+            6942,
+            4677
+          ],
+          "validation": [
+            6858,
+            4602
+          ]
+        }
+      },
+      "duration_720_v1_with_split.csv": {
+        "raw_sha256": "b61ee2088f9c3a18953eb425ea9c76fff8542bd563fcf4a20d9dbd7c985caeb9",
+        "lf_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+        "archived_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf",
+        "index_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+        "cases_patients": {
+          "train": [
+            40114,
+            26541
+          ],
+          "test": [
+            8555,
+            5683
+          ],
+          "validation": [
+            8627,
+            5687
+          ]
+        }
+      },
+      "master_cohort_v1.csv": {
+        "raw_sha256": "94dacefde950c01c590fb46a0db49036a8ba2ae5a4009230b6ce99fa02dd42ae",
+        "lf_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+        "archived_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf",
+        "index_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b"
+      }
+    },
+    "p1_max_delta": 5.684341886080802e-14,
+    "baseline": {
+      "n": 400,
+      "max_gap": 5.7460369495292125e-12,
+      "max_abs_dual_objective": 7.045173333608545e-09,
+      "case_rows": 3200,
+      "room_rows": 1200,
+      "unique_list_ids": 100,
+      "reference_list_groups": 200,
+      "cohort_overlap": 0
+    }
+  },
+  "expected_experiment_counts": {
+    "lists": 200,
+    "scenarios_per_cohort": 2,
+    "models": 3,
+    "policies": 2,
+    "planned": 1200,
+    "cases": 9600,
+    "rooms": 3600,
+    "buffer_pairs": 600,
+    "model_pairs": 1200,
+    "interaction_pairs": 600,
+    "contrasts": 12,
+    "estimates": 240,
+    "conditional_new_runs": 800
+  },
+  "historical_reuse": {
+    "eligible": 400,
+    "approved": 0,
+    "actual": 0,
+    "source": "phase24 baseline, phase25 corroboration",
+    "condition": "unchanged scheduling P1, validation lists, protocol and D29-05 approval"
+  },
+  "design_readiness": "CONDITIONAL_READINESS",
+  "real_data_execution_authorisation": false,
+  "open_decisions": [
+    "D29-01",
+    "D29-02",
+    "D29-03",
+    "D29-04",
+    "D29-05",
+    "D29-06",
+    "D29-07",
+    "D29-08",
+    "D29-09",
+    "D29-10",
+    "D29-11",
+    "D29-12"
+  ],
+  "blockers": [
+    "P2 full validation panel and generation evidence absent",
+    "Qian matched P1 casewise equivalence unverified",
+    "Research design approval pending"
+  ],
+  "background_limits": [
+    "Phase 28 local raw hash/CRLF and version differences",
+    "No Phase 28 underlying aggregates located, paper and code only",
+    "No local main.tex or standalone Phase 23 narrative located"
+  ],
+  "audit_status": "CONDITIONAL_READINESS",
+  "next_phase_authorisation": "NOT_AUTHORISED",
+  "acceptance": {
+    "AC29.0-01": "PASS",
+    "AC29.0-02": "PASS",
+    "AC29.0-03": "PASS",
+    "AC29.0-04": "CONDITIONAL",
+    "AC29.0-05": "PASS",
+    "AC29.0-06": "PASS",
+    "AC29.0-07": "PASS",
+    "AC29.0-08": "PASS",
+    "AC29.0-09": "PASS",
+    "AC29.0-10": "PASS",
+    "AC29.0-11": "PASS",
+    "AC29.0-12": "PASS",
+    "AC29.0-13": "PASS",
+    "AC29.0-14": "PASS",
+    "AC29.0-15": "PASS",
+    "AC29.0-16": "PASS",
+    "AC29.0-17": "PASS",
+    "AC29.0-18": "PASS",
+    "AC29.0-19": "PASS",
+    "AC29.0-20": "PASS",
+    "AC29.0-21": "PASS",
+    "AC29.0-22": "PASS",
+    "AC29.0-23": "PASS",
+    "AC29.0-24": "PASS",
+    "AC29.0-25": "PASS",
+    "AC29.0-26": "PASS",
+    "AC29.0-27": "PASS"
+  },
+  "execution_counts": {
+    "training": 0,
+    "milp": 0,
+    "replay": 0,
+    "bootstrap": 0,
+    "test_prediction": 0,
+    "test_scheduling": 0,
+    "historical_changes": 0
+  }
+}

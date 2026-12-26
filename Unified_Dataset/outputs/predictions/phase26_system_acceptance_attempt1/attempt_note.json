@@ -1,0 +1,10 @@
+﻿{
+    "stage":  "independent_prediction_metrics",
+    "run_label":  "SMOKE TEST — NOT FOR MANUSCRIPT RESULTS",
+    "cause":  "Nullable aggregate fallback columns were parsed as strings in an independent numeric subtraction.",
+    "run_type":  "phase26_system_acceptance_smoke",
+    "status":  "interrupted_by_audit_error",
+    "lightgbm_smoke_fits":  4,
+    "published_statistics":  false,
+    "recovery":  "The repaired auditor replayed the archived predictions read-only; all 75 intervals matched. The accepted run repeats the fixed seed to retain complete stage timings."
+}

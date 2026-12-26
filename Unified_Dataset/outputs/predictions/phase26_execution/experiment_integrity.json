@@ -1,0 +1,223 @@
+{
+  "status": "passed",
+  "evaluated_units": [
+    {
+      "unit_id": "P0__master__master",
+      "cases": 8715,
+      "patients": 5711,
+      "unseen_cases": 69,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__master__master",
+      "cases": 8715,
+      "patients": 5711,
+      "unseen_cases": 69,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__master__complete_case",
+      "cases": 6858,
+      "patients": 4602,
+      "unseen_cases": 52,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__master__complete_case",
+      "cases": 6858,
+      "patients": 4602,
+      "unseen_cases": 52,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__master__duration_720",
+      "cases": 8627,
+      "patients": 5687,
+      "unseen_cases": 66,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__master__duration_720",
+      "cases": 8627,
+      "patients": 5687,
+      "unseen_cases": 66,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__complete_case__complete_case",
+      "cases": 6858,
+      "patients": 4602,
+      "unseen_cases": 67,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__complete_case__complete_case",
+      "cases": 6858,
+      "patients": 4602,
+      "unseen_cases": 67,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__duration_720__duration_720",
+      "cases": 8627,
+      "patients": 5687,
+      "unseen_cases": 66,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__duration_720__duration_720",
+      "cases": 8627,
+      "patients": 5687,
+      "unseen_cases": 66,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    }
+  ],
+  "predictions": 79370,
+  "formal_lightgbm_fits": [
+    {
+      "stage": "lightgbm_fit",
+      "status": "complete",
+      "seconds": 0.12244199999986449,
+      "panel": "complete_case",
+      "alpha": 0.5,
+      "train_cases": 31985,
+      "encoded_features": 1512
+    },
+    {
+      "stage": "lightgbm_fit",
+      "status": "complete",
+      "seconds": 0.10246860000188462,
+      "panel": "complete_case",
+      "alpha": 0.9,
+      "train_cases": 31985,
+      "encoded_features": 1512
+    },
+    {
+      "stage": "lightgbm_fit",
+      "status": "complete",
+      "seconds": 0.14223820000188425,
+      "panel": "duration_720",
+      "alpha": 0.5,
+      "train_cases": 40114,
+      "encoded_features": 1592
+    },
+    {
+      "stage": "lightgbm_fit",
+      "status": "complete",
+      "seconds": 0.11824519999936456,
+      "panel": "duration_720",
+      "alpha": 0.9,
+      "train_cases": 40114,
+      "encoded_features": 1592
+    }
+  ],
+  "formal_p0_tables": [
+    {
+      "stage": "p0_table",
+      "status": "complete",
+      "seconds": 0.012440499995136634,
+      "train_cases": 40442
+    },
+    {
+      "stage": "p0_table",
+      "status": "complete",
+      "seconds": 0.008805299999949057,
+      "train_cases": 31985
+    },
+    {
+      "stage": "p0_table",
+      "status": "complete",
+      "seconds": 0.009960199997294694,
+      "train_cases": 40114
+    }
+  ],
+  "encoding_checks": [
+    {
+      "stage": "encoding_check",
+      "panel": "complete_case",
+      "quantile": 0.5,
+      "encoded_features": 1512,
+      "unknown_cases": 67,
+      "train_cases": 31985,
+      "validation_cases": 6858,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "stage": "encoding_check",
+      "panel": "complete_case",
+      "quantile": 0.9,
+      "encoded_features": 1512,
+      "unknown_cases": 67,
+      "train_cases": 31985,
+      "validation_cases": 6858,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "stage": "encoding_check",
+      "panel": "duration_720",
+      "quantile": 0.5,
+      "encoded_features": 1592,
+      "unknown_cases": 66,
+      "train_cases": 40114,
+      "validation_cases": 8627,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "stage": "encoding_check",
+      "panel": "duration_720",
+      "quantile": 0.9,
+      "encoded_features": 1592,
+      "unknown_cases": 66,
+      "train_cases": 40114,
+      "validation_cases": 8627,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    }
+  ],
+  "actual_warnings": [
+    {
+      "stage": "lightgbm_warning",
+      "panel": "complete_case",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    },
+    {
+      "stage": "lightgbm_warning",
+      "panel": "complete_case",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    },
+    {
+      "stage": "lightgbm_warning",
+      "panel": "duration_720",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    },
+    {
+      "stage": "lightgbm_warning",
+      "panel": "duration_720",
+      "category": "UserWarning",
+      "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+    }
+  ],
+  "max_abs_metric_error": 1.0118128557223827e-11,
+  "protected_files_unchanged": 255,
+  "smoke_files_unchanged": 32
+}

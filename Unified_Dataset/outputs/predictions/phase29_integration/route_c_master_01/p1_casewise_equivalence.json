@@ -1,0 +1,89 @@
+{
+  "archive_comparison": {
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "tolerances": {
+      "atol": 1e-10,
+      "rtol": 1e-12,
+      "archived_metric_atol": 1e-12
+    },
+    "compared_rows": 8715,
+    "equivalent": true,
+    "crossing_disagreement_count": 0,
+    "P50": {
+      "exact": 7839,
+      "non_exact": 876,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.3611379951362595e-15,
+      "max_relative": 1.7720408749111997e-16,
+      "outside": 0
+    },
+    "P90": {
+      "exact": 8060,
+      "non_exact": 655,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.467128305691409e-15,
+      "max_relative": 2.513090985531182e-16,
+      "outside": 0
+    },
+    "P90_RAW": "NOT_COMPARABLE"
+  },
+  "matched_comparison": {
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "tolerances": {
+      "atol": 1e-10,
+      "rtol": 1e-12,
+      "archived_metric_atol": 1e-12
+    },
+    "compared_rows": 8715,
+    "equivalent": true,
+    "crossing_disagreement_count": 0,
+    "P50": {
+      "exact": 8715,
+      "non_exact": 0,
+      "max_absolute": 0.0,
+      "mean_absolute": 0.0,
+      "max_relative": 0.0,
+      "outside": 0
+    },
+    "P90": {
+      "exact": 8715,
+      "non_exact": 0,
+      "max_absolute": 0.0,
+      "mean_absolute": 0.0,
+      "max_relative": 0.0,
+      "outside": 0
+    },
+    "P90_RAW": "NOT_COMPARABLE"
+  },
+  "matched_vs_phase26": {
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "tolerances": {
+      "atol": 1e-10,
+      "rtol": 1e-12,
+      "archived_metric_atol": 1e-12
+    },
+    "compared_rows": 8715,
+    "equivalent": true,
+    "crossing_disagreement_count": 0,
+    "P50": {
+      "exact": 7839,
+      "non_exact": 876,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.3611379951362595e-15,
+      "max_relative": 1.7720408749111994e-16,
+      "outside": 0
+    },
+    "P90": {
+      "exact": 8060,
+      "non_exact": 655,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.467128305691409e-15,
+      "max_relative": 2.5130909855311817e-16,
+      "outside": 0
+    },
+    "P90_RAW": "NOT_COMPARABLE"
+  }
+}

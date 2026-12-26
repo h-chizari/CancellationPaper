@@ -1,0 +1,15 @@
+Source: Peter, user instruction “Phase 29.1 Continuation — Authorised Matched Prediction Generation and Final Acceptance”, sections 0, 1, 4, 5, 6, 15. Recorded from the current request.
+本人作为 Peter，现正式授权：
+- 采用 Route C — Matched P1/P2 Rebuild。
+- 在当前冻结本地环境中执行四次真实 LightGBM 拟合。
+- 使用冻结 Master Train 数据进行训练。
+- 使用冻结 Master Validation 数据生成及评价预测。
+- 复用已验证的 P0 历史预测。
+- 生成本地受控的病例级预测面板。
+- 完成 P1 逐病例等价检查。
+- 完成 P2 与 Qian 已公布研究结果的核验。
+- 完成完整预测面板及冻结病例清单投影。
+- 完成 Phase 29.1 剩余验收及交付审计。
+本次授权仅限 Phase 29.1。
+不得自动进入 Phase 29.2。
+Budget includes unsuccessful real fit attempts. No held-out evaluation, scheduling, tuning or protocol freeze.

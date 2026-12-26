@@ -1,0 +1,36 @@
+﻿id,status,evidence
+AC29.1-01,PASS,"九项设计文件存在，母清单固定，八个子项字节数和 SHA-256 重读一致，1,200 行与 200 组复合键一致"
+AC29.1-02,PASS,decision_approval_record.json 逐项区分 Peter、Hassan、Qian，10 项批准、2 项条件批准
+AC29.1-03,PASS,preflight.json 的环境与 HEAD 记录，依赖与本机 29.0 一致
+AC29.1-04,PASS,四文件 raw、LF、Git index、历史 manifest 及换行证据一致
+AC29.1-05,PASS,"患者分区互斥，Master 57,807 例，验证 8,715 例、5,711 人"
+AC29.1-06,PASS,26 正式 P0 全板、阈值1、训练术式支持表、69 例回退及指标吻合
+AC29.1-07,PASS,历史 P1 固定哈希、配置、同批零交叉及原清单绑定均通过
+AC29.1-08,CONDITIONAL,Route C 已选为待批路线，未取得匹配包或正式生成批准
+AC29.1-09,CONDITIONAL,代码级特征和协议可审查，真实匹配运行证据待补
+AC29.1-10,PASS,逐例绝对 1e−10、相对 1e−12，归档指标绝对 1e−12 已在执行前写入代码
+AC29.1-11,NOT_EXECUTED,匹配 P1 尚不存在，已通过的归档间比较不能代替该项
+AC29.1-12,PASS,按来源未决判 BLOCKED_PENDING_EVIDENCE，实际复用0
+AC29.1-13,PASS,两模块已通过 CLI、合成和预检路径；真实训练及发布未实测
+AC29.1-14,PASS,synthetic_02 的 UT29.1-01 至 51 全部通过
+AC29.1-15,CONDITIONAL,真实只读检查通过，PREFLIGHT_CONDITIONAL，不允许发布正式结果
+AC29.1-16,NOT_EXECUTED,真实训练门禁未获批，正式拟合次数0，合成拟合4次另计
+AC29.1-17,NOT_EXECUTED,"无正式三模型各8,715行"
+AC29.1-18,NOT_EXECUTED,"未发布26,145行，唯一性尚无法核验"
+AC29.1-19,NOT_EXECUTED,P0/P1同键，三模型完整性尚未执行
+AC29.1-20,CONDITIONAL,P0/P1 逐例通过冻结键关联同一患者及结果，P2 尚缺
+AC29.1-21,NOT_EXECUTED,仅验证归档 P0/P1 与合成预测，三模型正式值未产生
+AC29.1-22,CONDITIONAL,P0 经验值及 P1 同批零交叉来源通过，P2 RAW 未产生
+AC29.1-23,CONDITIONAL,P0/P1 归档独立复算通过，三模型正式表复算待执行
+AC29.1-24,NOT_EXECUTED,未将报告数值冒充重建 P2，三位精度核对尚未执行
+AC29.1-25,PASS,"200组清单、1,600例独立患者，顺序、场景、分位数和摘要通过"
+AC29.1-26,CONDITIONAL,Layer A 通过，Layer B 尚缺 P2 和匹配证据
+AC29.1-27,NOT_EXECUTED,"4,800 行正式投影被来源门禁阻止"
+AC29.1-28,CONDITIONAL,原始 P1 和原层文件未变，正式投影回查尚未执行
+AC29.1-29,PASS,已生成的四个开发运行 manifest 的输出指纹与字节复核一致，正式资产标为未生成
+AC29.1-30,PASS,正式入口拒绝 smoke、synthetic 与失败标记，预检独立存放
+AC29.1-31,PASS,391+9 个文件前后 SHA-256 相同，工作树无历史修改
+AC29.1-32,PASS,Test 限文件指纹、分区、键和结构，预测与绩效评价均为0
+AC29.1-33,PASS,MILP、Replay、Bootstrap 均为0
+AC29.1-34,PASS,保持原始代码、审批状态及研究进度，未启动29.2
+AC29.1-35,PASS,三份阶段报告、运行证据和本地交付索引已生成，正式预测未发布

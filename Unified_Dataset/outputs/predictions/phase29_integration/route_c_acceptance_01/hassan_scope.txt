@@ -1,0 +1,4 @@
+Source: existing Hassan email instructions quoted by Peter in the current Phase 29.1 continuation request, section 0. The original mailbox was not accessed.
+“P2 = procedure + age + sex, labelled exploratory. Keep LightGBM fixed, with XGBoost as a robustness check.”
+“Finish P0/P1/P2 and the sensitivity runs, then freeze the protocol (model, λ, metrics) before a single test-set run.”
+Scope only. No assertion of implementation, tolerance, or scheduling-reuse approval by Hassan. Test execution excluded from current authorisation.

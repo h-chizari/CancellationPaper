@@ -1,0 +1,59 @@
+{
+  "run_type": "phase26_system_acceptance_smoke",
+  "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+  "status": "PASS",
+  "command": "python -B Unified_Dataset/scripts/26_validate_prediction_robustness_system.py --run-smoke",
+  "git_commit": "20219ec16db52582dbca48109cf52b77e1022b18",
+  "python": "3.10.0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.6.0",
+    "scipy": "1.15.3"
+  },
+  "code": {
+    "26_evaluate_prediction_robustness.py": "8ae907bd44ddf51929ffa3e9fb2245e4939cffc37cbaac2a8845814b99ff344e",
+    "26_prediction_robustness.py": "60363b62495cd82a25f9b3f1c7ca9f670bd1129cb6435e4c4d7013d75a91fee5",
+    "26_validate_prediction_robustness.py": "49032c290e8b2378ef91f56cb1faf324bc2cffb4f396b0de37210380fab565b5",
+    "26_validate_prediction_robustness_statistics.py": "7310365f09b00861f2e4a76017efbead016b7239e92b41f6ed2eae6f201232cd",
+    "26_validate_prediction_robustness_system.py": "c0ea0530b30bb703f9da2a4932f6ff4389565cfa81b6e408b23efb9be7693a03"
+  },
+  "peak_process_memory": {
+    "bytes": 464723968,
+    "method": "Windows process peak working set"
+  },
+  "checks": {
+    "passed": 13,
+    "failed": 0
+  },
+  "inputs": {
+    "outputs\\dataset_manifest_v1.json": "ec3b1201abe991040eb9ca1d617880169570954e2ea75327779dc9261e01edd2",
+    "outputs\\split_manifest_v1.json": "5e0634f5b8bb564896001568232e9cb3e4ec9be228410b12b3f407c47dea1984",
+    "outputs\\sensitivity_manifest_v1.json": "80d143a8d52c74a49b477591987f3182a313e70a3996ee0d28d390950ed2d1ff",
+    "outputs\\predictions\\lightgbm_P1_scheduling\\validation_predictions_PRIVATE.csv": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+    "outputs\\scheduling\\sensitivity\\preflight.json": "f3e7423b3af34aaa8f44ba3661a1a00f85c4c65595773fb039bb9c283d56f63d",
+    "outputs\\scheduling\\sensitivity\\experiment\\manifest.json": "468f3cb501e73d764b605d68f1316f5cfa165cb07c3d836d9136f6f315c58754",
+    "outputs\\predictions\\historical\\selected_metrics.csv": "5b459fa16c88fbb74aa94d3089f1410df3016921acb98b0891be82b4650fd5af",
+    "outputs\\predictions\\lightgbm_P1_scheduling\\model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+    "outputs\\predictions\\lightgbm_P1_scheduling\\selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2",
+    "outputs\\predictions\\lightgbm_P1\\model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+    "outputs\\predictions\\lightgbm_P1\\selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2"
+  },
+  "prior_attempt_note_sha256": "d9cb3b21ce695f96f165d920c5c5e77515dcf2d89b54320eb294ff53b2c7abe7",
+  "smoke_manifests": {
+    "outputs/predictions/robustness/phase26_smoke/manifest.json": "ff60f66d2b7429f3959f4dbb892c79dc6297f696133b190d2f4a7e096f626422",
+    "outputs/predictions/robustness_statistics/phase26_smoke/manifest.json": "e87298691345144dd9c110895f10ba4dca661ec026e4f011e6af848491b7d829"
+  },
+  "outputs": {
+    "26_validate_prediction_robustness.log": "47d00887c67e898d9a15c10aef811130a04e4cac036a0fe26948a9c37f5fe023",
+    "26_validate_prediction_robustness_statistics.log": "a8e2485e59ad82601829ca8f921dcdcff41648340195985758f21f8292b69af0",
+    "acceptance_checklist.csv": "319085336ce0dd941b652efd60929cab11d3132d3b8e516561abc4afbb57b4f2",
+    "experiment_integrity.json": "df13ff1ad78702e800e7d2c74af63765ffa08005fe2010c5347ae91e85ba8d89",
+    "feature_name_diagnostics.json": "4b23adfdde1baa1ac4d4d7611b542a499b8b0079ab2484901deb4c767e8b5897",
+    "preflight.json": "4d81c589ff5884443e67507fe0299c6d8c427f2270da829781bc201403f53650",
+    "runtime_diagnostics.csv": "3b573f267e5b5f50185f3703e60c4496e65c6b66e0c622738374f795ad3c1515",
+    "statistics_integrity.json": "693dccf8ac948387d7adcd2a2530c9e56849a9bfb1f152213cfe9a75db24fb72",
+    "summary.md": "edb98d807a49afcbb38c8aea0ecdd1449de8bdbf519261540a242669dc3553d9"
+  }
+}

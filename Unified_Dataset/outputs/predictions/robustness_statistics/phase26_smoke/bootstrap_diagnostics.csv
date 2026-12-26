@@ -1,0 +1,6 @@
+run_label,bootstrap_population,population_patients,population_cases,required_units,validation_panel,uses_master_subset_mask,bootstrap_replicates,valid_replicates,invalid_replicates,empty_panel_replicates,audited_unit_replicates,max_direct_replay_error,invalid_rule
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,master,500,741,6,complete_case,True,10000,10000,0,0,18,5.684341886080802e-14,stop_if_any_required_panel_empty
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,master,500,741,6,duration_720,True,10000,10000,0,0,18,5.684341886080802e-14,stop_if_any_required_panel_empty
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,master,500,741,6,master,False,10000,10000,0,0,18,5.684341886080802e-14,stop_if_any_required_panel_empty
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,complete_case,400,585,4,complete_case,False,10000,10000,0,0,12,1.7053025658242404e-13,stop_if_any_required_panel_empty
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,duration_720,499,735,4,duration_720,False,10000,10000,0,0,12,8.526512829121202e-14,stop_if_any_required_panel_empty

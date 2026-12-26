@@ -1,0 +1,23 @@
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS
+test_alignment_rejects_bad_keys_and_patient_conflicts (__main__.RobustnessTests) ... ok
+test_archive_zero_requires_matching_metrics_and_missing_raw_values (__main__.RobustnessTests) ... ok
+test_final_test_and_master_p1_fitting_are_blocked (__main__.RobustnessTests) ... ok
+test_frozen_hash_accepts_only_proven_line_endings (__main__.RobustnessTests) ... ok
+test_frozen_membership_and_retained_values (__main__.RobustnessTests) ... ok
+test_git_ignored_private_destinations_and_output_scope (__main__.RobustnessTests) ... ok
+test_missing_duplicate_and_conflicting_frozen_keys (__main__.RobustnessTests) ... ok
+test_official_scoring_and_coverage_tie (__main__.RobustnessTests) ... ok
+test_p0_fallback_uses_train_only_and_locked_threshold (__main__.RobustnessTests) ... ok
+test_p1_raw_crossing_and_no_explicit_fallback (__main__.RobustnessTests) ... ok
+test_p1_unknown_is_encoded_all_zero (__main__.RobustnessTests) ... ok
+test_synthetic_lightgbm_fit_uses_locked_configuration (__main__.RobustnessTests) ... C:\Users\Jaaaa\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\utils\validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+C:\Users\Jaaaa\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\utils\validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+ok
+test_ten_units_no_threshold_grid_or_hyperparameter_search (__main__.RobustnessTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.406s
+
+OK

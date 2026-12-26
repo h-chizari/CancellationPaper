@@ -1,0 +1,6 @@
+{"stage": "instrumentation_ready", "mode": "statistics"}
+{"stage": "statistics_load_input", "seconds": 3.7427999, "calls": 1}
+{"stage": "statistics_sample_population", "seconds": 1.6503705000000002, "calls": 3}
+{"stage": "statistics_calculate", "seconds": 2.6054953000000003, "calls": 1}
+{"stage": "statistics_write_output", "seconds": 0.05762660000000001, "calls": 1}
+{"stage": "peak_memory", "bytes": 414552064, "method": "Windows process peak working set"}

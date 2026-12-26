@@ -1,0 +1,23 @@
+{
+  "status": "ELIGIBLE_PENDING_SCHEDULING_ACCEPTANCE",
+  "expected_historical_records": 400,
+  "expected_new_records": 800,
+  "actual_reused_records": 0,
+  "conditional_counts": [
+    [
+      400,
+      800
+    ],
+    [
+      0,
+      1200
+    ]
+  ],
+  "conditions": "Matched P1 and P2, casewise control, exact scheduling archive",
+  "remaining_gates": [
+    "29.2",
+    "29.4",
+    "29.5"
+  ],
+  "supporting_evidence": "5a1596e3d55754f12cd7f393ffc945037f3ca08bba7131245e6a156287ee5491"
+}

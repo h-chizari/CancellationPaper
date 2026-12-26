@@ -1,0 +1,244 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-12-26T13:23:47.617417+08:00",
+  "head": "af1d220eaad2c735f762aeb7f87b71e78ceda6f1",
+  "code_sha256": {
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py": "6680c5c3e62a3402d3703599f438478dc8c4e505f514f8cf96bfa34656f6ec07",
+    "Unified_Dataset/scripts/29_validate_model_predictions.py": "f231f43fbe3a8ee278980f33535fb473ebcc7a3ec3c1701758cd342488387855"
+  },
+  "approval_sha256": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "run_approval_copy_sha256": "a216bf8f5120d5f9f21f2d82c5ca88850d9fec1767434e1ca6b26146a0839932",
+  "approval_json_content_identical": true,
+  "source_manifest_audits": {
+    "synthetic_02": {
+      "sha256": "3e639936e5e0d798b32624a14de563c2d54ab08ecf98688c427bfb237250e9f7",
+      "verified_outputs": 2,
+      "status": "PASS"
+    },
+    "preflight_02": {
+      "sha256": "dc317cec4eff8332860855bc93f76ffe9ce27e4d0bbbe61055673e542f7e6728",
+      "verified_outputs": 9,
+      "status": "PREFLIGHT_CONDITIONAL"
+    },
+    "synthetic_03": {
+      "sha256": "3935531a181e71e9648d69f3cef7c81bc015d6e46f80629f43c9a96f09f175e3",
+      "verified_outputs": 2,
+      "status": "PASS"
+    },
+    "preflight_03": {
+      "sha256": "be1def924692a564ba0b15ff6f1d3aeafd126a96fb42f280b412e935860df9c2",
+      "verified_outputs": 9,
+      "status": "PREFLIGHT_CONDITIONAL"
+    },
+    "route_c_master_01": {
+      "sha256": "a6053ff04f4dd6cf5c10e1dfd38cdd217480cdc8771742a00ac65a1640be46a6",
+      "verified_outputs": 31,
+      "status": "PASS"
+    }
+  },
+  "protected_original": 400,
+  "unchanged_prior_integration": 31,
+  "authorised_updated_modules": 2,
+  "unapproved_changes": 0,
+  "private_outputs_git_ignored_and_untracked": true,
+  "synthetic_passed": 58,
+  "previous_synthetic_passed": 51,
+  "preflight_pass": "PREFLIGHT_PASS",
+  "observed_counts": {
+    "validation_prediction_count": 26145,
+    "projection_count": 4800,
+    "actual_fit_count": 4,
+    "successful_fit_count": 4,
+    "failed_fit_count": 0,
+    "synthetic_fit_count": 0,
+    "test_prediction_count": 0,
+    "test_evaluation_count": 0,
+    "milp_solve_count": 0,
+    "replay_count": 0,
+    "bootstrap_count": 0,
+    "test_scheduling_count": 0,
+    "actual_reused_records": 0
+  },
+  "real_fit_sequence": [
+    [
+      "P1",
+      0.5,
+      "success",
+      0.18357689999993454
+    ],
+    [
+      "P1",
+      0.9,
+      "success",
+      0.14826319999974658
+    ],
+    [
+      "P2",
+      0.5,
+      "success",
+      0.18818029999965802
+    ],
+    [
+      "P2",
+      0.9,
+      "success",
+      0.1685064000002967
+    ]
+  ],
+  "encoding": {
+    "P1": {
+      "warnings": 2,
+      "dimensions": 1596,
+      "matched_names_and_matrices": true,
+      "booster_difference": 0
+    },
+    "P2": {
+      "warnings": 2,
+      "dimensions": 1599,
+      "matched_names_and_matrices": true,
+      "booster_difference": 0
+    }
+  },
+  "train_cases": 40442,
+  "train_patients": 26654,
+  "validation_cases": 8715,
+  "validation_patients": 5711,
+  "shared_patients": 0,
+  "unknown_procedure_cases": 69,
+  "source_mismatch_by_model": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "reference_mismatch": 0,
+  "model_value_mismatch": 0,
+  "historical_list_vs_scheduling_source": {
+    "P50": {
+      "list_vs_archived_count": 171,
+      "list_vs_archived_max_abs": 5.684341886080802e-14,
+      "list_vs_pandas_default_mismatches": 0,
+      "projection_vs_frozen_mismatches": 0
+    },
+    "P90": {
+      "list_vs_archived_count": 125,
+      "list_vs_archived_max_abs": 5.684341886080802e-14,
+      "list_vs_pandas_default_mismatches": 0,
+      "projection_vs_frozen_mismatches": 0
+    }
+  },
+  "check_note": "An additional strict equality probe between two historical sources differed only at floating-point precision. Default pandas parsing reproduces all list reference values. Both projection layers independently match their own sources exactly.",
+  "duplicate_keys": 0,
+  "missing_keys": 0,
+  "extra_keys": 0,
+  "invalid_quantiles": 0,
+  "p1_equivalence": {
+    "archive_comparison": {
+      "missing_keys": 0,
+      "extra_keys": 0,
+      "tolerances": {
+        "atol": 1e-10,
+        "rtol": 1e-12,
+        "archived_metric_atol": 1e-12
+      },
+      "compared_rows": 8715,
+      "equivalent": true,
+      "crossing_disagreement_count": 0,
+      "P50": {
+        "exact": 7839,
+        "non_exact": 876,
+        "max_absolute": 5.684341886080802e-14,
+        "mean_absolute": 2.3611379951362595e-15,
+        "max_relative": 1.7720408749111997e-16,
+        "outside": 0
+      },
+      "P90": {
+        "exact": 8060,
+        "non_exact": 655,
+        "max_absolute": 5.684341886080802e-14,
+        "mean_absolute": 2.467128305691409e-15,
+        "max_relative": 2.513090985531182e-16,
+        "outside": 0
+      },
+      "P90_RAW": "NOT_COMPARABLE"
+    },
+    "matched_comparison": {
+      "missing_keys": 0,
+      "extra_keys": 0,
+      "tolerances": {
+        "atol": 1e-10,
+        "rtol": 1e-12,
+        "archived_metric_atol": 1e-12
+      },
+      "compared_rows": 8715,
+      "equivalent": true,
+      "crossing_disagreement_count": 0,
+      "P50": {
+        "exact": 8715,
+        "non_exact": 0,
+        "max_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "max_relative": 0.0,
+        "outside": 0
+      },
+      "P90": {
+        "exact": 8715,
+        "non_exact": 0,
+        "max_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "max_relative": 0.0,
+        "outside": 0
+      },
+      "P90_RAW": "NOT_COMPARABLE"
+    },
+    "matched_vs_phase26": {
+      "missing_keys": 0,
+      "extra_keys": 0,
+      "tolerances": {
+        "atol": 1e-10,
+        "rtol": 1e-12,
+        "archived_metric_atol": 1e-12
+      },
+      "compared_rows": 8715,
+      "equivalent": true,
+      "crossing_disagreement_count": 0,
+      "P50": {
+        "exact": 7839,
+        "non_exact": 876,
+        "max_absolute": 5.684341886080802e-14,
+        "mean_absolute": 2.3611379951362595e-15,
+        "max_relative": 1.7720408749111994e-16,
+        "outside": 0
+      },
+      "P90": {
+        "exact": 8060,
+        "non_exact": 655,
+        "max_absolute": 5.684341886080802e-14,
+        "mean_absolute": 2.467128305691409e-15,
+        "max_relative": 2.5130909855311817e-16,
+        "outside": 0
+      },
+      "P90_RAW": "NOT_COMPARABLE"
+    }
+  },
+  "cohort_scenario_lists": 50,
+  "groups": 200,
+  "distinct_projected_cases": 1600,
+  "distinct_projected_patients": 1600,
+  "rows_per_model": 1600,
+  "projection_rows": 4800,
+  "archive_max_abs_error": 2.842170943040401e-14,
+  "independent_validator_max_abs_error": 2.842170943040401e-14,
+  "post_read_metric_max_abs_error": {
+    "prediction_metrics_P0": 2.842170943040401e-14,
+    "prediction_metrics_P1": 3.552713678800501e-15,
+    "prediction_metrics_P2": 0.0,
+    "matched_metrics_P1": 3.552713678800501e-15,
+    "matched_metrics_P2": 0.0
+  },
+  "qian_rounded_checks_per_series": 10,
+  "qian_outside": 0,
+  "source_output_integrity": true,
+  "formal_files_including_manifest": 32,
+  "validation_command_exit": 0,
+  "next_phase_authorised": false
+}

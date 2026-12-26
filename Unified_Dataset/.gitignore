@@ -73,10 +73,15 @@ __pycache__/
 # Reviewed research outputs
 # ==================================================
 
-# Allow Git to traverse the outputs directory
+# Approved research outputs
+
 !/outputs/
 /outputs/**
-!/outputs/**/
 
-# Approved aggregate research outputs
-# Add exact reviewed file paths below
+# Predictions
+!/outputs/predictions/
+!/outputs/predictions/**
+
+# Phase 29 Design
+!/outputs/phase29_design/
+!/outputs/phase29_design/**

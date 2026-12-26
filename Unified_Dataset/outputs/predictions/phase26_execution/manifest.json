@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "phase": "26.4",
+  "git_commit": "20219ec16db52582dbca48109cf52b77e1022b18",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.6.0",
+    "scipy": "1.15.3"
+  },
+  "code": {
+    "26_evaluate_prediction_robustness.py": "8ae907bd44ddf51929ffa3e9fb2245e4939cffc37cbaac2a8845814b99ff344e",
+    "26_prediction_robustness.py": "60363b62495cd82a25f9b3f1c7ca9f670bd1129cb6435e4c4d7013d75a91fee5",
+    "26_validate_prediction_robustness.py": "49032c290e8b2378ef91f56cb1faf324bc2cffb4f396b0de37210380fab565b5",
+    "26_validate_prediction_robustness_statistics.py": "7310365f09b00861f2e4a76017efbead016b7239e92b41f6ed2eae6f201232cd",
+    "26_validate_prediction_robustness_system.py": "c0ea0530b30bb703f9da2a4932f6ff4389565cfa81b6e408b23efb9be7693a03"
+  },
+  "python": "3.10.0",
+  "input_sha256": {
+    "outputs\\dataset_manifest_v1.json": "ec3b1201abe991040eb9ca1d617880169570954e2ea75327779dc9261e01edd2",
+    "outputs\\split_manifest_v1.json": "5e0634f5b8bb564896001568232e9cb3e4ec9be228410b12b3f407c47dea1984",
+    "outputs\\sensitivity_manifest_v1.json": "80d143a8d52c74a49b477591987f3182a313e70a3996ee0d28d390950ed2d1ff",
+    "outputs\\predictions\\lightgbm_P1_scheduling\\validation_predictions_PRIVATE.csv": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+    "outputs\\scheduling\\sensitivity\\preflight.json": "f3e7423b3af34aaa8f44ba3661a1a00f85c4c65595773fb039bb9c283d56f63d",
+    "outputs\\scheduling\\sensitivity\\experiment\\manifest.json": "468f3cb501e73d764b605d68f1316f5cfa165cb07c3d836d9136f6f315c58754",
+    "outputs\\predictions\\historical\\selected_metrics.csv": "5b459fa16c88fbb74aa94d3089f1410df3016921acb98b0891be82b4650fd5af",
+    "outputs\\predictions\\lightgbm_P1_scheduling\\model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+    "outputs\\predictions\\lightgbm_P1_scheduling\\selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2",
+    "outputs\\predictions\\lightgbm_P1\\model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+    "outputs\\predictions\\lightgbm_P1\\selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2"
+  },
+  "peak_process_memory_bytes": {
+    "verification": 414801920,
+    "prediction": 871493632,
+    "statistics": 414552064
+  },
+  "commands": [
+    [
+      "-B",
+      "Unified_Dataset/scripts/26_prediction_robustness.py",
+      "--output",
+      "Unified_Dataset/outputs/predictions/robustness/phase26_run"
+    ],
+    [
+      "-B",
+      "Unified_Dataset/scripts/26_evaluate_prediction_robustness.py",
+      "--input",
+      "Unified_Dataset/outputs/predictions/robustness/phase26_run",
+      "--output",
+      "Unified_Dataset/outputs/predictions/robustness_statistics/phase26_run",
+      "--input-manifest-sha256",
+      "51c003f0a66bb97fb87521a1898333ea6cb46ec0c690744b59a3df06424c6d4a"
+    ]
+  ],
+  "checks": {
+    "passed": 8,
+    "failed": 0
+  },
+  "run_manifests": {
+    "outputs\\predictions\\robustness\\phase26_run": "51c003f0a66bb97fb87521a1898333ea6cb46ec0c690744b59a3df06424c6d4a",
+    "outputs\\predictions\\robustness_statistics\\phase26_run": "2bc995b0eae3ca1a82d48809412047932f76b3ed3af108aa3dc35ea44c624b5f"
+  },
+  "outputs": {
+    "26_validate_prediction_robustness.log": "4eee556062b6e7c87df3fd4f27b340a1dc07f5244fd48eb107bc614f48ebb8f3",
+    "26_validate_prediction_robustness_statistics.log": "8b444b84f7213ed4edc2bf25ce2c6adeb8e54a4beec4aa6d5198527c40320527",
+    "acceptance_checklist.csv": "a29ea9fc5c31504caa3bce9e1170f0303424102f01ad99efe0059f6845f2c6e2",
+    "execute_phase26.py": "23587776cdcb56ad06848aa40eeff0d8678a609786927badef79964f08b4abf5",
+    "experiment_integrity.json": "6518bd15f9070e553f7196936b9b546939e8cd906a4ce74d6ebe0876ddcd1bbe",
+    "prediction_cli.log": "76a82344634e407506824ee9dba9bf84bfd9d46e0ac8995656e2041da63706fa",
+    "prediction_instrumentation.jsonl": "df7e248ba66bb7b38c25a9b4842e57445e3a927867f9466c098148d7b7359396",
+    "prediction_manifest.sha256": "cf7ed86a47e4fa72add5759788c54fd8997373937c5f8cb42567e2659f5ac0ac",
+    "preflight.json": "e3ce3a1c702fa8313a90952f6f975d83bda1dbbdc54f4186b8c062de826b972d",
+    "runtime_diagnostics.csv": "3f40fd7864cfa29fe6279cfa7e745de58608a38eec4c3c969dc313d9100e1d51",
+    "sitecustomize.py": "0bb02b63fd4cf958c283e4d7d333e9ad2921b116eafa3eef30a374ae40a7a09d",
+    "statistics_cli.log": "1c0a85535b806980975a296f5bb5ac03783614804103ff2ed572b34554c8eed5",
+    "statistics_instrumentation.jsonl": "e02a963123090a3efca74430a77a8fa510b56549148bda7bde6b5d82651415ad",
+    "statistics_integrity.json": "978bc120e11ad4e9dd3321a9231b882170499a5702f0d0b19a3f620d6dca0bb1",
+    "summary.md": "cd5cec87eeb751d225ac67e026df3d7fc250de98390f4aca6f1133c2eee1c678"
+  }
+}

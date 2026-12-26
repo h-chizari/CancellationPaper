@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "Authorised Route C, no model fitting at gate",
+  "timestamp": "2026-12-26T13:15:08.690586+08:00",
+  "approved_record": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "history_matched": 400,
+  "prior_unchanged": 31,
+  "prior_code_backed_up": 2,
+  "synthetic_passed": 58,
+  "train_cases": 40442,
+  "validation_cases": 8715,
+  "shared_patients": 0,
+  "source_archive_sizes": {
+    "P0": 8715,
+    "P1": 8715
+  },
+  "frozen_cases": 1600,
+  "frozen_data_verified": true,
+  "output_absent": true,
+  "git_ignore_verified": true,
+  "quota": 4
+}

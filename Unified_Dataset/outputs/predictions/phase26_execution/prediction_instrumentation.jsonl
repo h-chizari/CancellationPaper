@@ -1,0 +1,34 @@
+{"stage": "instrumentation_ready", "mode": "prediction"}
+{"stage": "p0_table", "status": "started", "train_cases": 40442}
+{"stage": "p0_table", "status": "complete", "seconds": 0.012440499995136634, "train_cases": 40442}
+{"stage": "p0_prediction", "status": "started", "cases": 8715, "p0_threshold": 1}
+{"stage": "p0_prediction", "status": "complete", "seconds": 0.005024799997045193, "cases": 8715, "p0_threshold": 1}
+{"stage": "lightgbm_fit", "status": "started", "panel": "complete_case", "alpha": 0.5, "train_cases": 31985, "encoded_features": 1512}
+{"stage": "lightgbm_fit", "status": "complete", "seconds": 0.12244199999986449, "panel": "complete_case", "alpha": 0.5, "train_cases": 31985, "encoded_features": 1512}
+{"stage": "lightgbm_fit", "status": "started", "panel": "complete_case", "alpha": 0.9, "train_cases": 31985, "encoded_features": 1512}
+{"stage": "lightgbm_fit", "status": "complete", "seconds": 0.10246860000188462, "panel": "complete_case", "alpha": 0.9, "train_cases": 31985, "encoded_features": 1512}
+{"stage": "p0_table", "status": "started", "train_cases": 31985}
+{"stage": "p0_table", "status": "complete", "seconds": 0.008805299999949057, "train_cases": 31985}
+{"stage": "p0_prediction", "status": "started", "cases": 6858, "p0_threshold": 1}
+{"stage": "p0_prediction", "status": "complete", "seconds": 0.0033657000021776184, "cases": 6858, "p0_threshold": 1}
+{"stage": "lightgbm_prediction", "panel": "complete_case", "cases": 6858, "seconds": 0.030528100003721192}
+{"stage": "lightgbm_warning", "panel": "complete_case", "category": "UserWarning", "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"}
+{"stage": "lightgbm_warning", "panel": "complete_case", "category": "UserWarning", "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"}
+{"stage": "encoding_check", "panel": "complete_case", "quantile": 0.5, "encoded_features": 1512, "unknown_cases": 67, "train_cases": 31985, "validation_cases": 6858, "prediction_max_abs_error": 0.0, "ordered_columns_verified": true, "unknown_all_zero_verified": true}
+{"stage": "encoding_check", "panel": "complete_case", "quantile": 0.9, "encoded_features": 1512, "unknown_cases": 67, "train_cases": 31985, "validation_cases": 6858, "prediction_max_abs_error": 0.0, "ordered_columns_verified": true, "unknown_all_zero_verified": true}
+{"stage": "encoding_audit", "panel": "complete_case", "seconds": 0.8790347000031034}
+{"stage": "lightgbm_fit", "status": "started", "panel": "duration_720", "alpha": 0.5, "train_cases": 40114, "encoded_features": 1592}
+{"stage": "lightgbm_fit", "status": "complete", "seconds": 0.14223820000188425, "panel": "duration_720", "alpha": 0.5, "train_cases": 40114, "encoded_features": 1592}
+{"stage": "lightgbm_fit", "status": "started", "panel": "duration_720", "alpha": 0.9, "train_cases": 40114, "encoded_features": 1592}
+{"stage": "lightgbm_fit", "status": "complete", "seconds": 0.11824519999936456, "panel": "duration_720", "alpha": 0.9, "train_cases": 40114, "encoded_features": 1592}
+{"stage": "p0_table", "status": "started", "train_cases": 40114}
+{"stage": "p0_table", "status": "complete", "seconds": 0.009960199997294694, "train_cases": 40114}
+{"stage": "p0_prediction", "status": "started", "cases": 8627, "p0_threshold": 1}
+{"stage": "p0_prediction", "status": "complete", "seconds": 0.004197199996269774, "cases": 8627, "p0_threshold": 1}
+{"stage": "lightgbm_prediction", "panel": "duration_720", "cases": 8627, "seconds": 0.03539299999829382}
+{"stage": "lightgbm_warning", "panel": "duration_720", "category": "UserWarning", "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"}
+{"stage": "lightgbm_warning", "panel": "duration_720", "category": "UserWarning", "message": "X does not have valid feature names, but LGBMRegressor was fitted with feature names"}
+{"stage": "encoding_check", "panel": "duration_720", "quantile": 0.5, "encoded_features": 1592, "unknown_cases": 66, "train_cases": 40114, "validation_cases": 8627, "prediction_max_abs_error": 0.0, "ordered_columns_verified": true, "unknown_all_zero_verified": true}
+{"stage": "encoding_check", "panel": "duration_720", "quantile": 0.9, "encoded_features": 1592, "unknown_cases": 66, "train_cases": 40114, "validation_cases": 8627, "prediction_max_abs_error": 0.0, "ordered_columns_verified": true, "unknown_all_zero_verified": true}
+{"stage": "encoding_audit", "panel": "duration_720", "seconds": 1.0021789999955217}
+{"stage": "peak_memory", "bytes": 871493632, "method": "Windows process peak working set"}

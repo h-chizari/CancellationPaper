@@ -1,0 +1,27 @@
+phase,detail,seconds,basis
+regression_tests,26_validate_prediction_robustness.py,2.0792709999950603,measured
+regression_tests,26_validate_prediction_robustness_statistics.py,3.046547300000384,measured
+frozen_preflight,,1.7455772000030265,measured
+prediction_cli,,6.829411099999561,measured
+p0_table,40442,0.012440499995136634,measured_in_cli
+p0_prediction,8715,0.005024799997045193,measured_in_cli
+lightgbm_fit,complete_case/0.5/31985,0.12244199999986449,measured_in_cli
+lightgbm_fit,complete_case/0.9/31985,0.10246860000188462,measured_in_cli
+p0_table,31985,0.008805299999949057,measured_in_cli
+p0_prediction,6858,0.0033657000021776184,measured_in_cli
+lightgbm_prediction,complete_case/6858,0.030528100003721192,measured_in_cli
+encoding_audit,complete_case,0.8790347000031034,measured_in_cli
+lightgbm_fit,duration_720/0.5/40114,0.14223820000188425,measured_in_cli
+lightgbm_fit,duration_720/0.9/40114,0.11824519999936456,measured_in_cli
+p0_table,40114,0.009960199997294694,measured_in_cli
+p0_prediction,8627,0.004197199996269774,measured_in_cli
+lightgbm_prediction,duration_720/8627,0.03539299999829382,measured_in_cli
+encoding_audit,duration_720,1.0021789999955217,measured_in_cli
+statistics_cli,,8.12796370000433,measured
+statistics_load_input,1,3.7427999,measured_in_cli
+statistics_sample_population,3,1.6503705000000002,measured_in_cli
+statistics_calculate,1,2.6054953000000003,measured_in_cli
+statistics_write_output,1,0.05762660000000001,measured_in_cli
+independent_prediction_metrics,,0.2693931999965571,measured
+independent_bootstrap,,7.825103399998625,measured
+total,before final report serialization,30.382972000006703,measured

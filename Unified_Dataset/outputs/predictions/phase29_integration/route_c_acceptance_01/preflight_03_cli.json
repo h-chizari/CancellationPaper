@@ -1,0 +1,18 @@
+{
+  "command": "python -B Unified_Dataset/scripts/29_prepare_model_predictions.py --preflight-only --tests Unified_Dataset/outputs/predictions/phase29_integration/synthetic_03 --output Unified_Dataset/outputs/predictions/phase29_integration/preflight_03",
+  "args": [
+    "python",
+    "-B",
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py",
+    "--preflight-only",
+    "--tests",
+    "Unified_Dataset/outputs/predictions/phase29_integration/synthetic_03",
+    "--output",
+    "Unified_Dataset/outputs/predictions/phase29_integration/preflight_03"
+  ],
+  "started": "2026-12-26T13:14:02.689412+08:00",
+  "seconds": 4.5615503000008175,
+  "exit_code": 0,
+  "stdout": "PREFLIGHT_CONDITIONAL\n",
+  "stderr": ""
+}

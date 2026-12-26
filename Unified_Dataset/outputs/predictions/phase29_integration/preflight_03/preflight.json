@@ -1,0 +1,320 @@
+{
+  "environment": {
+    "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Jaaaa\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "lightgbm": "4.6.0",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.2.0"
+    },
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "n_jobs": 4,
+    "git_root": "E:/Github-assessment/CancellationPaper",
+    "branch": "main",
+    "git_status": "?? Peter_code/new_data/mover_epic_final_test_features.csv\n?? Peter_code/new_data/mover_epic_final_train_features.csv\n?? Unified_Dataset/reports/phase29_design/Phase_29_acceptance_criteria.md\n?? Unified_Dataset/reports/phase29_design/Phase_29_decision_register.md\n?? Unified_Dataset/reports/phase29_design/Phase_29_experimental_design.md\n?? Unified_Dataset/reports/phase29_design/Phase_29_input_contract.md\n?? Unified_Dataset/reports/phase29_design/Phase_29_readiness_audit.md\n?? Unified_Dataset/reports/phase29_integration/Phase_29_0_closure_record.md\n?? Unified_Dataset/reports/phase29_integration/Phase_29_1_acceptance_report.md\n?? Unified_Dataset/reports/phase29_integration/Phase_29_1_development_report.md\n?? Unified_Dataset/scripts/29_prepare_model_predictions.py\n?? Unified_Dataset/scripts/29_validate_model_predictions.py",
+    "staged": ""
+  },
+  "design_version": "2026-12-26 v3",
+  "fingerprints": {
+    "data\\processed\\master_cohort_v1_with_split.csv": {
+      "raw_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "lf_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+      "archived_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662"
+    },
+    "data\\processed\\complete_case_v1_with_split.csv": {
+      "raw_sha256": "9107571a9da9ec5c0895f44d31a6de2715daf8945fbbc3b74252eca7774f6ceb",
+      "lf_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+      "archived_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587"
+    },
+    "data\\processed\\duration_720_v1_with_split.csv": {
+      "raw_sha256": "b61ee2088f9c3a18953eb425ea9c76fff8542bd563fcf4a20d9dbd7c985caeb9",
+      "lf_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+      "archived_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f"
+    },
+    "data\\processed\\master_cohort_v1.csv": {
+      "raw_sha256": "94dacefde950c01c590fb46a0db49036a8ba2ae5a4009230b6ce99fa02dd42ae",
+      "lf_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+      "archived_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+      "git_index_eol": "lf",
+      "git_worktree_eol": "crlf",
+      "verification": "verified_crlf_to_lf",
+      "index_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b"
+    }
+  },
+  "master_cases": 57807,
+  "master_patients": 38077,
+  "partitions": {
+    "train": {
+      "cases": 40442,
+      "patients": 26654
+    },
+    "validation": {
+      "cases": 8715,
+      "patients": 5711
+    },
+    "test": {
+      "cases": 8650,
+      "patients": 5712
+    }
+  },
+  "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+  "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+  "archived_p1_configuration": {
+    "model": "P1",
+    "audit_status": "retrospective_procedure_only",
+    "features": [
+      "PRIMARY_PROCEDURE_NM"
+    ],
+    "data_file": "master_cohort_v1_with_split.csv",
+    "registry_file": null,
+    "train_n": 40442,
+    "validation_n": 8715,
+    "quantiles": [
+      0.5,
+      0.9
+    ],
+    "target": "OR_DURATION_MIN",
+    "target_transform": "log1p",
+    "parameters": {
+      "objective": "quantile",
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "random_state": 42,
+      "verbosity": -1
+    },
+    "n_jobs": 4,
+    "test_evaluated": false,
+    "encoded_feature_count": 1596,
+    "crossing_rule": "P90=max(P50,P90_RAW)",
+    "lightgbm_version": "4.6.0"
+  },
+  "validation_only": true,
+  "archived_models": [
+    "P0",
+    "P1"
+  ],
+  "candidate_paths": [],
+  "frozen_lists": 200,
+  "unique_projectable_patients": 1600,
+  "strata": [
+    50,
+    50,
+    50,
+    50
+  ],
+  "independent_hash_note": "Abbreviated attachment digest superseded by pinned frozen manifest.",
+  "diagnostic_equivalence": {
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "tolerances": {
+      "atol": 1e-10,
+      "rtol": 1e-12,
+      "archived_metric_atol": 1e-12
+    },
+    "compared_rows": 8715,
+    "equivalent": true,
+    "crossing_disagreement_count": 0,
+    "P50": {
+      "exact": 7839,
+      "non_exact": 876,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.3611379951362595e-15,
+      "max_relative": 1.7720408749111997e-16,
+      "outside": 0
+    },
+    "P90": {
+      "exact": 8060,
+      "non_exact": 655,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.467128305691409e-15,
+      "max_relative": 2.513090985531182e-16,
+      "outside": 0
+    },
+    "P90_RAW": "NOT_COMPARABLE"
+  },
+  "read_only_checks": "PASS",
+  "output_new_and_ignored": true,
+  "selected_route": "matched-rebuild",
+  "expected_fits": 4,
+  "authorised": false,
+  "status": "PREFLIGHT_CONDITIONAL",
+  "route_review": {
+    "archive": "requires verified paired archive",
+    "p2-rebuild": "requires matched P1 evidence",
+    "matched-rebuild": "matched control required if paired evidence unavailable"
+  },
+  "limitations": "Summary agreement alone cannot isolate added features. Peter real-run and Hassan scope evidence required. Qian confirmation required for archive routes.",
+  "formal_integration_allowed": false,
+  "unit_test_manifest": "3935531a181e71e9648d69f3cef7c81bc015d6e46f80629f43c9a96f09f175e3",
+  "model_protocols": {
+    "P0": {
+      "model": "P0",
+      "feature_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "categorical_features": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "numerical_features": [],
+      "transformer_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "parameters": {
+        "threshold": 1,
+        "interpolation": "linear",
+        "fallback": "global training quantiles"
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+      "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+      "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "reference_script_sha256": "d0b3ab330d2af47c53b0f6446626889cd890154e8871d5f9b9611a235deb0061",
+      "target_transform": "identity",
+      "quantiles": [
+        0.5,
+        0.9
+      ],
+      "crossing_rule": "P90=max(P50,P90_RAW)",
+      "encoding": "empirical",
+      "n_jobs": null,
+      "seed": null,
+      "integration_packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.3",
+        "lightgbm": "4.6.0",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0"
+      },
+      "scope": "exploratory retrospective validation"
+    },
+    "P1": {
+      "model": "P1",
+      "feature_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "categorical_features": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "numerical_features": [],
+      "transformer_order": [
+        "PRIMARY_PROCEDURE_NM"
+      ],
+      "parameters": {
+        "objective": "quantile",
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+      "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+      "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "reference_script_sha256": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+      "target_transform": "log1p/expm1",
+      "quantiles": [
+        0.5,
+        0.9
+      ],
+      "crossing_rule": "P90=max(P50,P90_RAW)",
+      "encoding": "constant __MISSING__, one-hot ignore unknown; numeric median and standard scaler",
+      "n_jobs": 4,
+      "seed": 42,
+      "integration_packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.3",
+        "lightgbm": "4.6.0",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0"
+      },
+      "scope": "exploratory retrospective validation"
+    },
+    "P2": {
+      "model": "P2",
+      "feature_order": [
+        "PRIMARY_PROCEDURE_NM",
+        "AGE_YEARS",
+        "SEX"
+      ],
+      "categorical_features": [
+        "PRIMARY_PROCEDURE_NM",
+        "SEX"
+      ],
+      "numerical_features": [
+        "AGE_YEARS"
+      ],
+      "transformer_order": [
+        "PRIMARY_PROCEDURE_NM",
+        "SEX",
+        "AGE_YEARS"
+      ],
+      "parameters": {
+        "objective": "quantile",
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "train_n": 40442,
+      "train_patients": 26654,
+      "validation_n": 8715,
+      "validation_patients": 5711,
+      "training_hash": "cb52c099df001ed5cf7a57d8a507d5c7ffd16ec62a32134bb883ef7b433efc20",
+      "validation_hash": "cd45eacfb2505c60ef88e411a8c5e5898f3ac0c1335f388b67dc75a77b8f51ac",
+      "training_file_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+      "reference_script_sha256": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+      "target_transform": "log1p/expm1",
+      "quantiles": [
+        0.5,
+        0.9
+      ],
+      "crossing_rule": "P90=max(P50,P90_RAW)",
+      "encoding": "constant __MISSING__, one-hot ignore unknown; numeric median and standard scaler",
+      "n_jobs": 4,
+      "seed": 42,
+      "integration_packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.3",
+        "lightgbm": "4.6.0",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0"
+      },
+      "scope": "exploratory retrospective validation"
+    }
+  },
+  "equivalence_tolerances": {
+    "atol": 1e-10,
+    "rtol": 1e-12,
+    "archived_metric_atol": 1e-12
+  },
+  "source_scope": "Qian code and aggregate reports reviewed; no matched equivalence inferred"
+}

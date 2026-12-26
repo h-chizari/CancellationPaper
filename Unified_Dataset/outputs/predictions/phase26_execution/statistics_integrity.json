@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "source_manifest_sha256": "51c003f0a66bb97fb87521a1898333ea6cb46ec0c690744b59a3df06424c6d4a",
+  "replicates_per_population": 10000,
+  "checked_contrasts": 15,
+  "checked_intervals": 75,
+  "interval_endpoints": 150,
+  "max_abs_error_points": 1.4352963262354024e-12,
+  "max_abs_error_intervals": 1.6542323066914832e-13,
+  "max_interaction_error": 1.2221335055073723e-12,
+  "max_complement_error_percentage_points": 8.43769498715119e-15,
+  "absolute_tolerance": 1e-10,
+  "discrepancies": 0,
+  "method": "Independent individual case weights from shared patient draws"
+}

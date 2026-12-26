@@ -1,0 +1,23 @@
+{
+  "command": "python -B Unified_Dataset/scripts/29_prepare_model_predictions.py --route matched-rebuild --tests Unified_Dataset/outputs/predictions/phase29_integration/synthetic_03 --approval-record Unified_Dataset/outputs/predictions/phase29_integration/route_c_acceptance_01/route_c_approval.json --approval-sha256 7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e --output Unified_Dataset/outputs/predictions/phase29_integration/route_c_master_01",
+  "args": [
+    "python",
+    "-B",
+    "Unified_Dataset/scripts/29_prepare_model_predictions.py",
+    "--route",
+    "matched-rebuild",
+    "--tests",
+    "Unified_Dataset/outputs/predictions/phase29_integration/synthetic_03",
+    "--approval-record",
+    "Unified_Dataset/outputs/predictions/phase29_integration/route_c_acceptance_01/route_c_approval.json",
+    "--approval-sha256",
+    "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+    "--output",
+    "Unified_Dataset/outputs/predictions/phase29_integration/route_c_master_01"
+  ],
+  "started": "2026-12-26T13:16:55.742268+08:00",
+  "seconds": 12.261909300000298,
+  "exit_code": 0,
+  "stdout": "PASS\n",
+  "stderr": ""
+}

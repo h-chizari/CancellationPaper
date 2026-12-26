@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "validated_units": 10,
+  "validated_contrasts": 15,
+  "validated_intervals": 75,
+  "max_abs_error_case_weighted_point_estimates": 8.981260180007666e-12,
+  "max_abs_error_direct_bootstrap_replay": 1.1368683772161603e-13,
+  "max_abs_error_complement_percentage_points": 8.43769498715119e-15,
+  "direct_audit": "First, middle and last replicate per unit and population, expanded to individual cases",
+  "invalid_replicates": 0,
+  "coverage_note": "Coverage and exceedance are complementary, not independent evidence",
+  "max_abs_error_source_metrics": 2.842170943040401e-14
+}

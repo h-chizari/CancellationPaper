@@ -1,0 +1,471 @@
+{
+  "run_type": "phase26_system_acceptance_smoke",
+  "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+  "status": "passed",
+  "source": {
+    "run": "outputs/predictions/robustness/phase26_smoke",
+    "manifest_sha256": "ff60f66d2b7429f3959f4dbb892c79dc6297f696133b190d2f4a7e096f626422",
+    "externally_pinned_manifest": true,
+    "phase_26_1": {
+      "frozen_data": {
+        "data\\processed\\master_cohort_v1_with_split.csv": {
+          "raw_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+          "lf_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+          "archived_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+          "git_index_eol": "lf",
+          "git_worktree_eol": "crlf",
+          "verification": "verified_crlf_to_lf"
+        },
+        "data\\processed\\complete_case_v1_with_split.csv": {
+          "raw_sha256": "9107571a9da9ec5c0895f44d31a6de2715daf8945fbbc3b74252eca7774f6ceb",
+          "lf_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+          "archived_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+          "git_index_eol": "lf",
+          "git_worktree_eol": "crlf",
+          "verification": "verified_crlf_to_lf"
+        },
+        "data\\processed\\duration_720_v1_with_split.csv": {
+          "raw_sha256": "b61ee2088f9c3a18953eb425ea9c76fff8542bd563fcf4a20d9dbd7c985caeb9",
+          "lf_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+          "archived_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+          "git_index_eol": "lf",
+          "git_worktree_eol": "crlf",
+          "verification": "verified_crlf_to_lf"
+        },
+        "data\\processed\\master_cohort_v1.csv": {
+          "raw_sha256": "94dacefde950c01c590fb46a0db49036a8ba2ae5a4009230b6ce99fa02dd42ae",
+          "lf_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+          "archived_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+          "git_index_eol": "lf",
+          "git_worktree_eol": "crlf",
+          "verification": "verified_crlf_to_lf"
+        }
+      },
+      "inputs": {
+        "outputs\\dataset_manifest_v1.json": "ec3b1201abe991040eb9ca1d617880169570954e2ea75327779dc9261e01edd2",
+        "outputs\\split_manifest_v1.json": "5e0634f5b8bb564896001568232e9cb3e4ec9be228410b12b3f407c47dea1984",
+        "outputs\\sensitivity_manifest_v1.json": "80d143a8d52c74a49b477591987f3182a313e70a3996ee0d28d390950ed2d1ff",
+        "outputs\\predictions\\lightgbm_P1_scheduling\\validation_predictions_PRIVATE.csv": "29d6c2e7b2362c215f06fe427a73a4e35d3dc82b607b1ca14d8eaf45452e29d0",
+        "outputs\\scheduling\\sensitivity\\preflight.json": "f3e7423b3af34aaa8f44ba3661a1a00f85c4c65595773fb039bb9c283d56f63d",
+        "outputs\\scheduling\\sensitivity\\experiment\\manifest.json": "468f3cb501e73d764b605d68f1316f5cfa165cb07c3d836d9136f6f315c58754",
+        "outputs\\predictions\\historical\\selected_metrics.csv": "5b459fa16c88fbb74aa94d3089f1410df3016921acb98b0891be82b4650fd5af",
+        "outputs\\predictions\\lightgbm_P1_scheduling\\model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+        "outputs\\predictions\\lightgbm_P1_scheduling\\selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2",
+        "outputs\\predictions\\lightgbm_P1\\model_config.json": "98cb435fe72ce2b8d135cb231717f8491cefb8ac60fd32aa5c280cf7da967fa8",
+        "outputs\\predictions\\lightgbm_P1\\selected_metrics.csv": "936d40ac702ee66d7ea38c410be3dbc3f65d15a5da4453f28abd9cbb5f96dad2"
+      },
+      "archived_p1_config": {
+        "model": "P1",
+        "audit_status": "retrospective_procedure_only",
+        "features": [
+          "PRIMARY_PROCEDURE_NM"
+        ],
+        "data_file": "master_cohort_v1_with_split.csv",
+        "registry_file": null,
+        "train_n": 40442,
+        "validation_n": 8715,
+        "quantiles": [
+          0.5,
+          0.9
+        ],
+        "target": "OR_DURATION_MIN",
+        "target_transform": "log1p",
+        "parameters": {
+          "objective": "quantile",
+          "n_estimators": 100,
+          "learning_rate": 0.05,
+          "num_leaves": 31,
+          "random_state": 42,
+          "verbosity": -1
+        },
+        "n_jobs": 4,
+        "test_evaluated": false,
+        "encoded_feature_count": 1596,
+        "crossing_rule": "P90=max(P50,P90_RAW)",
+        "lightgbm_version": "4.6.0"
+      },
+      "prediction_protocol": {
+        "p0_threshold": 1,
+        "p1": {
+          "features": [
+            "PRIMARY_PROCEDURE_NM"
+          ],
+          "encoding": "one_hot",
+          "target_transform": "log1p",
+          "quantiles": [
+            0.5,
+            0.9
+          ],
+          "parameters": {
+            "objective": "quantile",
+            "n_estimators": 100,
+            "learning_rate": 0.05,
+            "num_leaves": 31,
+            "random_state": 42,
+            "verbosity": -1
+          },
+          "n_jobs": 4,
+          "lightgbm_version": "4.6.0"
+        }
+      },
+      "run_type": "phase26_system_acceptance_smoke",
+      "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+      "sampling": {
+        "seed": 42,
+        "method": "PCG64 SeedSequence streams 0 (train), 1 (validation); sorted patients, without replacement",
+        "train_sample": {
+          "patients": 2000,
+          "cases": 3051,
+          "procedures": 785,
+          "membership_sha256": "f9e47da560093b213171fca10573f263fb819403e5ea422cf8f4096be62d6f1c"
+        },
+        "validation_sample": {
+          "patients": 500,
+          "cases": 741,
+          "membership_sha256": "6813e492031a7a208f25fb98120b3fee119784a876e567b03308db25cfe43af1"
+        },
+        "panels": [
+          {
+            "panel": "master",
+            "split": "train",
+            "cases": 40442,
+            "patients": 26654,
+            "procedures": 1596,
+            "min_minutes": 11.0,
+            "q25_minutes": 102.0,
+            "median_minutes": 163.0,
+            "q75_minutes": 259.0,
+            "p90_minutes": 376.0,
+            "max_minutes": 1399.0,
+            "mean_minutes": 199.77053558182087,
+            "membership_sha256": "320df59077e73770dc306cf41eb768d47c4fe41c5a09500c601efa85a16253c8",
+            "source": "full_master_training"
+          },
+          {
+            "panel": "master",
+            "split": "validation",
+            "cases": 741,
+            "patients": 500,
+            "procedures": 362,
+            "min_minutes": 32.0,
+            "q25_minutes": 101.0,
+            "median_minutes": 161.0,
+            "q75_minutes": 260.0,
+            "p90_minutes": 360.0,
+            "max_minutes": 997.0,
+            "mean_minutes": 195.69770580296895,
+            "membership_sha256": "6813e492031a7a208f25fb98120b3fee119784a876e567b03308db25cfe43af1",
+            "source": "common_patient_sample_intersected_with_frozen_membership"
+          },
+          {
+            "panel": "complete_case",
+            "split": "train",
+            "cases": 2380,
+            "patients": 1616,
+            "procedures": 691,
+            "min_minutes": 19.0,
+            "q25_minutes": 101.0,
+            "median_minutes": 159.0,
+            "q75_minutes": 259.0,
+            "p90_minutes": 373.0,
+            "max_minutes": 1153.0,
+            "mean_minutes": 198.3512605042017,
+            "membership_sha256": "8cbf7c90bb7ac9f49d9436018df6dcbfa7590c693d19fa9abb6703be585fb7e3",
+            "source": "common_patient_sample_intersected_with_frozen_membership"
+          },
+          {
+            "panel": "complete_case",
+            "split": "validation",
+            "cases": 585,
+            "patients": 400,
+            "procedures": 320,
+            "min_minutes": 32.0,
+            "q25_minutes": 101.0,
+            "median_minutes": 164.0,
+            "q75_minutes": 267.0,
+            "p90_minutes": 367.6,
+            "max_minutes": 997.0,
+            "mean_minutes": 197.2034188034188,
+            "membership_sha256": "4b7c350ee3c426ef09c6d7cade5182e72e1a69dcd516d97f9c8c0dfdc67df9cb",
+            "source": "common_patient_sample_intersected_with_frozen_membership"
+          },
+          {
+            "panel": "duration_720",
+            "split": "train",
+            "cases": 3034,
+            "patients": 1992,
+            "procedures": 782,
+            "min_minutes": 19.0,
+            "q25_minutes": 101.25,
+            "median_minutes": 162.0,
+            "q75_minutes": 260.0,
+            "p90_minutes": 370.0,
+            "max_minutes": 719.0,
+            "mean_minutes": 195.73170731707316,
+            "membership_sha256": "2ae3635918e659a7ce4ecfd989523351cdf2c209691bb9c5fa4289d74f6bfcbb",
+            "source": "common_patient_sample_intersected_with_frozen_membership"
+          },
+          {
+            "panel": "duration_720",
+            "split": "validation",
+            "cases": 735,
+            "patients": 499,
+            "procedures": 361,
+            "min_minutes": 32.0,
+            "q25_minutes": 101.0,
+            "median_minutes": 159.0,
+            "q75_minutes": 255.0,
+            "p90_minutes": 351.6,
+            "max_minutes": 704.0,
+            "mean_minutes": 190.3904761904762,
+            "membership_sha256": "07749d133e643296dfd93f892792b2ad247e5965fa73439467369cb8ae350bab",
+            "source": "common_patient_sample_intersected_with_frozen_membership"
+          }
+        ],
+        "membership_digest": "SHA-256 of sorted case/patient membership, never exported as rows"
+      },
+      "phase": "26.3",
+      "status": "complete",
+      "units": 10,
+      "git_commit": "20219ec16db52582dbca48109cf52b77e1022b18",
+      "code": {
+        "13_historical_quantiles.py": "d0b3ab330d2af47c53b0f6446626889cd890154e8871d5f9b9611a235deb0061",
+        "14_quantile_uncertainty_LightGBM.py": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+        "26_prediction_robustness.py": "60363b62495cd82a25f9b3f1c7ca9f670bd1129cb6435e4c4d7013d75a91fee5",
+        "26_validate_prediction_robustness.py": "49032c290e8b2378ef91f56cb1faf324bc2cffb4f396b0de37210380fab565b5"
+      },
+      "packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.7.2",
+        "lightgbm": "4.6.0"
+      },
+      "python_version": "3.10.0",
+      "test_access": "structural_keys_only",
+      "metric_units": {
+        "loss": "minutes",
+        "width": "minutes",
+        "rates": "proportions_0_to_1",
+        "calibration_gap_pp": "percentage_points"
+      },
+      "statistics": {
+        "status": "deferred_to_phase_26_2",
+        "bootstrap_replicates": 10000,
+        "seed": 42,
+        "ci": "pointwise_95_percentile",
+        "cluster": "patient",
+        "weighting": "case_equal",
+        "comparisons": [
+          {
+            "effect": "model",
+            "validation_panel": "master",
+            "current": "P1__master__master",
+            "baseline": "P0__master__master",
+            "cluster_sampling_panel": "master"
+          },
+          {
+            "effect": "model",
+            "validation_panel": "complete_case",
+            "current": "P1__master__complete_case",
+            "baseline": "P0__master__complete_case",
+            "cluster_sampling_panel": "complete_case"
+          },
+          {
+            "effect": "model",
+            "validation_panel": "duration_720",
+            "current": "P1__master__duration_720",
+            "baseline": "P0__master__duration_720",
+            "cluster_sampling_panel": "duration_720"
+          },
+          {
+            "effect": "model",
+            "validation_panel": "complete_case",
+            "current": "P1__complete_case__complete_case",
+            "baseline": "P0__complete_case__complete_case",
+            "cluster_sampling_panel": "complete_case"
+          },
+          {
+            "effect": "model",
+            "validation_panel": "duration_720",
+            "current": "P1__duration_720__duration_720",
+            "baseline": "P0__duration_720__duration_720",
+            "cluster_sampling_panel": "duration_720"
+          },
+          {
+            "effect": "evaluation_subset",
+            "validation_panel": "complete_case",
+            "current": "P0__master__complete_case",
+            "baseline": "P0__master__master",
+            "cluster_sampling_panel": "master"
+          },
+          {
+            "effect": "training_cohort",
+            "validation_panel": "complete_case",
+            "current": "P0__complete_case__complete_case",
+            "baseline": "P0__master__complete_case",
+            "cluster_sampling_panel": "complete_case"
+          },
+          {
+            "effect": "evaluation_subset",
+            "validation_panel": "complete_case",
+            "current": "P1__master__complete_case",
+            "baseline": "P1__master__master",
+            "cluster_sampling_panel": "master"
+          },
+          {
+            "effect": "training_cohort",
+            "validation_panel": "complete_case",
+            "current": "P1__complete_case__complete_case",
+            "baseline": "P1__master__complete_case",
+            "cluster_sampling_panel": "complete_case"
+          },
+          {
+            "effect": "evaluation_subset_model_difference",
+            "validation_panel": "complete_case",
+            "current": [
+              "P1__master__complete_case",
+              "P0__master__complete_case"
+            ],
+            "baseline": [
+              "P1__master__master",
+              "P0__master__master"
+            ],
+            "cluster_sampling_panel": "master"
+          },
+          {
+            "effect": "evaluation_subset",
+            "validation_panel": "duration_720",
+            "current": "P0__master__duration_720",
+            "baseline": "P0__master__master",
+            "cluster_sampling_panel": "master"
+          },
+          {
+            "effect": "training_cohort",
+            "validation_panel": "duration_720",
+            "current": "P0__duration_720__duration_720",
+            "baseline": "P0__master__duration_720",
+            "cluster_sampling_panel": "duration_720"
+          },
+          {
+            "effect": "evaluation_subset",
+            "validation_panel": "duration_720",
+            "current": "P1__master__duration_720",
+            "baseline": "P1__master__master",
+            "cluster_sampling_panel": "master"
+          },
+          {
+            "effect": "training_cohort",
+            "validation_panel": "duration_720",
+            "current": "P1__duration_720__duration_720",
+            "baseline": "P1__master__duration_720",
+            "cluster_sampling_panel": "duration_720"
+          },
+          {
+            "effect": "evaluation_subset_model_difference",
+            "validation_panel": "duration_720",
+            "current": [
+              "P1__master__duration_720",
+              "P0__master__duration_720"
+            ],
+            "baseline": [
+              "P1__master__master",
+              "P0__master__master"
+            ],
+            "cluster_sampling_panel": "master"
+          }
+        ]
+      },
+      "private_predictions": {
+        "patient_linkage": "join_case_key_to_frozen_validation_data_locally",
+        "archived_raw_p90": "unavailable",
+        "git_ignored": true
+      },
+      "outputs": {
+        "cohort_inventory.csv": "1e1948c1e3d9ba3c738d005afbabb336fb0caba181f6ff7f868c25df353010c5",
+        "evaluation_metrics.csv": "a2ac5eeef901452f6bc9149b1e28059eeaede0a72d9e92ddd8c3a7f93c85ab56",
+        "procedure_support.csv": "af3f8533b9ff765f61bf9b4f0028ab260ad5f3f99d047f61915747d678a62bbe",
+        "private/predictions_PRIVATE.csv": "4d7beef365918d3fdf3617eb256bbb31f5071a304b8c7e867a2614b4ae6d3c62",
+        "private/training_procedure_counts_PRIVATE.csv": "1d51941539d2ddae5046d3d79c8e1b9b8d65528852728a735d2c37c1b0717106"
+      }
+    },
+    "current_frozen_sources": {
+      "data\\processed\\master_cohort_v1_with_split.csv": {
+        "raw_sha256": "843745171008f8c228ff625f37d160d7c96504e6f8ef7e56b633ece5358ab411",
+        "lf_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+        "archived_sha256": "a7aa3cac5052c23810290d5f218b9dd153a6cb5bd99989a585982f70c6180662",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf"
+      },
+      "data\\processed\\complete_case_v1_with_split.csv": {
+        "raw_sha256": "9107571a9da9ec5c0895f44d31a6de2715daf8945fbbc3b74252eca7774f6ceb",
+        "lf_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+        "archived_sha256": "fc3349222c62bac5a4dcd26cf47f17b3078bffcb2506ac914c6eed66fc722587",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf"
+      },
+      "data\\processed\\duration_720_v1_with_split.csv": {
+        "raw_sha256": "b61ee2088f9c3a18953eb425ea9c76fff8542bd563fcf4a20d9dbd7c985caeb9",
+        "lf_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+        "archived_sha256": "ad0f5d1a7d343985e7a0ac4975fb9bbca08e9c4b7c4d4643f100d8435746540f",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf"
+      },
+      "data\\processed\\master_cohort_v1.csv": {
+        "raw_sha256": "94dacefde950c01c590fb46a0db49036a8ba2ae5a4009230b6ce99fa02dd42ae",
+        "lf_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+        "archived_sha256": "9f5d261927568d61853e3aecaf61108a8b19d6e9f20d34fcb189db5b91b7815b",
+        "git_index_eol": "lf",
+        "git_worktree_eol": "crlf",
+        "verification": "verified_crlf_to_lf"
+      }
+    }
+  },
+  "git_commit": "20219ec16db52582dbca48109cf52b77e1022b18",
+  "code": {
+    "13_historical_quantiles.py": "d0b3ab330d2af47c53b0f6446626889cd890154e8871d5f9b9611a235deb0061",
+    "14_quantile_uncertainty_LightGBM.py": "8dc29bdc72b0826b8bf16558a714a03fd97b4a472cbb39b663c9a6628a5b6bed",
+    "26_prediction_robustness.py": "60363b62495cd82a25f9b3f1c7ca9f670bd1129cb6435e4c4d7013d75a91fee5",
+    "26_validate_prediction_robustness.py": "49032c290e8b2378ef91f56cb1faf324bc2cffb4f396b0de37210380fab565b5",
+    "26_evaluate_prediction_robustness.py": "8ae907bd44ddf51929ffa3e9fb2245e4939cffc37cbaac2a8845814b99ff344e",
+    "26_validate_prediction_robustness_statistics.py": "7310365f09b00861f2e4a76017efbead016b7239e92b41f6ed2eae6f201232cd"
+  },
+  "python_version": "3.10.0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.6.0"
+  },
+  "statistical_protocol": {
+    "bootstrap_replicates": 10000,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "ci_method": "percentile",
+    "percentile_method": "linear",
+    "pointwise": true,
+    "multiplicity_adjustment": "none",
+    "batch_size": 128,
+    "rng": "numpy.random.Generator(PCG64)",
+    "seed_streams": {
+      "master": 0,
+      "complete_case": 1,
+      "duration_720": 2
+    },
+    "patient_order": "lexicographic order of frozen string keys",
+    "case_order": "patient key then case key, both lexicographic",
+    "sampling_unit": "patient",
+    "weighting": "case_equal",
+    "subset_resampling": "shared Master patient draw masked to each validation subset",
+    "fixed_panel_resampling": "patient draw from the corresponding validation panel",
+    "coverage": "complementary to exceedance",
+    "width": "difference between predicted quantiles"
+  },
+  "outputs": {
+    "bootstrap_diagnostics.csv": "ff6381678f37caeb2777a78cf1a4bb70ff528c5d9953d1fa7532a8688cd1ecd0",
+    "paired_contrasts.csv": "debdd5e35a518441f15dadc7237ba8a3127383a3fa32a8e9f574ea20e4fac8ae",
+    "statistics_integrity.json": "693dccf8ac948387d7adcd2a2530c9e56849a9bfb1f152213cfe9a75db24fb72"
+  }
+}

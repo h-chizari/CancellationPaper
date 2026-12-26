@@ -1,0 +1,52 @@
+test_id,description,expected,actual,status,runtime_seconds,evidence
+UT29.1-01,valid design,accept,predicate verified,PASS,0.0011651999998321116,synthetic fixture / <lambda>
+UT29.1-02,bad manifest hash,design fingerprint,design fingerprint,PASS,6.690000009257346e-05,synthetic fixture / <lambda>
+UT29.1-03,missing configuration,source configuration missing,source configuration missing,PASS,3.2999996619764715e-06,synthetic fixture / <lambda>
+UT29.1-04,wrong training panel,source mismatch train_n,source mismatch train_n,PASS,3.000000106112566e-06,synthetic fixture / <lambda>
+UT29.1-05,wrong validation panel,source mismatch validation_n,source mismatch validation_n,PASS,1.5999999050109182e-06,synthetic fixture / <lambda>
+UT29.1-06,no real fit authority,missing execution authority,missing execution authority,PASS,3.6999999792897142e-06,synthetic fixture / <lambda>
+UT29.1-07,feature order,source mismatch features,source mismatch features,PASS,2.100000074278796e-06,synthetic fixture / <lambda>
+UT29.1-08,package mismatch,source mismatch version,source mismatch version,PASS,1.5999999050109182e-06,synthetic fixture / <lambda>
+UT29.1-09,complete panel,accept,predicate verified,PASS,0.006695600000057311,synthetic fixture / <lambda>
+UT29.1-10,duplicate,duplicate key,duplicate key,PASS,0.00017900000011650263,synthetic fixture / <lambda>
+UT29.1-11,missing,Prediction case set differs from validation panel,Prediction case set differs from validation panel,PASS,0.0007881999999881373,synthetic fixture / <lambda>
+UT29.1-12,extra,Prediction case set differs from validation panel,Prediction case set differs from validation panel,PASS,0.000886600000285398,synthetic fixture / <lambda>
+UT29.1-13,test partition,non-validation,non-validation,PASS,0.00018950000003314926,synthetic fixture / <lambda>
+UT29.1-14,empty key,invalid identifier,invalid identifier,PASS,5.2599999889935134e-05,synthetic fixture / <lambda>
+UT29.1-15,whitespace collision,invalid identifier,invalid identifier,PASS,9.349999982077861e-05,synthetic fixture / <lambda>
+UT29.1-16,leading zeros and NA literal,accept,predicate verified,PASS,0.0014055999999982305,synthetic fixture / <lambda>
+UT29.1-17,shuffle,accept,predicate verified,PASS,0.004754699999921286,synthetic fixture / <lambda>
+UT29.1-18,patient conflict,Prediction patient key conflict,Prediction patient key conflict,PASS,0.0012934000001223467,synthetic fixture / <lambda>
+UT29.1-19,outcome conflict,outcome conflict,outcome conflict,PASS,0.001294799999868701,synthetic fixture / <lambda>
+UT29.1-20,valid quantiles,accept,predicate verified,PASS,0.0022340999998959887,synthetic fixture / <lambda>
+UT29.1-21,invalid quantile nan,nonpositive or nonfinite,nonpositive or nonfinite,PASS,0.0018899000001511013,synthetic fixture / <lambda>
+UT29.1-22,invalid quantile inf,nonpositive or nonfinite,nonpositive or nonfinite,PASS,0.0018751000002339424,synthetic fixture / <lambda>
+UT29.1-23,invalid quantile 0,nonpositive or nonfinite,nonpositive or nonfinite,PASS,0.001795399999991787,synthetic fixture / <lambda>
+UT29.1-24,inverted quantiles,quantile order,quantile order,PASS,0.0019261000002188666,synthetic fixture / <lambda>
+UT29.1-25,raw crossing correction,accept,predicate verified,PASS,0.002299600000242208,synthetic fixture / <lambda>
+UT29.1-26,inconsistent crossing,raw correction,raw correction,PASS,0.0020614000000023225,synthetic fixture / <lambda>
+UT29.1-27,verified zero,accept,predicate verified,PASS,0.0026229000000057567,synthetic fixture / <lambda>
+UT29.1-28,no zero evidence,Archived raw crossing cannot be derived from a nonzero full-validation count,Archived raw crossing cannot be derived from a nonzero full-validation count,PASS,4.3000000005122274e-05,synthetic fixture / <lambda>
+UT29.1-29,global fallback,accept,predicate verified,PASS,0.0021717999998145388,synthetic fixture / fallback
+UT29.1-30,unknown procedure,accept,predicate verified,PASS,0.003640200000063487,synthetic fixture / unknown
+UT29.1-31,"age median, sex missing and block order",accept,predicate verified,PASS,0.007768499999656342,synthetic fixture / enriched
+UT29.1-32,exact control,accept,predicate verified,PASS,0.0023833999998714717,synthetic fixture / <lambda>
+UT29.1-33,within tolerance,accept,predicate verified,PASS,0.0016402999999627355,synthetic fixture / <lambda>
+UT29.1-34,outside tolerance,casewise discrepancy,casewise discrepancy,PASS,0.0015121000001272478,synthetic fixture / <lambda>
+UT29.1-35,"identical aggregate scores, swapped predictions",casewise discrepancy,casewise discrepancy,PASS,0.002543300000070303,synthetic fixture / equal_summary
+UT29.1-36,list number reused across cohorts,accept,predicate verified,PASS,0.022304699999949662,synthetic fixture / <lambda>
+UT29.1-37,order,case order,case order,PASS,0.00686039999982313,synthetic fixture / <lambda>
+UT29.1-38,tampered list source,reference predictions,reference predictions,PASS,0.007489200000236451,synthetic fixture / <lambda>
+UT29.1-39,refuse occupied output,output exists or unsafe,output exists or unsafe,PASS,0.0007482999999410822,synthetic fixture / <lambda>
+UT29.1-40,reject smoke/PASS,not a released formal run,not a released formal run,PASS,0.00020180000001346343,synthetic fixture / <lambda>
+UT29.1-41,invalid quantile -inf,nonpositive or nonfinite,nonpositive or nonfinite,PASS,0.0017847999997684383,synthetic fixture / <lambda>
+UT29.1-42,invalid quantile -1,nonpositive or nonfinite,nonpositive or nonfinite,PASS,0.0017554999999447318,synthetic fixture / <lambda>
+UT29.1-43,reject synthetic/PASS,not a released formal run,not a released formal run,PASS,0.00012250000008862116,synthetic fixture / <lambda>
+UT29.1-44,reject formal/FAILED,not a released formal run,not a released formal run,PASS,0.00012240000023666653,synthetic fixture / <lambda>
+UT29.1-45,missing list case,case order,case order,PASS,0.00728079999998954,synthetic fixture / <lambda>
+UT29.1-46,raw absent no evidence,raw missing,raw missing,PASS,0.0015524999998888234,synthetic fixture / <lambda>
+UT29.1-47,equality counts as coverage,accept,predicate verified,PASS,0.00034810000033758115,synthetic fixture / <lambda>
+UT29.1-48,no accidental archive route,accept,predicate verified,PASS,2.7000000955013093e-06,synthetic fixture / <lambda>
+UT29.1-49,nonfinite raw,raw missing,raw missing,PASS,0.002102299999933166,synthetic fixture / <lambda>
+UT29.1-50,no partial model panel,model set,model set,PASS,2.499999936844688e-06,synthetic fixture / <lambda>
+UT29.1-51,four synthetic LightGBM fits and independent round trip,accept,predicate verified,PASS,0.09023200000001452,synthetic fixture / <lambda>

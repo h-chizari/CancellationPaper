@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "manifest_sha256": "581fc0913b8cf697548dc135d3c6bb973bbb1475d251dfb4497679aacebae05b",
+  "reverified_output_directories": 3,
+  "protected_sha256_files": 255,
+  "smoke_and_initial_attempt_files": 32,
+  "dtype_warning": {
+    "category": "DtypeWarning",
+    "field": "P90_RAW",
+    "observed": true,
+    "explanation": "The frozen archived P1 records carry empty P90_RAW values and measured raw values are present in the other units.",
+    "checked_rows": 79370,
+    "agreement": "exact blank mask and parsed numeric agreement with explicit text dtype",
+    "missing_archived": 24200,
+    "nonblank": 55170
+  },
+  "note": "Report manifest recorded formal run directories as keys; each linked digest was checked against its manifest.json."
+}

@@ -1,0 +1,396 @@
+{
+  "P0": {
+    "metrics": {
+      "n": 8715,
+      "p50_mae": 61.22266207687895,
+      "p90_pinball": 20.119820998278833,
+      "p90_exceedance": 0.12346528973034997,
+      "p90_coverage": 0.87653471026965,
+      "mean_width_minutes": 114.99103843947219,
+      "median_width_minutes": 102.70000000000005,
+      "raw_crossing_n": 0,
+      "raw_crossing_rate": 0.0,
+      "adjusted_crossing_n": 0,
+      "unseen_n": 69,
+      "fallback_n": 69,
+      "calibration_gap_pp": 2.346528973034996,
+      "raw_available": true
+    },
+    "phase26": {
+      "n": {
+        "archived": 8715.0,
+        "recomputed": 8715,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p50_mae": {
+        "archived": 61.22266207687895,
+        "recomputed": 61.22266207687895,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_pinball": {
+        "archived": 20.11982099827883,
+        "recomputed": 20.119820998278833,
+        "absolute_error": 3.552713678800501e-15,
+        "relative_error": 1.765777975412615e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_exceedance": {
+        "archived": 0.12346528973034997,
+        "recomputed": 0.12346528973034997,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_coverage": {
+        "archived": 0.87653471026965,
+        "recomputed": 0.87653471026965,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "mean_width_minutes": {
+        "archived": 114.99103843947216,
+        "recomputed": 114.99103843947219,
+        "absolute_error": 2.842170943040401e-14,
+        "relative_error": 2.471645600919096e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "median_width_minutes": {
+        "archived": 102.70000000000005,
+        "recomputed": 102.70000000000005,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "raw_crossing_n": {
+        "archived": 0.0,
+        "recomputed": 0,
+        "absolute_error": 0.0,
+        "relative_error": null,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "raw_crossing_rate": {
+        "archived": 0.0,
+        "recomputed": 0.0,
+        "absolute_error": 0.0,
+        "relative_error": null,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "adjusted_crossing_n": {
+        "archived": 0.0,
+        "recomputed": 0,
+        "absolute_error": 0.0,
+        "relative_error": null,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "unseen_n": {
+        "archived": 69.0,
+        "recomputed": 69,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "fallback_n": {
+        "archived": 69.0,
+        "recomputed": 69,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "calibration_gap_pp": {
+        "archived": 2.3465289730349963,
+        "recomputed": 2.346528973034996,
+        "absolute_error": 4.440892098500626e-16,
+        "relative_error": 1.8925366571360865e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      }
+    },
+    "historical": {
+      "n": {
+        "archived": 8715.0,
+        "recomputed": 8715,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p50_mae": {
+        "archived": 61.22266207687895,
+        "recomputed": 61.22266207687895,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_pinball": {
+        "archived": 20.11982099827883,
+        "recomputed": 20.119820998278833,
+        "absolute_error": 3.552713678800501e-15,
+        "relative_error": 1.765777975412615e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_exceedance": {
+        "archived": 0.12346528973034997,
+        "recomputed": 0.12346528973034997,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "unseen_n": {
+        "archived": 69.0,
+        "recomputed": 69,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "fallback_n": {
+        "archived": 69.0,
+        "recomputed": 69,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      }
+    },
+    "production": {
+      "n": 8715,
+      "p50_mae": 61.22266207687895,
+      "p90_pinball": 20.11982099827883,
+      "p90_exceedance": 0.12346528973034997,
+      "p90_coverage": 0.87653471026965,
+      "mean_width_minutes": 114.99103843947216,
+      "median_width_minutes": 102.70000000000005,
+      "raw_crossing_n": 0,
+      "raw_crossing_rate": 0.0,
+      "adjusted_crossing_n": 0,
+      "unseen_n": 69,
+      "fallback_n": 69,
+      "raw_available": true,
+      "calibration_gap_pp": 2.3465289730349963
+    },
+    "production_max_error": 2.842170943040401e-14
+  },
+  "P1": {
+    "metrics": {
+      "n": 8715,
+      "p50_mae": 77.59962268371349,
+      "p90_pinball": 24.645621613026368,
+      "p90_exceedance": 0.10281124497991968,
+      "p90_coverage": 0.8971887550200803,
+      "mean_width_minutes": 160.64204223700938,
+      "median_width_minutes": 174.16386578027337,
+      "raw_crossing_n": 0,
+      "raw_crossing_rate": 0.0,
+      "adjusted_crossing_n": 0,
+      "unseen_n": 69,
+      "fallback_n": null,
+      "calibration_gap_pp": 0.2811244979919678,
+      "raw_available": false
+    },
+    "phase26": {
+      "n": {
+        "archived": 8715.0,
+        "recomputed": 8715,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p50_mae": {
+        "archived": 77.59962268371349,
+        "recomputed": 77.59962268371349,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_pinball": {
+        "archived": 24.64562161302637,
+        "recomputed": 24.645621613026368,
+        "absolute_error": 3.552713678800501e-15,
+        "relative_error": 1.44151920149692e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_exceedance": {
+        "archived": 0.10281124497991968,
+        "recomputed": 0.10281124497991968,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_coverage": {
+        "archived": 0.8971887550200803,
+        "recomputed": 0.8971887550200803,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "mean_width_minutes": {
+        "archived": 160.64204223700938,
+        "recomputed": 160.64204223700938,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "median_width_minutes": {
+        "archived": 174.16386578027337,
+        "recomputed": 174.16386578027337,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "raw_crossing_n": {
+        "archived": 0.0,
+        "recomputed": 0,
+        "absolute_error": 0.0,
+        "relative_error": null,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "raw_crossing_rate": {
+        "archived": 0.0,
+        "recomputed": 0.0,
+        "absolute_error": 0.0,
+        "relative_error": null,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "adjusted_crossing_n": {
+        "archived": 0.0,
+        "recomputed": 0,
+        "absolute_error": 0.0,
+        "relative_error": null,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "unseen_n": {
+        "archived": 69.0,
+        "recomputed": 69,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "calibration_gap_pp": {
+        "archived": 0.28112449799196776,
+        "recomputed": 0.2811244979919678,
+        "absolute_error": 5.551115123125783e-17,
+        "relative_error": 1.9746109509404579e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      }
+    },
+    "historical": {
+      "n": {
+        "archived": 8715.0,
+        "recomputed": 8715,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p50_mae": {
+        "archived": 77.59962268371349,
+        "recomputed": 77.59962268371349,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_pinball": {
+        "archived": 24.64562161302637,
+        "recomputed": 24.645621613026368,
+        "absolute_error": 3.552713678800501e-15,
+        "relative_error": 1.44151920149692e-16,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_exceedance": {
+        "archived": 0.10281124497991968,
+        "recomputed": 0.10281124497991968,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "p90_coverage": {
+        "archived": 0.8971887550200803,
+        "recomputed": 0.8971887550200803,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      },
+      "unseen_n": {
+        "archived": 69.0,
+        "recomputed": 69,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "precision": "unrounded",
+        "status": "PASS"
+      }
+    },
+    "production": {
+      "n": 8715,
+      "p50_mae": 77.59962268371349,
+      "p90_pinball": 24.64562161302637,
+      "p90_exceedance": 0.10281124497991968,
+      "p90_coverage": 0.8971887550200803,
+      "mean_width_minutes": 160.64204223700938,
+      "median_width_minutes": 174.16386578027337,
+      "raw_crossing_n": 0,
+      "raw_crossing_rate": 0.0,
+      "adjusted_crossing_n": 0,
+      "unseen_n": 69,
+      "fallback_n": null,
+      "raw_available": false,
+      "calibration_gap_pp": 0.28112449799196776
+    },
+    "production_max_error": 3.552713678800501e-15
+  },
+  "archive_equivalence": {
+    "P50": {
+      "exact": 7839,
+      "non_exact": 876,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.3611379951362595e-15,
+      "max_relative": 1.7720408749111997e-16,
+      "outside": 0
+    },
+    "P90": {
+      "exact": 8060,
+      "non_exact": 655,
+      "max_absolute": 5.684341886080802e-14,
+      "mean_absolute": 2.467128305691409e-15,
+      "max_relative": 2.513090985531182e-16,
+      "outside": 0
+    }
+  },
+  "maximum_error": 2.842170943040401e-14,
+  "metric_tolerance": 1e-12
+}

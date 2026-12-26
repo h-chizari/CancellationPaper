@@ -1,0 +1,12 @@
+{
+  "run_type": "phase26_system_acceptance_smoke",
+  "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+  "status": "passed",
+  "checks": {
+    "synthetic_private_predictions_hash_tamper": "PASS",
+    "production_existing_output_rejected_without_writes": "PASS",
+    "three_manifest_output_hashes": "PASS",
+    "historical_hashes_postpublication": "PASS"
+  },
+  "acceptance_manifest_sha256": "9b74948c5c2658dc08d87846d74ec3439ba2d5fea96da86dfafe9239cf8e8ad9"
+}

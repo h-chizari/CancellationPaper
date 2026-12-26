@@ -1,0 +1,7 @@
+step,seconds
+source_preflight,2.6098375999999917
+independent_archives,0.3144353999996383
+P1_fit_and_predict,2.252479400000084
+P2_fit_and_predict,2.368057900000167
+integration,0.648646199999348
+independent_validation,0.48904659999971045

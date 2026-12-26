@@ -1,0 +1,82 @@
+{
+  "P1_p50_mae": {
+    "archived": 77.6,
+    "recomputed": 77.59962268371349,
+    "precision": 3,
+    "absolute_error": 0.00037731628650305993,
+    "relative_error": 4.8623232796786075e-06,
+    "status": "PASS"
+  },
+  "P1_p90_pinball": {
+    "archived": 24.646,
+    "recomputed": 24.645621613026368,
+    "precision": 3,
+    "absolute_error": 0.0003783869736331269,
+    "relative_error": 1.5352875664737764e-05,
+    "status": "PASS"
+  },
+  "P1_p90_exceedance": {
+    "archived": 10.281,
+    "recomputed": 10.281124497991968,
+    "precision": 3,
+    "absolute_error": 0.00012449799196723177,
+    "relative_error": 1.210952163867637e-05,
+    "status": "PASS"
+  },
+  "P1_p90_coverage": {
+    "archived": 89.719,
+    "recomputed": 89.71887550200803,
+    "precision": 3,
+    "absolute_error": 0.0001244979919619027,
+    "relative_error": 1.3876435533376733e-06,
+    "status": "PASS"
+  },
+  "P1_mean_width_minutes": {
+    "archived": 160.642,
+    "recomputed": 160.64204223700938,
+    "precision": 3,
+    "absolute_error": 4.2237009381551616e-05,
+    "relative_error": 2.629263167885834e-07,
+    "status": "PASS"
+  },
+  "P2_p50_mae": {
+    "archived": 77.615,
+    "recomputed": 77.61457312546243,
+    "precision": 3,
+    "absolute_error": 0.0004268745375668459,
+    "relative_error": 5.499897411155652e-06,
+    "status": "PASS"
+  },
+  "P2_p90_pinball": {
+    "archived": 24.663,
+    "recomputed": 24.662664002346755,
+    "precision": 3,
+    "absolute_error": 0.00033599765324510145,
+    "relative_error": 1.3623551605445463e-05,
+    "status": "PASS"
+  },
+  "P2_p90_exceedance": {
+    "archived": 10.373,
+    "recomputed": 10.372920252438325,
+    "precision": 3,
+    "absolute_error": 7.974756167428154e-05,
+    "relative_error": 7.687993991543579e-06,
+    "status": "PASS"
+  },
+  "P2_p90_coverage": {
+    "archived": 89.627,
+    "recomputed": 89.62707974756168,
+    "precision": 3,
+    "absolute_error": 7.974756168493968e-05,
+    "relative_error": 8.897716278012171e-07,
+    "status": "PASS"
+  },
+  "P2_mean_width_minutes": {
+    "archived": 160.356,
+    "recomputed": 160.35590135356082,
+    "precision": 3,
+    "absolute_error": 9.864643917012472e-05,
+    "relative_error": 6.15171488251919e-07,
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "seconds": 0.04040729999996984,
+  "warnings": [
+    "X does not have valid feature names, but LGBMRegressor was fitted with feature names",
+    "X does not have valid feature names, but LGBMRegressor was fitted with feature names"
+  ]
+}

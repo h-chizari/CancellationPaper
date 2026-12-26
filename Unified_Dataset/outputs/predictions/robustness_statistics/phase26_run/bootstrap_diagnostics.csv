@@ -1,0 +1,6 @@
+bootstrap_population,population_patients,population_cases,required_units,validation_panel,uses_master_subset_mask,bootstrap_replicates,valid_replicates,invalid_replicates,empty_panel_replicates,audited_unit_replicates,max_direct_replay_error,invalid_rule
+master,5711,8715,6,complete_case,True,10000,10000,0,0,18,8.526512829121202e-14,stop_if_any_required_panel_empty
+master,5711,8715,6,duration_720,True,10000,10000,0,0,18,8.526512829121202e-14,stop_if_any_required_panel_empty
+master,5711,8715,6,master,False,10000,10000,0,0,18,8.526512829121202e-14,stop_if_any_required_panel_empty
+complete_case,4602,6858,4,complete_case,False,10000,10000,0,0,12,1.1368683772161603e-13,stop_if_any_required_panel_empty
+duration_720,5687,8627,4,duration_720,False,10000,10000,0,0,12,8.526512829121202e-14,stop_if_any_required_panel_empty

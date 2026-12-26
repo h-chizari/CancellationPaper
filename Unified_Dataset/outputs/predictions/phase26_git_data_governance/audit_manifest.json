@@ -1,0 +1,124 @@
+{
+  "counts": {
+    "tracked": 58,
+    "tracked_nonopaque": 57,
+    "tracked_opaque": 1,
+    "original_tracked_paths": 20,
+    "tracked_additional": 38,
+    "history_paths": 84,
+    "history_blob_versions": 84,
+    "unique_history_blob_oids": 57,
+    "no_longer_in_head": 26,
+    "history_paths_missing_from_worktree": 26,
+    "local_worktree_only": 40,
+    "remote_path_tip": 58,
+    "remote_path_history": 84,
+    "local_history_no_cached_remote_evidence": 0,
+    "remote_alias_only": 0,
+    "remote_history_versions": 84,
+    "remote_alias_only_versions": 0,
+    "local_history_versions_no_cache": 0,
+    "remote_history_nonopaque_paths": 83,
+    "reachable_or_reflog_commits": 16,
+    "unreferenced_commits": 2,
+    "commits_with_restricted_changes": 6,
+    "rename_events": 23,
+    "same_content_alias_rows": 54,
+    "unparsed_schema_paths": 0,
+    "untracked_worktree_candidates_not_ignored": 2
+  },
+  "categories": {
+    "patient/case-keyed table": 12,
+    "embedded notebook/log data": 5,
+    "processed MOVER / frozen cohort data": 11,
+    "opaque model/container to review": 1,
+    "raw MOVER / source-level CSV": 6,
+    "restricted PRIVATE artifact": 8,
+    "list-linked scheduling or sampling table": 15
+  },
+  "root": "E:\\Github-assessment\\CancellationPaper",
+  "branch": "main",
+  "head": "20219ec16db52582dbca48109cf52b77e1022b18",
+  "refs": {
+    "refs/heads/main": "20219ec16db52582dbca48109cf52b77e1022b18",
+    "refs/remotes/origin/HEAD": "20219ec16db52582dbca48109cf52b77e1022b18",
+    "refs/remotes/origin/main": "20219ec16db52582dbca48109cf52b77e1022b18"
+  },
+  "remotes": {
+    "origin": {
+      "fetch": [
+        "https://github.com/[repository path redacted]"
+      ],
+      "push": [
+        "https://github.com/[repository path redacted]"
+      ],
+      "refspec": [
+        "+refs/heads/*:refs/remotes/origin/*"
+      ]
+    }
+  },
+  "earliest": "97e2b7da2bf6b9e80dc182b3ed1a12982a4fcda4",
+  "earliest_date": "2026-11-23T17:55:20+08:00",
+  "first_cached": "97e2b7da2bf6b9e80dc182b3ed1a12982a4fcda4",
+  "first_cached_date": "2026-11-23T17:55:20+08:00",
+  "latest": "e62ec63c1b8cf2edc728ea20b3e733917e04d701",
+  "latest_date": "2026-12-04T15:53:24+08:00",
+  "output": "E:\\Github-assessment\\CancellationPaper\\Unified_Dataset\\outputs\\predictions\\phase26_git_data_governance",
+  "actual_remote_state": "Unknown",
+  "dua_status": "Awaiting DUA Verification",
+  "duas": {
+    "Unified_Dataset/README.md": {
+      "sha256": "202563b2aefb7da1f7235ee1ccec5af5d07e5148c552f40a9c38aff3c484c2db",
+      "verified_lines": {
+        "131": "Permission has been obtained from the MOVER team to share the raw and processed patient-level datasets within a private research repository.",
+        "133": "Access must be restricted to authorised researchers and comply with the applicable MOVER Data Usage Agreement and the conditions of the permission granted.",
+        "135": "Public redistribution and unauthorised sharing of patient-level data are prohibited.",
+        "137": "The repository must remain private while containing MOVER patient-level datasets.",
+        "139": "Patient-level prediction outputs remain subject to the applicable data access and sharing restrictions."
+      }
+    },
+    "Unified_Dataset/DATA_CLEANING_REPORT.md": {
+      "sha256": "cfd93f266345632e9e31f85b3a9f2b192a2bff49ff6c4eda7132ec8d7b00d9d1",
+      "verified_lines": {
+        "329": "The MOVER team has granted permission for the raw and processed patient-level datasets to be shared within a private research repository.",
+        "331": "Raw data, processed patient-level datasets and partition assignments must remain within authorised research environments.",
+        "333": "Repository access must be restricted to authorised researchers. Public redistribution and unauthorised sharing are prohibited.",
+        "335": "Patient-level prediction outputs must remain within authorised research environments and are subject to the applicable data-sharing permissions.",
+        "337": "All data access and sharing must comply with the applicable MOVER data usage conditions and the permission granted by the MOVER team."
+      }
+    }
+  },
+  "access": {
+    "method": "NTFS inheritance disabled; explicit ACL verified",
+    "permissions": "current Windows account only",
+    "git_ignored_files": 5
+  },
+  "read_only_state": {
+    "index_sha256_before_and_after": "76fcd48d5ea1eb764f5e9da90f3374e9c114438341483fe68a2579b1e29497ed",
+    "refs_unchanged": true,
+    "worktree_status_unchanged": true,
+    "ignored_audit_artifacts_only": true,
+    "no_live_remote_contact": true,
+    "staged_changes": 0
+  },
+  "privacy": {
+    "aggregate_rows": {
+      "cohort": 6,
+      "evaluation_unit": 10,
+      "paired_interval": 75
+    },
+    "aggregate_rule": "Unified_Dataset/.gitignore:7:*.csv\tUnified_Dataset/reports/Phase_26_prediction_robustness_results.csv",
+    "six_phase26_private_files_ignored_and_untracked": true
+  },
+  "unreachable_commit_oids": [
+    "413806fc076271f75a34d97eb35b5c26ed67fda3",
+    "5a99e64762bf02aaa4b404d607bab516ee76391f"
+  ],
+  "inventory_path_count": 124,
+  "output_sha256": {
+    "historical_exposure_inventory.csv": "65215d53ae0ce3ac901947b851f02905b072f98856dcab134400d57c9e35f31c",
+    "Phase_26_git_data_governance_audit.md": "02a14dd227e3175d65091e130272f0987f55db4d872ab5263dc7c110c500cafb",
+    "remediation_options.md": "c5056bdf714a06d59e8dc14ca2018cdf28ca89e23c5329b816e4c11511c70d68",
+    "tracked_restricted_files_inventory.csv": "bf5039cf8cd450af861d2374ed1672e6320c03298151f0c3e02b81f7d8c46694"
+  }
+}

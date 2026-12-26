@@ -1,0 +1,138 @@
+{
+  "run_type": "phase26_system_acceptance_smoke",
+  "run_label": "SMOKE TEST \u2014 NOT FOR MANUSCRIPT RESULTS",
+  "status": "passed",
+  "units": [
+    {
+      "unit_id": "P0__master__master",
+      "cases": 741,
+      "patients": 500,
+      "unseen_cases": 8,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__master__master",
+      "cases": 741,
+      "patients": 500,
+      "unseen_cases": 8,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__master__complete_case",
+      "cases": 585,
+      "patients": 400,
+      "unseen_cases": 7,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__master__complete_case",
+      "cases": 585,
+      "patients": 400,
+      "unseen_cases": 7,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__master__duration_720",
+      "cases": 735,
+      "patients": 499,
+      "unseen_cases": 8,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__master__duration_720",
+      "cases": 735,
+      "patients": 499,
+      "unseen_cases": 8,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__complete_case__complete_case",
+      "cases": 585,
+      "patients": 400,
+      "unseen_cases": 93,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__complete_case__complete_case",
+      "cases": 585,
+      "patients": 400,
+      "unseen_cases": 93,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P0__duration_720__duration_720",
+      "cases": 735,
+      "patients": 499,
+      "unseen_cases": 88,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    },
+    {
+      "unit_id": "P1__duration_720__duration_720",
+      "cases": 735,
+      "patients": 499,
+      "unseen_cases": 88,
+      "raw_crossing_cases": 0,
+      "adjusted_crossing_cases": 0
+    }
+  ],
+  "fits": 4,
+  "p0_tables": 3,
+  "max_abs_metric_error": 1.7621459846850485e-12,
+  "feature_checks": [
+    {
+      "training_panel": "complete_case",
+      "quantile": 0.5,
+      "encoded_features": 691,
+      "unknown_cases": 93,
+      "train_cases": 2380,
+      "validation_cases": 585,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "training_panel": "complete_case",
+      "quantile": 0.9,
+      "encoded_features": 691,
+      "unknown_cases": 93,
+      "train_cases": 2380,
+      "validation_cases": 585,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "training_panel": "duration_720",
+      "quantile": 0.5,
+      "encoded_features": 782,
+      "unknown_cases": 88,
+      "train_cases": 3034,
+      "validation_cases": 735,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    },
+    {
+      "training_panel": "duration_720",
+      "quantile": 0.9,
+      "encoded_features": 782,
+      "unknown_cases": 88,
+      "train_cases": 3034,
+      "validation_cases": 735,
+      "prediction_max_abs_error": 0.0,
+      "ordered_columns_verified": true,
+      "unknown_all_zero_verified": true
+    }
+  ],
+  "prediction_rows": 6762,
+  "historical_files_unchanged": 255
+}

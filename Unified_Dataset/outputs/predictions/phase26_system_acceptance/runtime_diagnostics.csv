@@ -1,0 +1,37 @@
+run_label,phase,detail,seconds,basis
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,historical_snapshot_before,,0.13116550000268035,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,regression_tests,26_validate_prediction_robustness.py,2.053921300001093,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,regression_tests,26_validate_prediction_robustness_statistics.py,3.060421200003475,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,full_data_preflight,,1.656061999994563,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,p0_table,master,0.011589699999603909,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,master_p0_full_historical_regression,0.010075199999846518,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,sample,,0.08722660000057658,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,p0_table,complete_case,0.00275839999812888,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,p0_table,duration_720,0.0025894999998854473,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P0__master__master,0.0035600000046542846,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P1__master__master,0.0023225000040838495,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P0__master__complete_case,0.0035517999931471422,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P1__master__complete_case,0.002189499995438382,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P0__master__duration_720,0.0034587000045576133,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P1__master__duration_720,0.00227170000289334,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,lightgbm_fit,complete_case/alpha=0.5,0.020417699997778982,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,lightgbm_fit,complete_case/alpha=0.9,0.01743980000173906,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P0__complete_case__complete_case,0.003791700000874698,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P1__complete_case__complete_case,0.007778999999572989,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,feature_encoding_audit,complete_case,0.043882700003450736,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,lightgbm_fit,duration_720/alpha=0.5,0.022507399997266475,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,lightgbm_fit,duration_720/alpha=0.9,0.02458679999836022,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P0__duration_720__duration_720,0.004363699998066295,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction,P1__duration_720__duration_720,0.008483700003125705,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,feature_encoding_audit,duration_720,0.05561129999841796,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,prediction_output,,0.1500099000040791,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,statistics_input_validation,,2.2872748999943724,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,bootstrap_population,master,0.05588070000521839,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,bootstrap_population,complete_case,0.03699410000263015,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,bootstrap_population,duration_720,0.03950009999971371,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,bootstrap_and_contrast_evaluation,,0.25211720000515925,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,independent_prediction_metrics,,0.08047159999841824,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,independent_bootstrap,,0.34096080000017537,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,historical_snapshot_after,,0.1361384999981965,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,statistics_output,,0.052313000000140164,measured
+SMOKE TEST — NOT FOR MANUSCRIPT RESULTS,total,excluding final report serialization,10.729791899997508,measured

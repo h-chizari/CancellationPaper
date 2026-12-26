@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "archived_P0_and_P1_inventory_reference": "a3288b869c4d41059e777e139ed4bbd70291e098391d87cd6f48af94fc0eb960",
+  "origin": "preflight_02/decision_approval_record.json / request_sha256",
+  "matched_P2_inventory_reference": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "execution_origin": "route_c_acceptance_01/route_c_approval.json",
+  "all_formal_model_manifest_approval_refs": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "formal_manifest_approval_ref": "7c39ee7a9e8820c3016bdc865116e3abbbe2551066c940e259a433e02699f40e",
+  "source_rows_verified": 3,
+  "source_hash_mismatches": 0,
+  "scope": "Historical archive rows retain the integration request reference. The actual four matched fitting attempts are bound only to the new execution approval. No Qian archive used.",
+  "formal_approval_snapshot_json_equal": true,
+  "report_sections": 20,
+  "acceptance_checks": 35,
+  "archive_files": 400,
+  "previous_evidence_excluding_modules": 31,
+  "authorised_changes": 2,
+  "git_staged_changes": 0
+}
