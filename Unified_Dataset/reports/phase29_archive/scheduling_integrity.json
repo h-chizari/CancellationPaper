@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "mode": "FORMAL_VALIDATION",
+  "experiments": 1200,
+  "cases": 9600,
+  "rooms": 3600,
+  "maxima": {
+    "schedule": 0.0,
+    "replay": 1.1368683772161603e-13,
+    "budget": 2.220446049250313e-16,
+    "objective": 0.0,
+    "dual": 1.4806573744863272e-09,
+    "max_arithmetic_error": 2.2737367544323206e-13,
+    "objective_error": 0.0,
+    "dual_abs_error": 7.045173333608545e-09,
+    "mip_gap": 5.7460369495292125e-12
+  },
+  "independent": true,
+  "plan_by_source": {
+    "verified_smoke_reuse": 32,
+    "archived_baseline": 400,
+    "new_schedule_required": 768
+  },
+  "approval_sha256": "d300606957acd7f7618e57bd847f87fcfe32e08bbc090b479c2256c9a331e93c",
+  "unique_verified_inputs": 1200
+}

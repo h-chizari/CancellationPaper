@@ -1,0 +1,97 @@
+{
+  "schema": "phase29-public-aggregates-v1",
+  "scope": "Existing validation summaries and source fingerprints",
+  "base_commit": "5ba26f21385ef0b3b4e0ef65c8f0a4674fa9eec3",
+  "formal_seal_sha256": "ec5e7ec803c22b76d3f89482d0d39b304afcf94e4d7cf12207ebaba6a0f9ce05",
+  "executor_sha256": "1176eda35876ba6404fbf90a7a72c52f975cb2c5ae3ae1ad9a0e9fb1adb6f3c7",
+  "files": {
+    ".gitattributes": {
+      "bytes": 75,
+      "sha256": "0cc4db79a2303d34d21ce562842193be791c241baa36b44b9600e5d25a69b855"
+    },
+    ".gitignore": {
+      "bytes": 619,
+      "sha256": "d844f4358cba96fd918b4bbe187f91bb3653f0c5f6d4a01d48cc5df6a69ce172"
+    },
+    "acceptance_checklist.csv": {
+      "bytes": 3544,
+      "sha256": "10c59339e58d1c6a14d7996c71fd5a2fc2c09f541a32f373b6093b3e7efcc983"
+    },
+    "bootstrap_diagnostics.csv": {
+      "bytes": 1155,
+      "sha256": "2e0d9b6c814d5a7c2902ea2a12a8919576b5415ffac89700c829b9a4de59b9f5"
+    },
+    "budget_summary.csv": {
+      "bytes": 2458,
+      "sha256": "a2a4bdb12eddfb8494ebca0aa721e08e83626c117a52c19cd6f9f9375997d430"
+    },
+    "configuration_summary.csv": {
+      "bytes": 164,
+      "sha256": "93ec5fce868347703083f89627563908af9c65f4fff67ea7f868ffe3af52399d"
+    },
+    "contrast_registry.csv": {
+      "bytes": 791,
+      "sha256": "7baff6ebb368b4b5d67bcdb20428ba888f077cde27a6dbc3a18c6bea47224ada"
+    },
+    "experiment_panel_summary.csv": {
+      "bytes": 17229,
+      "sha256": "5e428bde9378ff9fc9f995b0ee3fcbdb451eadefecd022d6cc3a5fe98c552bce"
+    },
+    "formal_acceptance.md": {
+      "bytes": 1677,
+      "sha256": "7a2ca8d12ce95ab84e307196e6b0992336285e5b207c04e82a3d15a2481cc524"
+    },
+    "independent_statistics.csv": {
+      "bytes": 308,
+      "sha256": "282350f7de31e9b32ef9eb8e0b010b1923ba9d7f7d7f1ea51477219c58fad54d"
+    },
+    "mathematical_identity_checks.csv": {
+      "bytes": 33412,
+      "sha256": "42e298435e7b16f8263d76ca0a3c2f202ebfd975b1744a63cbaadd63958c5fa7"
+    },
+    "metric_registry.csv": {
+      "bytes": 289,
+      "sha256": "a0b7878a80ffa68360b1a083595b2215839d9d04ddfcd2c6d34ce700fbe6ccb7"
+    },
+    "paired_statistics.csv": {
+      "bytes": 107551,
+      "sha256": "5872f6210c17ac5e3dade4b37222744bceff7ae658c49be0367ee7547dc08a0f"
+    },
+    "phase24_policy_summary.csv": {
+      "bytes": 33764,
+      "sha256": "0faff6e9b1a85856ef1cc91143e222739a498a55ca2e6a45ceda25f29e3ef4ef"
+    },
+    "phase25_policy_summary.csv": {
+      "bytes": 21140,
+      "sha256": "e07f244e4a024138c8fbc290b1a9313c5abc4eb6cb493bef2dce402cc95d535d"
+    },
+    "priority_results.csv": {
+      "bytes": 2202,
+      "sha256": "1cf6131d390aa8a09bbe723491d9f356da88d3add3c8a6623322f3d2fbdbf700"
+    },
+    "README.md": {
+      "bytes": 3226,
+      "sha256": "8db0cd66a4842c596000c36c3d3108f48211a80c09de6f7e07c49c9cb2599542"
+    },
+    "scheduling_integrity.json": {
+      "bytes": 715,
+      "sha256": "b5d42672e2faeace52b58ebecb5151dfa595a71320ee9a6fcf527c54efc47018"
+    },
+    "solver_summary.csv": {
+      "bytes": 333,
+      "sha256": "276281e60542c9251400b963ef49b1843f5d39cdaff9026e2dd1bf2340e917aa"
+    },
+    "sources.csv": {
+      "bytes": 7720,
+      "sha256": "04949dda22c1e3fc63120416049cbfffde06394624d4a1f8837b9f830305ef58"
+    },
+    "statistical_configuration.json": {
+      "bytes": 442,
+      "sha256": "f997180c2e7f443e68f68c1c59c03f471d1c18af62c37f49e53322a216184ebe"
+    },
+    "validation_record.json": {
+      "bytes": 3438,
+      "sha256": "850ccab950865f4ee6617f4289fe57690126264b855257cc4acc02244ee296bf"
+    }
+  }
+}

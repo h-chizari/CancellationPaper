@@ -1,0 +1,25 @@
+# Explicit archive membership, including only audited CSV files.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/acceptance_checklist.csv
+!/bootstrap_diagnostics.csv
+!/budget_summary.csv
+!/configuration_summary.csv
+!/contrast_registry.csv
+!/experiment_panel_summary.csv
+!/formal_acceptance.md
+!/independent_statistics.csv
+!/manifest.json
+!/mathematical_identity_checks.csv
+!/metric_registry.csv
+!/paired_statistics.csv
+!/phase24_policy_summary.csv
+!/phase25_policy_summary.csv
+!/priority_results.csv
+!/scheduling_integrity.json
+!/solver_summary.csv
+!/sources.csv
+!/statistical_configuration.json
+!/validation_record.json

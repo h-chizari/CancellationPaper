@@ -1,0 +1,2 @@
+﻿mode,records,risk_lambda,n_rooms,capacity,turnover,balance_weight,sequencing,allocation_mode
+FORMAL_VALIDATION,1200,0.4,3,480.0,20.0,0.1,input_order,optimised

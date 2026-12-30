@@ -1,0 +1,5 @@
+﻿metric,metric_role,unit,definition
+total_actual_overtime,primary,minutes,"sum(max(actual_finish-480,0))"
+total_start_delay,secondary,minutes,sum(actual_start-planned_start)
+mean_actual_start,secondary,minutes,mean(actual_start)
+actual_makespan,secondary,minutes,max(actual_finish)

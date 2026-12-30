@@ -1,0 +1,4 @@
+# The parent rules reopen this output tree. Keep future run files local.
+# Publish reviewed aggregates through the explicit reports archive instead.
+*
+!/.gitignore

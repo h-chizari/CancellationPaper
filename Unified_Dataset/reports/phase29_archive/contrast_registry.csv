@@ -1,0 +1,13 @@
+﻿contrast_id,contrast_type,model_a,model_b,policy,difference_direction,priority_pooled_overtime
+M10_FIXED,model,P1,P0,fixed,P1 - P0 under fixed,False
+M10_SPECIFIC,model,P1,P0,case_specific,P1 - P0 under case_specific,False
+M20_FIXED,model,P2,P0,fixed,P2 - P0 under fixed,False
+M20_SPECIFIC,model,P2,P0,case_specific,P2 - P0 under case_specific,False
+M21_FIXED,model,P2,P1,fixed,P2 - P1 under fixed,True
+M21_SPECIFIC,model,P2,P1,case_specific,P2 - P1 under case_specific,True
+DELTA_P0,policy,P0,,,P0 fixed - case_specific,False
+DELTA_P1,policy,P1,,,P1 fixed - case_specific,False
+DELTA_P2,policy,P2,,,P2 fixed - case_specific,True
+I10,interaction,P1,P0,,DELTA_P1 - DELTA_P0,False
+I20,interaction,P2,P0,,DELTA_P2 - DELTA_P0,False
+I21,interaction,P2,P1,,DELTA_P2 - DELTA_P1,True

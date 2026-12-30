@@ -1,0 +1,16 @@
+# Phase 29 validation archive
+
+This directory contains aggregate evidence from the completed validation simulation. All durations and paired effects are in minutes. The archive does not authorise another run or access to held-out cases. The accepted execution used the Git base in [validation_record.json](validation_record.json) and the separately fingerprinted executor in [scripts](../../scripts/29_execute_formal_validation.py). The archive commit is a later documentation snapshot. Execution records and version permissions remain specific to the original run.
+
+## Evidence for review
+
+* [Paired estimates](paired_statistics.csv) contains all 240 estimates for 12 contrasts, four outcomes and five reporting scopes. [Four pooled overtime contrasts](priority_results.csv) are a subset. Use the direction field and [outcome definitions](metric_registry.csv). The intervals are exploratory, pointwise and unadjusted. P2 uses age and sex retrospectively. Booking-time availability remains unverified.
+* [Performance](experiment_panel_summary.csv) reports 120 grouped summaries. Each stratum contains 50 lists and the pooled population contains 200. The six settings share the same lists. Overtime is summed across three rooms per list.
+* [Budget](budget_summary.csv) gives arithmetic means across matched policy pairs within each model, including the pooled and original strata. Only the two allocations for the same model and list share a budget. [Solver counts](solver_summary.csv) separate existing and new records. The maximum gap includes archived evidence.
+* [Acceptance](formal_acceptance.md), [statistical checks](independent_statistics.csv) and [source fingerprints](sources.csv) trace the archived run. Source digests refer to the original research worktree. Git checkout may change line endings in older files. The accompanying manifest covers the bytes in this directory, excluding itself.
+* The Phase 24 and 25 policy tables describe historical scenario checks. For the P1 buffer grid, use the original [reference](../../outputs/scheduling/expanded/P1_fine_evaluation/policy_summary.csv) and [independent](../../outputs/scheduling/independent/P1_evaluation/policy_summary.csv) tables with [criterion rankings](../../outputs/scheduling/stability/P1_lambda_stability/lambda_rankings.csv). Each cohort has 13 intensities under two policies and two load bands. The grid concerns P1 alone.
+* [Prediction metrics](../../outputs/predictions/phase29_integration/route_c_master_01/prediction_metrics.csv) cover the full validation panel. Scheduling uses a smaller fixed selection. See also the [prediction sensitivity estimates](../../outputs/predictions/robustness_statistics/phase26_run/paired_contrasts.csv).
+
+## Reproduction boundary
+
+The archive supports aggregate checks. Row-level source records, linkage, optimisation inputs, checkpoints, bootstrap draws and individual approvals require separately governed access. Do not infer permission to obtain or redistribute data from the presence of a path or file in Git. Consult the [MOVER data agreement](https://mover.ics.uci.edu/download.html) and obtain the required institutional permissions. Neither a final configuration nor a deployment decision was made here.

@@ -1,0 +1,134 @@
+{
+  "study": "Phase 29.5.B",
+  "scope": "Historical validation simulation only",
+  "execution_base": "5ba26f21385ef0b3b4e0ef65c8f0a4674fa9eec3",
+  "status": "PASS_READY_FOR_REVIEW",
+  "approved_design": {
+    "n_rooms": 3,
+    "capacity": 480.0,
+    "turnover": 20.0,
+    "balance_weight": 0.1,
+    "sequencing": "input_order",
+    "allocation_mode": "optimised",
+    "risk_lambda": 0.4,
+    "configuration": "baseline",
+    "solver": {
+      "time_limit": 60.0,
+      "mip_rel_gap": 0.0,
+      "mip_feasibility_tolerance": 1e-09,
+      "integrality_atol": 1e-06,
+      "max_gap": 1e-08
+    },
+    "tolerances": {
+      "prediction_atol": 1e-10,
+      "prediction_rtol": 1e-12,
+      "reference_atol": 1e-08,
+      "budget_atol": 1e-08,
+      "budget_rtol": 1e-12,
+      "arithmetic_atol": 1e-07,
+      "replay_plan_atol": 1e-06,
+      "objective_atol": 1e-05,
+      "objective_rtol": 1e-08
+    },
+    "statistics": {
+      "seed": 42,
+      "resamples": 10000,
+      "generator": "PCG64",
+      "confidence": 0.95,
+      "quantile": "linear",
+      "ci_method": "two-sided pointwise percentile",
+      "unit": "minutes",
+      "resampling_unit": "case_list",
+      "pooled_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "shared_indices": true,
+      "order": "stratum then list_id string ascending",
+      "tolerance": 1e-08,
+      "exploratory": true,
+      "adjustment": "none",
+      "batch": 256
+    },
+    "plan_reuse": false
+  },
+  "observed_counts": {
+    "solver_attempts": 768,
+    "solver_successes": 768,
+    "solver_failures": 0,
+    "replays": 768,
+    "replay_failures": 0,
+    "imported_A": 400,
+    "imported_B": 32,
+    "recovered": 0,
+    "bootstrap_runs": 1,
+    "completed": 1200,
+    "plan_reuse": 0,
+    "bootstrap_estimates": 2400000,
+    "index_elements": 2000000,
+    "summaries": 120,
+    "contrasts": 9600,
+    "estimates": 240,
+    "priority": 4
+  },
+  "packages": {
+    "python": "3.10.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "peak_memory": "NOT_MEASURED: no portable child-inclusive peak sampler"
+  },
+  "protection": {
+    "verified": 1769,
+    "code": 25,
+    "registered_private": 11,
+    "unauthorised_changes": 0,
+    "b0_outputs": 3902
+  },
+  "reuse": {
+    "steps": [
+      {
+        "name": "historical",
+        "count": 400,
+        "eligibility": "PASS",
+        "whole_group": true,
+        "by_cell": {
+          "P1/case_specific": 200,
+          "P1/fixed": 200
+        }
+      },
+      {
+        "name": "smoke",
+        "count": 32,
+        "eligibility": "PASS",
+        "whole_group": true,
+        "by_cell": {
+          "P0/case_specific": 8,
+          "P2/case_specific": 8,
+          "P0/fixed": 8,
+          "P2/fixed": 8
+        }
+      }
+    ],
+    "smoke_p1_overlap_excluded": 16,
+    "pending_new": {
+      "P0": 384,
+      "P1": 0,
+      "P2": 384
+    }
+  },
+  "post_seal": {
+    "status": "PASS",
+    "release_status": "PASS_READY_FOR_REVIEW",
+    "files_checked": 1285,
+    "inventory_items": 1283,
+    "manifest_output_digests": 1284,
+    "final_manifest_sha256": "cf71ed5969dfca89cd84a2b31c3f73e1c9994b4eb32837f7c4f1d4f8e4d859bc",
+    "index_sha256": "105fc48f4ba1f7609d4b2578bea24d8acdbfe2f274ce0c7d75693db5f96a6e9d",
+    "report_sha256": "71dfd6bbfabf629608f5ee0cc98051318f51d57a3dfca3c99aafa0414c7fec63"
+  }
+}

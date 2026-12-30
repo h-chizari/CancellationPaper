@@ -1,0 +1,2 @@
+# Preserve exact archive bytes and their SHA-256 across platforms.
+* -text

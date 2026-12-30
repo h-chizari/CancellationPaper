@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "resamples": 10000,
+  "generator": "PCG64",
+  "confidence": 0.95,
+  "quantile": "linear",
+  "ci_method": "two-sided pointwise percentile",
+  "unit": "minutes",
+  "resampling_unit": "case_list",
+  "pooled_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "shared_indices": true,
+  "order": "stratum then list_id string ascending",
+  "tolerance": 1e-08,
+  "exploratory": true,
+  "adjustment": "none",
+  "batch": 256
+}
